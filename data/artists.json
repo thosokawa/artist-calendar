@@ -2434,7 +2434,9 @@
     "name": "Kengo Kito",
     "nameRomaji": "Kengo Kito",
     "nameKana": "きとうけんご",
-    "aliases": [],
+    "aliases": [
+      "鬼頭健吾"
+    ],
     "profileUrl": "https://www.tagboat.com/products/list.php?author_id=11020",
     "profileSource": "タグボート",
     "profileCheckedAt": "2026-11-18"
@@ -2869,7 +2871,9 @@
     "name": "Kyoko Murase",
     "nameRomaji": "Kyoko Murase",
     "nameKana": "むらせきょうこ",
-    "aliases": []
+    "aliases": [
+      "村瀬恭子"
+    ]
   },
   "kyoko-shindo": {
     "name": "新藤杏子",
@@ -3444,6 +3448,12 @@
     "profileSource": "タグボート",
     "profile": "写真家、映画監督、現代美術家として活動する蜷川実花さんは、写真を中心に映画や映像、空間インスタレーションも手がけています。木村伊兵衛写真賞をはじめ数々の賞を受けており、『ヘルタースケルター』や『Diner ダイナー』など長編映画を5作監督しています。個展やグループ展を国内外で多数開き、花や光をモチーフにした鮮やかな色彩の作品が特徴です。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "mika-tajima": {
+    "name": "田島 美加",
+    "nameRomaji": "Mika Tajima",
+    "nameKana": "たじまみか",
+    "aliases": []
   },
   "miki-ikeda": {
     "name": "池田美樹",
@@ -4352,6 +4362,12 @@
     "nameKana": "さかもとりゅういち",
     "aliases": []
   },
+  "ryusei-kishida": {
+    "name": "岸田劉生",
+    "nameRomaji": "Ryusei Kishida",
+    "nameKana": "きしだりゅうせい",
+    "aliases": []
+  },
   "ryushi-kawabata": {
     "name": "川端龍子",
     "nameRomaji": "Ryushi Kawabata",
@@ -5157,7 +5173,9 @@
     "name": "Takehito Koganezawa",
     "nameRomaji": "Takehito Koganezawa",
     "nameKana": "こがねざわたけひと",
-    "aliases": []
+    "aliases": [
+      "小金沢健人"
+    ]
   },
   "takeji-fujishima": {
     "name": "藤島武二",
@@ -5175,6 +5193,12 @@
     "nameRomaji": "Takenobu Igarashi",
     "aliases": [],
     "nameKana": "いがらしたけのぶ"
+  },
+  "takeo-kanokogi": {
+    "name": "鹿子木孟郎",
+    "nameRomaji": "Takeo Kanokogi",
+    "nameKana": "かのこぎたけお",
+    "aliases": []
   },
   "takeshi-yasura": {
     "name": "保良雄",

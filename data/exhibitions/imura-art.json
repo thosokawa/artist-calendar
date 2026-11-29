@@ -40,5 +40,27 @@
     "firstSeenAt": "2026-11-06",
     "lastSeenAt": "2026-11-06",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "imura-art-20261106-98dc2a",
+    "museumId": "imura-art",
+    "title": "シュヴァルツ・ヴァイス",
+    "startDate": "2026-11-06",
+    "endDate": "2026-12-12",
+    "kind": "special",
+    "artists": [
+      "kengo-kito",
+      "takehito-koganezawa",
+      "kohei-nawa",
+      "kyoko-murase"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.imuraart.com/exhibition/current.html",
+    "summary": "ドイツ在住経験のある四人の作家が、モノクロームを基調に黒と白の間の階調を探るグループ展。",
+    "firstSeenAt": "2026-11-29",
+    "lastSeenAt": "2026-11-29",
+    "describedAt": "2026-11-29"
   }
 ]

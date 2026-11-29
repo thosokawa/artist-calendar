@@ -1316,5 +1316,35 @@
     "exhibitionId": "sapporo-artpark-20261219-928150",
     "museumId": "sapporo-artpark",
     "artists": []
+  },
+  {
+    "date": "2026-11-29",
+    "exhibitionId": "imura-art-20261106-98dc2a",
+    "museumId": "imura-art",
+    "artists": [
+      "kengo-kito",
+      "takehito-koganezawa",
+      "kohei-nawa",
+      "kyoko-murase"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "exhibitionId": "senoku-tokyo-20270130-22d9b5",
+    "museumId": "senoku-tokyo",
+    "artists": [
+      "ryusei-kishida",
+      "chu-asai",
+      "takeo-kanokogi",
+      "claude-monet"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "exhibitionId": "taro-nasu-20261205-6c669a",
+    "museumId": "taro-nasu",
+    "artists": [
+      "mika-tajima"
+    ]
   }
 ]
