@@ -1346,5 +1346,61 @@
     "artists": [
       "mika-tajima"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "opam-20270408-9f032e",
+    "museumId": "opam",
+    "artists": [
+      "shigeo-iwasawa"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "opam-20270429-213117",
+    "museumId": "opam",
+    "artists": [
+      "david-hockney"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "opam-20270703-350977",
+    "museumId": "opam",
+    "artists": []
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "opam-20270717-33defb",
+    "museumId": "opam",
+    "artists": []
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "opam-20271009-b49946",
+    "museumId": "opam",
+    "artists": [
+      "chikuden-tanomura"
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "opam-20271127-9b4ba4",
+    "museumId": "opam",
+    "artists": []
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "opam-20280204-4ec963",
+    "museumId": "opam",
+    "artists": []
+  },
+  {
+    "date": "2026-11-30",
+    "exhibitionId": "shiga-art-20261209-e949a9",
+    "museumId": "shiga-art",
+    "artists": [
+      "yuki-ogura"
+    ]
   }
 ]

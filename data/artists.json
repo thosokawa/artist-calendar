@@ -814,6 +814,12 @@
     },
     "snsCheckedAt": "2026-10-22"
   },
+  "david-hockney": {
+    "name": "デイヴィッド・ホックニー",
+    "nameRomaji": "David Hockney",
+    "nameKana": "でいう゛ぃっどほっくにー",
+    "aliases": []
+  },
   "denzaburo-oku": {
     "name": "奥傳三郎",
     "nameRomaji": "Denzaburo Oku",
@@ -4626,6 +4632,12 @@
     "aliases": [],
     "nameKana": "しばこうかん",
     "snsCheckedAt": "2026-10-20"
+  },
+  "shigeo-iwasawa": {
+    "name": "岩澤重夫",
+    "nameRomaji": "Shigeo Iwasawa",
+    "nameKana": "いわさわしげお",
+    "aliases": []
   },
   "shigeo-izumi": {
     "name": "泉 茂雄",
