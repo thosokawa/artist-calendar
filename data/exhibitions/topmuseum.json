@@ -43,7 +43,7 @@
     "detailUrl": "https://topmuseum.jp/contents/current/index.html",
     "summary": "アジアの同時代の表現に焦点を当てた企画展で、写真美術館の2階展示室を会場として冬まで開催されます。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-11-27",
+    "lastSeenAt": "2026-12-01",
     "describedAt": "2026-11-08"
   },
   {
@@ -60,7 +60,7 @@
     "detailUrl": "https://topmuseum.jp/contents/current/index.html",
     "summary": "これからの活躍が期待される日本の若手作家を紹介するシリーズの第23回で、3階展示室を会場に開かれる展覧会です。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-11-27",
+    "lastSeenAt": "2026-12-01",
     "describedAt": "2026-11-08"
   },
   {
@@ -79,6 +79,26 @@
     "firstSeenAt": "2026-10-16",
     "lastSeenAt": "2026-11-01",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "topmuseum-20261201-57b886",
+    "museumId": "topmuseum",
+    "title": "幻の馬 Yururi Island 1950-2026",
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-17",
+    "kind": "special",
+    "artists": [
+      "atsushi-okada"
+    ],
+    "genres": [
+      "写真",
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "写真家岡田敦が、1950年代から現在までの時間を横断して馬をテーマに捉えた個展です。",
+    "firstSeenAt": "2026-12-01",
+    "lastSeenAt": "2026-12-01",
+    "describedAt": "2026-12-01"
   },
   {
     "id": "topmuseum-20270205-21afdd",

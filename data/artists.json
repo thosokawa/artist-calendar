@@ -388,6 +388,12 @@
     "nameKana": "にしじまあつし",
     "aliases": []
   },
+  "atsushi-okada": {
+    "name": "岡田 敦",
+    "nameRomaji": "Atsushi Okada",
+    "nameKana": "おかだあつし",
+    "aliases": []
+  },
   "auguste-rodin": {
     "name": "ロダン",
     "nameRomaji": "Auguste Rodin",
@@ -1795,6 +1801,12 @@
     "name": "百耕",
     "nameRomaji": "Hyakkou",
     "nameKana": "ひゃっこう",
+    "aliases": []
+  },
+  "ian-tee": {
+    "name": "イアン・ティー",
+    "nameRomaji": "Ian Tee",
+    "nameKana": "いあんてぃー",
     "aliases": []
   },
   "ike-no-taiga": {
@@ -3255,6 +3267,12 @@
     "nameRomaji": "Masamu Yanase",
     "aliases": [],
     "nameKana": "やなせまさむ"
+  },
+  "masamune": {
+    "name": "正宗",
+    "nameRomaji": "Masamune",
+    "nameKana": "まさむね",
+    "aliases": []
   },
   "masaru-iwai": {
     "name": "岩井優",
@@ -4999,7 +5017,8 @@
     "name": "スーメイ・ツェ",
     "nameRomaji": "Su-Mei Tse",
     "aliases": [],
-    "snsCheckedAt": "2026-10-22"
+    "snsCheckedAt": "2026-10-22",
+    "nameKana": "つぇすーめい"
   },
   "sui-taca": {
     "name": "スイ・タカ（塔可）",
@@ -5012,6 +5031,24 @@
     "name": "丸木スマ",
     "nameRomaji": "Suma Maruki",
     "nameKana": "まるきすま",
+    "aliases": []
+  },
+  "sumitomo-kanichi": {
+    "name": "住友寛一",
+    "nameRomaji": "Sumitomo Kanichi",
+    "nameKana": "すみともかんいち",
+    "aliases": []
+  },
+  "sumitomo-shunsui": {
+    "name": "住友春翠",
+    "nameRomaji": "Sumitomo Shunsui",
+    "nameKana": "すみともしゅんすい",
+    "aliases": []
+  },
+  "sumitomo-tomonari": {
+    "name": "住友友成",
+    "nameRomaji": "Sumitomo Tomonari",
+    "nameKana": "すみともともなり",
     "aliases": []
   },
   "suyeon": {
@@ -5980,6 +6017,12 @@
     "snsCheckedAt": "2026-10-24",
     "profileCheckedAt": "2026-11-18"
   },
+  "yoshihiro-go": {
+    "name": "江義弘",
+    "nameRomaji": "Yoshihiro Go",
+    "nameKana": "ごうよしひろ",
+    "aliases": []
+  },
   "yoshihiro-suda": {
     "name": "須田悦弘",
     "nameRomaji": "Yoshihiro Suda",
@@ -5996,6 +6039,12 @@
     "nameRomaji": "Yoshikazu Yamagata",
     "aliases": [],
     "nameKana": "やまがたよしかず"
+  },
+  "yoshimitsu-awataguchi": {
+    "name": "粟田口吉光",
+    "nameRomaji": "Yoshimitsu Awataguchi",
+    "nameKana": "あわたぐちよしみつ",
+    "aliases": []
   },
   "yoshimura-shuzan": {
     "name": "吉村周山",

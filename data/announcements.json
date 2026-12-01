@@ -1402,5 +1402,59 @@
     "artists": [
       "yuki-ogura"
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "exhibitionId": "acac-20261212-cc9602",
+    "museumId": "acac",
+    "artists": [
+      "ian-tee"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "exhibitionId": "hagiwara-projects-20261031-326736",
+    "museumId": "hagiwara-projects",
+    "artists": [
+      "miho-dohi"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "exhibitionId": "ichihara-lakeside-20270109-6c53e0",
+    "museumId": "ichihara-lakeside",
+    "artists": []
+  },
+  {
+    "date": "2026-12-01",
+    "exhibitionId": "nagano-art-20270417-c7a2b9",
+    "museumId": "nagano-art",
+    "artists": [
+      "yoshimitsu-awataguchi",
+      "masamune",
+      "yoshihiro-go"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "exhibitionId": "perrotin-tokyo-20261001-0705d6",
+    "museumId": "perrotin-tokyo",
+    "artists": [
+      "kelly-beeman"
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "exhibitionId": "pola-20270427-b7de56",
+    "museumId": "pola",
+    "artists": []
+  },
+  {
+    "date": "2026-12-01",
+    "exhibitionId": "topmuseum-20261201-57b886",
+    "museumId": "topmuseum",
+    "artists": [
+      "atsushi-okada"
+    ]
   }
 ]

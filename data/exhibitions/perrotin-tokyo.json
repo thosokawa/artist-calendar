@@ -18,6 +18,25 @@
     "lastSeenAt": "2026-10-30"
   },
   {
+    "id": "perrotin-tokyo-20261001-0705d6",
+    "museumId": "perrotin-tokyo",
+    "title": "Kelly Beeman",
+    "startDate": "2026-10-01",
+    "endDate": "2026-12-19",
+    "kind": "special",
+    "artists": [
+      "kelly-beeman"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "東京のペロタンで開催されるケリー・ビーマンの個展で、現代的な表現が紹介されています。",
+    "firstSeenAt": "2026-12-01",
+    "lastSeenAt": "2026-12-01",
+    "describedAt": "2026-12-01"
+  },
+  {
     "id": "perrotin-tokyo-20261118-0705d6",
     "museumId": "perrotin-tokyo",
     "title": "Kelly Beeman",
