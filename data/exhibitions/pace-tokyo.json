@@ -15,7 +15,27 @@
     "detailUrl": "https://www.pacegallery.com/galleries/tokyo/",
     "summary": "アリシア・クワデの作品を紹介する個展で、麻布台ヒルズのペース東京にて秋から年末まで開かれる予定です。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-10-30",
+    "lastSeenAt": "2026-12-02",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "pace-tokyo-20270127-724f8a",
+    "museumId": "pace-tokyo",
+    "title": "Irving Penn Photographs 1939–2006",
+    "startDate": "2027-01-27",
+    "endDate": "2027-03-14",
+    "kind": "special",
+    "artists": [
+      "irving-penn"
+    ],
+    "genres": [
+      "写真"
+    ],
+    "detailUrl": "https://www.pacegallery.com/exhibitions/irving-penn-photographs-1939-2006/",
+    "summary": "写真家アーヴィング・ペンが1939年から2006年に残した写真作品を振り返る展覧会です。",
+    "firstSeenAt": "2026-12-02",
+    "lastSeenAt": "2026-12-02",
+    "description": "ペースギャラリー東京で開かれるこの展覧会は、1939年から2006年までのアーヴィング・ペンの写真作品を、キャリア全体にわたって幅広く集めて紹介するものです。ファッション誌での仕事を中心にしながら、肖像、静物、路上の情景など個人的な制作にも目を向け、鮮やかなカラー写真からゼラチン・シルバーやプラチナ・パラディウムによるプリントまで、多様な技法の作品が並びます。会場は東京ならではの視点で、日本の美意識との対話を意識した構成になっています。三宅一生との長年の協働による作品も展示され、国境を越えた交流がうかがえるでしょう。",
+    "describedAt": "2026-12-03"
   }
 ]

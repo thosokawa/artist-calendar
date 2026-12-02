@@ -1456,5 +1456,61 @@
     "artists": [
       "atsushi-okada"
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "exhibitionId": "kyohaku-20270223-f934d9",
+    "museumId": "kyohaku",
+    "artists": []
+  },
+  {
+    "date": "2026-12-02",
+    "exhibitionId": "pace-tokyo-20270127-724f8a",
+    "museumId": "pace-tokyo",
+    "artists": [
+      "irving-penn"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "exhibitionId": "perrotin-tokyo-20270114-dd6b96",
+    "museumId": "perrotin-tokyo",
+    "artists": [
+      "xavier-veilhan"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "exhibitionId": "tagboat-20261204-2e7023",
+    "museumId": "tagboat",
+    "artists": [
+      "yu-tomooka"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "exhibitionId": "tagboat-20261204-dd2b20",
+    "museumId": "tagboat",
+    "artists": [
+      "matthew-mallow"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "exhibitionId": "tagboat-20261120-512738",
+    "museumId": "tagboat",
+    "artists": [
+      "hanae-sato",
+      "yuga-tsukuda"
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "exhibitionId": "tsca-20261205-582180",
+    "museumId": "tsca",
+    "artists": [
+      "enrico-isamu-oyama",
+      "kan-izumi"
+    ]
   }
 ]

@@ -1419,6 +1419,12 @@
     "profile": "ハン・ヨンスは1933年に現在の北朝鮮・開城市で生まれ、1999年に亡くなった写真家です。戦後の韓国を代表する一人とされ、1950年代半ばから1960年代にかけて、朝鮮戦争後のソウルの街と、そこで暮らす人々の姿を独自の視点でとらえました。国内外で個展やグループ展が開かれ、ハーバード大学アジアセンターやインターナショナル・センター・オブ・フォトグラフィーなどで作品が紹介されています。",
     "profileCheckedAt": "2026-11-18"
   },
+  "hanae-sato": {
+    "name": "佐藤はなえ",
+    "nameRomaji": "Hanae Sato",
+    "nameKana": "さとうはなえ",
+    "aliases": []
+  },
   "handeishi-kawakita": {
     "name": "川喜田半泥子",
     "nameRomaji": "Handeishi Kawakita",
@@ -1851,6 +1857,12 @@
   "inez-svensson": {
     "name": "イーネス・スヴェンソン",
     "nameRomaji": "Inez Svensson",
+    "aliases": []
+  },
+  "irving-penn": {
+    "name": "Irving Penn",
+    "nameRomaji": "Irving Penn",
+    "nameKana": "ぺんあーゔぃんぐ",
     "aliases": []
   },
   "isamu-wakabayashi": {
@@ -3326,6 +3338,12 @@
     "nameRomaji": "Matazo Kayama",
     "aliases": [],
     "nameKana": "かやままたぞう"
+  },
+  "matthew-mallow": {
+    "name": "マシューマロ―",
+    "nameRomaji": "Matthew Mallow",
+    "nameKana": "まっしゅーまろー",
+    "aliases": []
   },
   "maurice-utrillo": {
     "name": "ユトリロ",
@@ -5862,6 +5880,12 @@
     "nameRomaji": "William Morris",
     "aliases": []
   },
+  "xavier-veilhan": {
+    "name": "Xavier VEILHAN",
+    "nameRomaji": "Xavier Veilhan",
+    "nameKana": "ゔぇいらんざびえ",
+    "aliases": []
+  },
   "yajuro-takashima": {
     "name": "髙島野十郎",
     "nameRomaji": "Yajuro Takashima",
@@ -6089,6 +6113,18 @@
     "profileSource": "Pace Gallery Tokyo",
     "profile": "奈良美智は1959年に青森県弘前市で生まれ、愛知県立芸術大学大学院で修士号を取得した後、1988年からデュッセルドルフ美術アカデミーで学び、1994年以降はケルンを拠点に制作してきた作家です。子どもを描いた作品が特徴で、反抗や孤独といった感情から静けさや内省までを描き分けています。絵画のほか、ドローイング、写真、大型インスタレーション、陶器やブロンズによる彫刻など幅広い表現に取り組んでいます。東日本大震災以降は、無常や時間、美をテーマにした内省的な作品も手がけています。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "yu-tomooka": {
+    "name": "友岡優",
+    "nameRomaji": "Yu Tomooka",
+    "nameKana": "ともおかゆう",
+    "aliases": []
+  },
+  "yuga-tsukuda": {
+    "name": "佃優河",
+    "nameRomaji": "Yuga Tsukuda",
+    "nameKana": "つくだゆうが",
+    "aliases": []
   },
   "yugo-isaji": {
     "name": "Isaji Yugo",

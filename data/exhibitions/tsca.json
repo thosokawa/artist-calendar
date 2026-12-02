@@ -29,6 +29,27 @@
     "lastSeenAt": "2026-10-29"
   },
   {
+    "id": "tsca-20261205-582180",
+    "museumId": "tsca",
+    "title": "Aero Cosmesi",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-26",
+    "kind": "special",
+    "artists": [
+      "enrico-isamu-oyama",
+      "kan-izumi"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://tsca.jp/ja/exhibition/enrico-isamu-oyama-kan-izumi%ef%bd%9caero-cosmesi/",
+    "summary": "大山エンリコイサムと和泉侃が、南青山のフォレストヒルズ西館で新作を見せる二人展です。",
+    "firstSeenAt": "2026-12-02",
+    "lastSeenAt": "2026-12-02",
+    "description": "大山エンリコイサムは、世界各地で出会った古い品々にクイックターン・ストラクチャーを描き加える〈Found Object〉のシリーズを発表します。本展で支持体に選ばれたのは経年した香水のボトルで、ガラスの傷や金属部の変化に刻まれた時間を受け止めながら、ボトルに残る前の香りを消さず保留するという発想がそのまま作品の出発点になっています。そこへ香りのアーティスト和泉侃が新たなフレグランスを充填し、作品は視覚と嗅覚の両面から組み立てられます。大山のエアロゾルの噴射音を伴うサウンドインスタレーションとあわせ、空間に広がる香りと音が、ボトルという物体を越えて周囲の空気や身体へ作用していく見せ方が本展の特徴です。",
+    "describedAt": "2026-12-03"
+  },
+  {
     "id": "tsca-20261206-582180",
     "museumId": "tsca",
     "title": "Aero Cosmesi",

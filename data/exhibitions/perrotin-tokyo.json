@@ -54,5 +54,24 @@
     "firstSeenAt": "2026-11-06",
     "lastSeenAt": "2026-11-17",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "perrotin-tokyo-20270114-dd6b96",
+    "museumId": "perrotin-tokyo",
+    "title": "Xavier VEILHAN",
+    "startDate": "2027-01-14",
+    "endDate": "2027-03-06",
+    "kind": "special",
+    "artists": [
+      "xavier-veilhan"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "パリを拠点に彫刻や写真などを手がける作家の作品を、東京のペロタンで2027年初頭に紹介する展覧会です。",
+    "firstSeenAt": "2026-12-02",
+    "lastSeenAt": "2026-12-02",
+    "describedAt": "2026-12-03"
   }
 ]
