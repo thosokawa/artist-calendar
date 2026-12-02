@@ -343,7 +343,7 @@ ${facet('museum', '会場', `<div class="venue-kind">${VENUES.map(([k, v]) => `<
 export function requestPage({ site }) {
   return layout({ site, path: '/request/', title: '掲載してほしい施設をリクエスト', description: 'ArtPingに載っていない美術館・ギャラリーを教えてください。', body: `
 ${pageHead('REQUEST', '掲載してほしい施設をリクエスト')}
-<p>ArtPingに載っていない美術館・ギャラリーを教えてください。公式サイトに展覧会の一覧があり、企画展を定期的に開いている施設を順に追加します（貸しギャラリーは対象外です）。</p>
+<p>ArtPingに載っていない美術館・ギャラリーを教えてください。届いたリクエストは毎朝自動で確認し、公式サイトに展覧会の一覧があって企画展を定期的に開いている施設なら、その日のうちに追加します（貸しギャラリーは対象外です）。</p>
 <form id="request" class="request box" method="post" action="/api/request">
 <label>施設名<span class="req">必須</span><input name="name" required maxlength="80" placeholder="例：〇〇ギャラリー"></label>
 <label>公式サイトのURL<input name="url" type="url" maxlength="300" placeholder="https://"></label>
@@ -352,7 +352,7 @@ ${pageHead('REQUEST', '掲載してほしい施設をリクエスト')}
 <p><button type="submit" class="btn big">リクエストを送る</button></p>
 <p class="result" role="status" hidden></p>
 </form>
-<p class="hint">いただいたリクエストはすべて確認しますが、追加をお約束するものではありません。</p>
+<p class="hint">条件に合わない施設は追加されないことがあります。</p>
 <script>
 const f = document.getElementById('request'), out = f.querySelector('.result');
 f.addEventListener('submit', async (e) => {

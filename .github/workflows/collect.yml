@@ -45,6 +45,8 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-24.04
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -52,6 +54,23 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npx playwright install --with-deps chromium
+      - name: Add venues that visitors requested (checked against the site's rules)
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DB_ID=$(npx wrangler@3 d1 list --json | node -e 'const l=JSON.parse(require("fs").readFileSync(0,"utf8"));const d=l.find(x=>x.name==="artist-calendar");process.stdout.write(d?(d.uuid||d.database_id):"")')
+          [ -n "$DB_ID" ] || exit 0
+          printf 'name = "artist-calendar"\n\n[[d1_databases]]\nbinding = "DB"\ndatabase_name = "artist-calendar"\ndatabase_id = "%s"\n' "$DB_ID" > wrangler.toml
+          npx wrangler@3 d1 execute artist-calendar --remote --json --command "SELECT id, name, url, note, created_at FROM venue_requests WHERE reported = 0 ORDER BY id LIMIT 5" > "$RUNNER_TEMP/req.json"
+          node scripts/add-requested-venues.mjs "$RUNNER_TEMP/req.json" "$RUNNER_TEMP/req.md" "$RUNNER_TEMP/req-ids.txt"
+          [ -s "$RUNNER_TEMP/req-ids.txt" ] || exit 0
+          npx wrangler@3 d1 execute artist-calendar --remote --command "UPDATE venue_requests SET reported = 1 WHERE id IN ($(cat "$RUNNER_TEMP/req-ids.txt"))"
+          gh label create venue-request --force >/dev/null
+          gh issue create --title "施設のリクエスト $(date -u +%F)" --label venue-request --body-file "$RUNNER_TEMP/req.md"
       - run: node scripts/collect.mjs ${ONLY:+--only=$ONLY} ${{ inputs.force && '--force' || '' }} ${{ inputs.debug && '--debug' || '' }} ${{ inputs.baseline && '--baseline' || '' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

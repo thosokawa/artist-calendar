@@ -1,4 +1,4 @@
-// "Please add this venue" form (/request/). Stored in D1; the build workflow turns new ones into a GitHub issue.
+// "Please add this venue" form (/request/). Stored in D1; the daily collect workflow checks each one and adds the venue when it fits (scripts/add-requested-venues.mjs).
 const MAX_PER_DAY = 5;
 const clip = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8' } });
