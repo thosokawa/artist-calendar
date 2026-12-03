@@ -15,13 +15,15 @@ export async function onRequestPost({ request, env }) {
   const perUser = new Map();
   const add = (userId, e) => { const l = perUser.get(userId) ?? perUser.set(userId, []).get(userId); if (!l.some((x) => x.id === e.id)) l.push(e); };
   for (const e of recent) {
-    if (!e.slugs.length) continue;
+    // Followers of its artists, and of the venue itself ("m:<museum id>").
+    const keys = [...e.slugs, ...(e.mid ? [`m:${e.mid}`] : [])];
+    if (!keys.length) continue;
     const { results } = await env.DB.prepare(
       `SELECT DISTINCT f.user_id FROM follows f JOIN users u ON u.id = f.user_id AND u.active = 1
-       WHERE f.artist IN (${e.slugs.map(() => '?').join(',')})
+       WHERE f.artist IN (${keys.map(() => '?').join(',')})
        AND f.created_at <= ?
        AND NOT EXISTS (SELECT 1 FROM notified n WHERE n.user_id = f.user_id AND n.exhibition_id = ?)`,
-    ).bind(...e.slugs, `${e.announcedAt} 23:59:59`, e.id).all();
+    ).bind(...keys, `${e.announcedAt} 23:59:59`, e.id).all();
     for (const { user_id } of results) add(user_id, e);
   }
 
@@ -47,7 +49,7 @@ export async function onRequestPost({ request, env }) {
   const errors = [];
   for (const [userId, list] of perUser) {
     try {
-      await lineApi('push', env.LINE_CHANNEL_ACCESS_TOKEN, { to: userId, messages: exhibitionCarousel(list, siteUrl, '登録中の作家や条件に合う、新しい展覧会が発表されました。') });
+      await lineApi('push', env.LINE_CHANNEL_ACCESS_TOKEN, { to: userId, messages: exhibitionCarousel(list, siteUrl, '登録中の作家・施設や条件に合う、新しい展覧会が発表されました。') });
       await env.DB.batch(list.slice(0, 10).map((e) => env.DB.prepare('INSERT OR IGNORE INTO notified (user_id, exhibition_id) VALUES (?, ?)').bind(userId, e.id)));
       sent += 1;
     } catch (e) {

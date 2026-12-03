@@ -1,6 +1,6 @@
 // LINE webhook: friends register artists by sending a name (or the text pre-filled by the website).
 // Replies are free on LINE; only notifications (functions/api/notify.js) count toward the monthly quota.
-import { validSignature, parseText, searchArtists, quickReply, lineApi, HELP, MAX_FOLLOWS, MAX_SEARCHES, SLUG } from '../../src/line.mjs';
+import { validSignature, parseText, searchArtists, quickReply, lineApi, HELP, MAX_FOLLOWS, MAX_SEARCHES, SLUG, MUSEUM_FOLLOW } from '../../src/line.mjs';
 import { parseFilter, filterQuery, alertable, describeFilter } from '../../src/filter.mjs';
 
 async function siteData(request, env, path) {
@@ -19,6 +19,9 @@ async function follows(db, userId) {
 }
 
 async function handle(event, { db, names, museumNames, siteUrl }) {
+  // Follows hold artist slugs and "m:<museum id>" for museums and galleries.
+  const nameOf = (slug) => { const v = MUSEUM_FOLLOW.exec(slug ?? ''); return v ? museumNames[v[1]] : SLUG.test(slug ?? '') ? names[slug] : undefined; };
+  const pageOf = (slug) => { const v = MUSEUM_FOLLOW.exec(slug); return v ? `${siteUrl}/museums/${v[1]}/` : `${siteUrl}/artists/${slug}/`; };
   const userId = event.source?.userId;
   if (!userId) return null;
   if (event.type === 'unfollow') {
@@ -30,8 +33,10 @@ async function handle(event, { db, names, museumNames, siteUrl }) {
 
   let action;
   if (event.type === 'postback') {
-    const [verb, slug] = String(event.postback?.data ?? '').split(':');
-    action = { kind: verb, slug };
+    // "follow:m:mori" keeps its venue prefix, so split at the first colon only.
+    const data = String(event.postback?.data ?? '');
+    const i = data.indexOf(':');
+    action = { kind: i < 0 ? data : data.slice(0, i), slug: i < 0 ? '' : data.slice(i + 1) };
   } else if (event.type === 'message' && event.message?.type === 'text') {
     action = parseText(event.message.text);
   } else {
@@ -39,13 +44,13 @@ async function handle(event, { db, names, museumNames, siteUrl }) {
   }
 
   if (action.kind === 'follow' || action.kind === 'unfollow') {
-    const name = names[action.slug];
-    if (!SLUG.test(action.slug ?? '') || !name) return [{ type: 'text', text: 'その作家が見つかりませんでした。作家名を送ってください。' }];
+    const name = nameOf(action.slug);
+    if (!name) return [{ type: 'text', text: 'その作家・施設が見つかりませんでした。作家名を送ってください。' }];
     if (action.kind === 'follow') {
       const mine = await follows(db, userId);
-      if (!mine.includes(action.slug) && mine.length >= MAX_FOLLOWS) return [{ type: 'text', text: `無料で登録できる作家は${MAX_FOLLOWS}人までです。「一覧」から解除すると入れ替えられます。（もっと登録できる有料プランを準備中です）` }];
+      if (!mine.includes(action.slug) && mine.length >= MAX_FOLLOWS) return [{ type: 'text', text: `無料で登録できる作家・施設は合わせて${MAX_FOLLOWS}件までです。「一覧」から解除すると入れ替えられます。（もっと登録できる有料プランを準備中です）` }];
       await db.prepare('INSERT OR IGNORE INTO follows (user_id, artist) VALUES (?, ?)').bind(userId, action.slug).run();
-      return [{ type: 'text', text: `「${name}」を登録しました。新しい展覧会が決まったらお知らせします。\n今の展覧会: ${siteUrl}/artists/${action.slug}/` }];
+      return [{ type: 'text', text: `「${name}」を登録しました。新しい展覧会が決まったらお知らせします。\n今の展覧会: ${pageOf(action.slug)}` }];
     }
     await db.prepare('DELETE FROM follows WHERE user_id = ? AND artist = ?').bind(userId, action.slug).run();
     return [{ type: 'text', text: `「${name}」の登録を解除しました。` }];
@@ -69,9 +74,9 @@ async function handle(event, { db, names, museumNames, siteUrl }) {
     const searches = await savedSearches(db, userId);
     if (!mine.length && !searches.length) return [{ type: 'text', text: `まだ何も登録していません。\n${HELP}` }];
     const lines = [];
-    if (mine.length) lines.push(`登録中の作家（${mine.length}人）\n${mine.map((s) => `・${names[s] ?? s}`).join('\n')}`);
+    if (mine.length) lines.push(`登録中の作家・施設（${mine.length}件）\n${mine.map((s) => `・${nameOf(s) ?? s}`).join('\n')}`);
     if (searches.length) lines.push(`登録中の条件（${searches.length}件）\n${searches.map((x) => `・${x.label}`).join('\n')}`);
-    const buttons = [...searches.map((x) => ({ text: `解除: ${x.label}`, data: `unsave:${x.id}` })), ...mine.map((s) => ({ text: `解除: ${names[s] ?? s}`, data: `unfollow:${s}` }))];
+    const buttons = [...searches.map((x) => ({ text: `解除: ${x.label}`, data: `unsave:${x.id}` })), ...mine.map((s) => ({ text: `解除: ${nameOf(s) ?? s}`, data: `unfollow:${s}` }))];
     return [{
       type: 'text',
       text: `${lines.join('\n\n')}\n\n解除するには下のボタンを押してください。${buttons.length > 13 ? '（ボタンは最初の13件まで）' : ''}`,

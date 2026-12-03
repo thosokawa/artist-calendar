@@ -117,6 +117,9 @@ test('LINE: signatures, pre-filled follow text, search and the notification caro
 
   assert.deepEqual(parseText(followText('草間彌生', 'yayoi-kusama')), { kind: 'follow', slug: 'yayoi-kusama' });
   assert.deepEqual(parseText('一覧'), { kind: 'list' });
+  const { museumFollowText } = await import('../src/line.mjs');
+  assert.deepEqual(parseText(museumFollowText('森美術館', 'mori')), { kind: 'follow', slug: 'm:mori' });
+  assert.deepEqual(parseText('x [m:Bad!]'), { kind: 'search', query: 'x [m:Bad!]' });
   assert.deepEqual(parseText('草間'), { kind: 'search', query: '草間' });
 
   const names = { 'yayoi-kusama': '草間彌生', 'akira-yamaguchi': '山口 晃', 'akira-minagawa': '皆川明' };

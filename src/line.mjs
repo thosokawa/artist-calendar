@@ -28,12 +28,16 @@ export async function notifyKey(secret) {
 
 /** Text the website pre-fills when someone taps "LINEで通知を受け取る". */
 export const followText = (name, slug) => `${name}の展覧会を通知 [${slug}]`;
+/** Same for a museum or gallery. Its follow is stored as "m:<museum id>" next to artist slugs. */
+export const museumFollowText = (name, id) => `${name}の展覧会を通知 [m:${id}]`;
+export const MUSEUM_FOLLOW = /^m:([a-z0-9][a-z0-9-]{0,39})$/;
 
 const normalize = (s) => String(s).normalize('NFKC').toLowerCase().replace(/[\s・･.=＝]/g, '');
 
 /**
  * What did the person send?
  *   "<name>の展覧会を通知 [slug]"  -> follow that artist
+ *   "<name>の展覧会を通知 [m:id]"  -> follow that museum or gallery
  *   "…[s:<query>]"                -> save a search condition (from the search page)
  *   "一覧" / "登録一覧"             -> list follows and saved conditions
  *   anything else                  -> search artists by name
@@ -42,6 +46,8 @@ export function parseText(text) {
   const t = String(text ?? '').trim();
   const saved = /\[s:([^\]]*)\]\s*$/.exec(t);
   if (saved) return { kind: 'save', query: saved[1] };
+  const venue = /\[(m:[a-z0-9-]+)\]\s*$/.exec(t);
+  if (venue && MUSEUM_FOLLOW.test(venue[1])) return { kind: 'follow', slug: venue[1] };
   const m = /\[([a-z0-9-]+)\]\s*$/.exec(t);
   if (m && SLUG.test(m[1])) return { kind: 'follow', slug: m[1] };
   if (/^(登録)?一覧$|^リスト$/.test(t)) return { kind: 'list' };
@@ -64,7 +70,7 @@ export function quickReply(items) {
   return { items: items.slice(0, 13).map(({ text, data }) => ({ type: 'action', action: { type: 'postback', label: label(text), data, displayText: text } })) };
 }
 
-export const HELP = '好きな作家の名前を送ってください（例: 草間彌生）。登録した作家の新しい展覧会が決まると、ここでお知らせします。\n地域やジャンルで受け取りたいときは、サイトの「探す」で条件を選んで「この条件をLINEで受け取る」を押してください。\n「一覧」と送ると登録中の作家と条件を確認・解除できます。';
+export const HELP = '好きな作家の名前を送ってください（例: 草間彌生）。登録した作家の新しい展覧会が決まると、ここでお知らせします。\n美術館・ギャラリーも、サイトのその施設のページから登録できます。\n地域やジャンルで受け取りたいときは、サイトの「探す」で条件を選んで「この条件をLINEで受け取る」を押してください。\n「一覧」と送ると登録中の作家・施設と条件を確認・解除できます。';
 
 /**
  * Notification for one person: a carousel of new exhibitions, each with buttons to add it to their calendar.

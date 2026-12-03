@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { homePage, artistPage, museumPage, exhibitionPage, searchPage, indexPage, requestPage, areaPage, monthlyPage, weekPage, esc } from '../src/templates.mjs';
 import { GENRES, isSameTour, statusOn } from '../src/exhibitions.mjs';
 import { buildCalendar, exhibitionEvent, googleCalendarUrl, addDays } from '../src/ics.mjs';
-import { followText } from '../src/line.mjs';
+import { followText, museumFollowText } from '../src/line.mjs';
 import { artistProfiles, recommend } from '../src/recommend.mjs';
 import { AREAS } from '../src/filter.mjs';
 import { sha256 } from '../src/text.mjs';
@@ -81,7 +81,9 @@ const museumList = Object.values(museums).sort((a, b) => AREAS.findIndex(([k]) =
 for (const m of museumList) {
   const shows = exhibitions.filter((e) => e.museumId === m.id).sort(byStart);
   const nearby = museumList.filter((n) => n.prefecture === m.prefecture && n.id !== m.id).slice(0, 12);
-  page(`/museums/${m.id}/`, museumPage({ site, m, ctx, shows, nearby }), latest([m.describedAt, m.infoCheckedAt, ...shows.map(touched)]));
+  // Venues we read can be followed on LINE like artists (not closed or unreadable ones: no new shows would reach us).
+  const museumLine = site.lineBasicId && m.status === 'ok' ? `https://line.me/R/oaMessage/${encodeURIComponent(site.lineBasicId)}/?${encodeURIComponent(museumFollowText(m.name, m.id))}` : null;
+  page(`/museums/${m.id}/`, museumPage({ site, m, ctx, shows, nearby, lineUrl: museumLine }), latest([m.describedAt, m.infoCheckedAt, ...shows.map(touched)]));
 }
 // One list per kind (museums, then galleries), each grouped by area.
 const venueChips = (ms) => `<ul class="chips">${ms.map((m) => `<li><a href="/museums/${esc(m.id)}/">${esc(m.name)}</a></li>`).join('')}</ul>`;
@@ -144,7 +146,7 @@ for (const e of exhibitions) {
 const since = addDays(today, -14);
 write('data/recent.json', JSON.stringify(announcements.filter((a) => a.date >= since && exById[a.exhibitionId]).map((a) => {
   const e = exById[a.exhibitionId];
-  return { id: e.id, title: e.title, museum: museums[e.museumId].name, startDate: e.startDate, endDate: e.endDate, slugs: e.artists, artists: e.artists.map((s) => artists[s]?.name ?? s), gcal: gcal(e), announcedAt: a.date, rec: compact(e) };
+  return { id: e.id, title: e.title, museum: museums[e.museumId].name, mid: e.museumId, startDate: e.startDate, endDate: e.endDate, slugs: e.artists, artists: e.artists.map((s) => artists[s]?.name ?? s), gcal: gcal(e), announcedAt: a.date, rec: compact(e) };
 })));
 
 // Artist names, for the LINE bot's search.
