@@ -28,6 +28,8 @@ jobs:
       LINE_CHANNEL_SECRET: ${{ secrets.LINE_CHANNEL_SECRET }}
       LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+      X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
       SITE: https://artping.app
     steps:
       - uses: actions/checkout@v4
@@ -65,6 +67,11 @@ jobs:
       - name: Pass the Claude key to the site (checks visitor comments)
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.ANTHROPIC_API_KEY != '' }}
         run: printf '%s' "$ANTHROPIC_API_KEY" | npx wrangler@3 pages secret put ANTHROPIC_API_KEY --project-name=artist-calendar
+      - name: Pass the X keys to the site (weekly post)
+        if: ${{ env.CLOUDFLARE_API_TOKEN != '' && env.X_CLIENT_ID != '' && env.X_CLIENT_SECRET != '' }}
+        run: |
+          printf '%s' "$X_CLIENT_ID" | npx wrangler@3 pages secret put X_CLIENT_ID --project-name=artist-calendar
+          printf '%s' "$X_CLIENT_SECRET" | npx wrangler@3 pages secret put X_CLIENT_SECRET --project-name=artist-calendar
       - name: Deploy to Cloudflare Pages
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
         run: npx wrangler@3 pages deploy dist --project-name=artist-calendar --branch=main

@@ -1,9 +1,9 @@
 // Weekly social post (Monday morning): "今週はじまる展覧会" with a link to /this-week/.
 // Posts to each service whose secrets are set; without any, or with --dry, it only prints the text.
 //   Bluesky: BLUESKY_HANDLE, BLUESKY_APP_PASSWORD
-//   X:       X_API_KEY, X_API_SECRET, X_ACCESS_TOKEN, X_ACCESS_SECRET
+//   X:       X_CLIENT_SECRET (the site posts for us: functions/api/x/post.js, after the one-time sign-in at /api/x/login)
 import { readFileSync, readdirSync } from 'node:fs';
-import { createHmac, randomBytes } from 'node:crypto';
+import { createHash } from 'node:crypto';
 import { weekStart, weekOpenings, pickForPost, composePost, xLength, bskyLength } from '../src/weekly.mjs';
 
 const dry = process.argv.includes('--dry');
@@ -44,26 +44,18 @@ async function bluesky(text) {
   console.log('Bluesky: posted', r.uri);
 }
 
-// X: POST /2/tweets with OAuth 1.0a user context (the JSON body is not part of the signature).
+// X: the site holds the X sign-in and posts for us.
 async function x(text) {
-  const endpoint = 'https://api.x.com/2/tweets';
-  const enc = (s) => encodeURIComponent(s).replace(/[!'()*]/g, (c) => `%${c.charCodeAt(0).toString(16).toUpperCase()}`);
-  const oauth = {
-    oauth_consumer_key: env.X_API_KEY, oauth_nonce: randomBytes(16).toString('hex'), oauth_signature_method: 'HMAC-SHA1',
-    oauth_timestamp: String(Math.floor(Date.now() / 1000)), oauth_token: env.X_ACCESS_TOKEN, oauth_version: '1.0',
-  };
-  const params = Object.keys(oauth).sort().map((k) => `${enc(k)}=${enc(oauth[k])}`).join('&');
-  const base = ['POST', enc(endpoint), enc(params)].join('&');
-  oauth.oauth_signature = createHmac('sha1', `${enc(env.X_API_SECRET)}&${enc(env.X_ACCESS_SECRET)}`).update(base).digest('base64');
-  const header = `OAuth ${Object.keys(oauth).sort().map((k) => `${enc(k)}="${enc(oauth[k])}"`).join(', ')}`;
-  const r = await fetch(endpoint, { method: 'POST', headers: { authorization: header, 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
-  if (!r.ok) throw new Error(`X: ${r.status} ${await r.text()}`);
-  console.log('X: posted', (await r.json()).data?.id);
+  const key = createHash('sha256').update(`${env.X_CLIENT_SECRET}:post`).digest('hex');
+  const r = await fetch(`${site.baseUrl}/api/x/post`, { method: 'POST', headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' }, body: JSON.stringify({ text }) });
+  const body = await r.text();
+  if (!r.ok) throw new Error(`X: ${r.status} ${body}`);
+  console.log('X: posted', JSON.parse(body).data?.id);
 }
 
 const targets = [
   ['Bluesky', env.BLUESKY_HANDLE && env.BLUESKY_APP_PASSWORD, (t) => bskyLength(t) <= 300, bluesky],
-  ['X', env.X_API_KEY && env.X_API_SECRET && env.X_ACCESS_TOKEN && env.X_ACCESS_SECRET, (t) => xLength(t) <= 280, x],
+  ['X', env.X_CLIENT_SECRET, (t) => xLength(t) <= 280, x],
 ];
 for (const [name, ready, fits, send] of targets) {
   const text = post(fits);
