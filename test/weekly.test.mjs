@@ -18,7 +18,7 @@ test('weekOpenings keeps Monday to Sunday starts', () => {
 
 test('pickForPost prefers museums and contemporary art, one per venue', () => {
   const xs = [ex(1, 'b', '2026-12-01', { genres: ['現代美術'] }), ex(2, 'a', '2026-12-02'), ex(3, 'a', '2026-12-03', { genres: ['現代美術'] }), ex(4, 'c', '2026-12-04')];
-  assert.deepEqual(pickForPost(xs, museums, 2).map((e) => e.id), [3, 4]);
+  assert.deepEqual(pickForPost(xs, museums, 2).map((e) => e.id), [1, 3]); // contemporary gallery show beats a plain museum one
 });
 
 test('composePost fits the X limit with long titles', () => {
