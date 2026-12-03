@@ -55,7 +55,7 @@ const cut = (s, k) => ([...s].length > k ? `${[...s].slice(0, k - 1).join('')}�
 
 // The post text. Titles are shortened, then items dropped, until it fits `fits`.
 export function composePost({ picks, total, monday, url, fits }) {
-  const head = `今週はじまる展覧会（${md(monday)}〜${md(addDays(monday, 6))}）`;
+  const head = `【今週はじまる おすすめ展覧会】${md(monday)}〜${md(addDays(monday, 6))}`;
   const build = (items, k, tags) => {
     const lines = items.map(({ e, venue }) => `・${venue}「${cut(e.title, k)}」${md(e.startDate)}〜`);
     const rest = total - items.length;
