@@ -20,7 +20,8 @@ const picks = pickForPost(openings, museums).map((e) => ({ e, venue: museums[e.m
 const url = `${site.baseUrl}/this-week/`;
 const post = (fits) => composePost({ picks, total: openings.length, monday, url, fits });
 
-const env = process.env;
+// Trimmed: pasted secrets often carry a stray space or newline.
+const env = Object.fromEntries(Object.entries(process.env).map(([k, v]) => [k, v?.trim()]));
 let failed = false;
 
 // Bluesky: app password session, link facet + link card.
