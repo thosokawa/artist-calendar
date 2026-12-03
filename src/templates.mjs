@@ -76,7 +76,7 @@ ${line ? `<a class="btn line small" href="${esc(line)}" rel="nofollow" data-trac
 <footer><div class="foot-in"><span class="foot-brand">${esc(site.name)}</span>
 <p>展覧会情報は各美術館・ギャラリーの公式サイトをもとに自動で集めています。お出かけ前に必ず公式サイトをご確認ください。</p>
 <p class="areas">${AREAS.map(([k, label]) => `<a href="/areas/${k}/">${esc(label)}の展覧会</a>`).join(' · ')}</p>
-<p><a href="/monthly/">月別の展覧会</a> · <a href="/about/">このサイトについて</a> · <a href="/request/">施設のリクエスト</a> · <a href="/privacy/">プライバシー</a></p></div></footer>
+<p><a href="/this-week/">今週はじまる展覧会</a> · <a href="/monthly/">月別の展覧会</a> · <a href="/about/">このサイトについて</a> · <a href="/request/">施設のリクエスト</a> · <a href="/privacy/">プライバシー</a></p></div></footer>
 <script>document.addEventListener('click', (e) => { const a = e.target.closest('[data-track]'); if (a && a.getAttribute('href') && navigator.sendBeacon) navigator.sendBeacon('/api/click', JSON.stringify({ k: a.dataset.track, p: location.pathname })); });</script>
 ${body.includes('nb-run') ? '<script type="module" src="/assets/notify-motion.js"></script>\n' : ''}${body.includes('search-big') ? '<script type="module" src="/assets/suggest.js"></script>\n' : ''}</body></html>
 `;
@@ -209,7 +209,7 @@ ${step('03', '新着情報が届く', '新しい展覧会が発表された日�
 <h2>新しく発表された展覧会</h2>${list(recent, ctx)}
 <h2>まもなく終了</h2>${list(endingSoon, ctx)}
 <h2>これから始まる展覧会</h2>${list(upcoming, ctx)}
-<p class="more-search"><a href="/monthly/${ctx.today.slice(0, 7)}/">${+ctx.today.slice(5, 7)}月に始まる展覧会・終わる展覧会のまとめ →</a></p>
+<p class="more-search"><a href="/this-week/">今週はじまる展覧会 →</a> · <a href="/monthly/${ctx.today.slice(0, 7)}/">${+ctx.today.slice(5, 7)}月に始まる展覧会・終わる展覧会のまとめ →</a></p>
 <h2>展覧会の多い作家</h2><ul class="chips">${topArtists.map((s) => `<li><a href="/artists/${esc(s)}/">${esc(ctx.artists[s].name)}</a></li>`).join('')}</ul>
 </div>` });
 }
@@ -386,6 +386,17 @@ ${nav}
 <h2>${label}に始まる展覧会</h2>${opening.length ? byArea(opening).map(([a, xs]) => `<h3 class="year">${esc(a)}</h3>${rows(xs, ctx)}`).join('') : '<p class="empty">いまのところありません。</p>'}
 <h2>${label}で終わる展覧会</h2>${closing.length ? byArea(closing).map(([a, xs]) => `<h3 class="year">${esc(a)}</h3>${rows(xs, ctx)}`).join('') : '<p class="empty">いまのところありません。</p>'}
 ${nav}` });
+}
+
+export function weekPage({ site, ctx, monday, sunday, openings }) {
+  const md = (d) => `${+d.slice(5, 7)}月${+d.slice(8)}日`;
+  const byArea = AREAS.map(([k, name]) => [name, openings.filter((e) => ctx.museums[e.museumId].area === k)]).filter(([, ys]) => ys.length);
+  const label = `${md(monday)}〜${md(sunday)}`;
+  return layout({ site, path: '/this-week/', title: '今週はじまる展覧会', description: `${label}に始まる展覧会${openings.length}件を、地域ごとにまとめました。毎週月曜に更新します。`, body: `
+${pageHead('THIS WEEK', '今週はじまる展覧会')}
+<p class="lede">${label}に始まる展覧会は${openings.length}件です。地域ごとに開幕日の順で並べています。毎週月曜に新しい週に切り替わります。</p>
+${byArea.length ? byArea.map(([a, xs]) => `<h2>${esc(a)}（${xs.length}件）</h2>${rows(xs, ctx)}`).join('') : '<p class="empty">今週始まる展覧会は、いまのところありません。</p>'}
+<p class="month-nav"><a href="/monthly/${monday.slice(0, 7)}/">${+monday.slice(5, 7)}月の展覧会をすべて見る</a></p>` });
 }
 
 export function indexPage({ site, path, title, html }) {

@@ -2,13 +2,14 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { homePage, artistPage, museumPage, exhibitionPage, searchPage, indexPage, requestPage, areaPage, monthlyPage, esc } from '../src/templates.mjs';
+import { homePage, artistPage, museumPage, exhibitionPage, searchPage, indexPage, requestPage, areaPage, monthlyPage, weekPage, esc } from '../src/templates.mjs';
 import { GENRES, isSameTour, statusOn } from '../src/exhibitions.mjs';
 import { buildCalendar, exhibitionEvent, googleCalendarUrl, addDays } from '../src/ics.mjs';
 import { followText } from '../src/line.mjs';
 import { artistProfiles, recommend } from '../src/recommend.mjs';
 import { AREAS } from '../src/filter.mjs';
 import { sha256 } from '../src/text.mjs';
+import { weekStart, weekOpenings } from '../src/weekly.mjs';
 
 const root = process.env.ART_ROOT ?? join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -117,6 +118,13 @@ months.forEach((ym, i) => {
   page(`/monthly/${ym}/`, monthlyPage({ site, ym, ctx, opening, closing, ongoing, intro: note.intro, prev: months[i - 1], next: months[i + 1] }), latest([note.writtenAt, ...opening.map(touched)]));
 });
 page('/monthly/', indexPage({ site, path: '/monthly/', title: '月別の展覧会', html: `<p class="lede">月ごとに、始まる展覧会と終わる展覧会をまとめています。</p><ul class="rows">${[...monthIndex].reverse().map(([ym, o, c]) => `<li><span class="what"><a href="/monthly/${ym}/">${+ym.slice(0, 4)}年${+ym.slice(5)}月の展覧会</a><span class="meta">始まる展覧会${o}件・終わる展覧会${c}件</span></span></li>`).join('')}</ul>` }));
+
+// This week's openings (Monday to Sunday). The weekly social post links here.
+{
+  const monday = weekStart(today);
+  const openings = weekOpenings(exhibitions, museums, monday);
+  page('/this-week/', weekPage({ site, ctx, monday, sunday: addDays(monday, 6), openings }), latest(openings.map(touched)));
+}
 
 // Exhibitions, each with a one-event calendar file for "add to my calendar".
 const gcal = (e) => googleCalendarUrl(e, { museum: museums[e.museumId], siteUrl: site.baseUrl });

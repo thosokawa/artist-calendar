@@ -1,0 +1,31 @@
+# Weekly social post (Monday 08:00 JST): "今週はじまる展覧会" with a link to /this-week/.
+# Posts to Bluesky and/or X when their secrets are set (see scripts/social-post.mjs); otherwise only prints the text.
+# The daily build at 00:05 JST has already switched /this-week/ to the new week.
+name: social-post
+on:
+  schedule:
+    - cron: '0 23 * * 0'
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: '投稿せずに文面だけ表示する'
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    env:
+      BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+      BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+      X_API_KEY: ${{ secrets.X_API_KEY }}
+      X_API_SECRET: ${{ secrets.X_API_SECRET }}
+      X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+      X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/social-post.mjs ${{ inputs.dry && '--dry' || '' }}
