@@ -1512,5 +1512,25 @@
       "enrico-isamu-oyama",
       "kan-izumi"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "exhibitionId": "icc-20261205-f69c7f",
+    "museumId": "icc",
+    "artists": []
+  },
+  {
+    "date": "2026-12-03",
+    "exhibitionId": "kyotocity-kyocera-20261009-5ee718",
+    "museumId": "kyotocity-kyocera",
+    "artists": []
+  },
+  {
+    "date": "2026-12-03",
+    "exhibitionId": "kyotocity-kyocera-20270424-90afed",
+    "museumId": "kyotocity-kyocera",
+    "artists": [
+      "keita-morimoto"
+    ]
   }
 ]
