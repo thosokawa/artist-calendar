@@ -1532,5 +1532,53 @@
     "artists": [
       "keita-morimoto"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "exhibitionId": "ehime-art-20270213-8823d8",
+    "museumId": "ehime-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-05",
+    "exhibitionId": "gallery-ug-20261230-44fcff",
+    "museumId": "gallery-ug",
+    "artists": []
+  },
+  {
+    "date": "2026-12-05",
+    "exhibitionId": "gifu-art-20270105-fc54f8",
+    "museumId": "gifu-art",
+    "artists": [
+      "max-klinger"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "exhibitionId": "senoku-tokyo-20270410-b32556",
+    "museumId": "senoku-tokyo",
+    "artists": []
+  },
+  {
+    "date": "2026-12-05",
+    "exhibitionId": "senoku-tokyo-20270605-d4a8eb",
+    "museumId": "senoku-tokyo",
+    "artists": [
+      "okoku-konoshima"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "exhibitionId": "senoku-tokyo-20270918-81b3f4",
+    "museumId": "senoku-tokyo",
+    "artists": []
+  },
+  {
+    "date": "2026-12-05",
+    "exhibitionId": "tomio-koyama-20261219-c08eeb",
+    "museumId": "tomio-koyama",
+    "artists": [
+      "xu-ning"
+    ]
   }
 ]

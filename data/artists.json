@@ -757,7 +757,9 @@
     "name": "クララ・スピリアールト",
     "nameRomaji": "Clara Spilliaert",
     "nameKana": "くららすぴりあーると",
-    "aliases": []
+    "aliases": [
+      "Clara SPILLIAERT"
+    ]
   },
   "claude-monet": {
     "name": "クロード・モネ",
@@ -3363,7 +3365,10 @@
   "max-klinger": {
     "name": "クリンガー",
     "nameRomaji": "Max Klinger",
-    "aliases": []
+    "aliases": [
+      "マックス・クリンガー"
+    ],
+    "nameKana": "まっくすくりんがー"
   },
   "mayuko-inui": {
     "name": "乾 真裕子",
@@ -4274,6 +4279,12 @@
     "name": "ロバート・クシュナー",
     "nameRomaji": "Robert Kushner",
     "nameKana": "くしゅなーろばーと",
+    "aliases": []
+  },
+  "robert-rauschenberg": {
+    "name": "ロバート・ラウシェンバーグ",
+    "nameRomaji": "Robert Rauschenberg",
+    "nameKana": "ろばーとらうしぇんばーぐ",
     "aliases": []
   },
   "rocho-mizuno": {
@@ -5890,6 +5901,12 @@
     "name": "Xavier VEILHAN",
     "nameRomaji": "Xavier Veilhan",
     "nameKana": "ゔぇいらんざびえ",
+    "aliases": []
+  },
+  "xu-ning": {
+    "name": "シュ・ニン（許寧）",
+    "nameRomaji": "Xu Ning",
+    "nameKana": "しゅにん",
     "aliases": []
   },
   "yajuro-takashima": {

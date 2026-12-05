@@ -55,7 +55,7 @@
     "detailUrl": "https://www.tomiokoyamagallery.com/exhibitions/moonflower/",
     "summary": "川島秀明と福井篤の二人が作品を並べて見せる展覧会で、小山登美夫ギャラリー六本木で開かれます。",
     "firstSeenAt": "2026-11-12",
-    "lastSeenAt": "2026-11-20",
+    "lastSeenAt": "2026-12-05",
     "describedAt": "2026-11-12"
   },
   {
@@ -74,7 +74,27 @@
     "detailUrl": "https://www.tomiokoyamagallery.com/exhibitions/%e3%80%8cdressing-up%ef%bc%81%e3%80%8d/",
     "summary": "天王洲の会場で西ノ宮佳代が新作を発表する個展で、装いをテーマにした作品世界を紹介します。",
     "firstSeenAt": "2026-11-20",
-    "lastSeenAt": "2026-11-20",
+    "lastSeenAt": "2026-12-05",
     "describedAt": "2026-11-20"
+  },
+  {
+    "id": "tomio-koyama-20261219-c08eeb",
+    "museumId": "tomio-koyama",
+    "title": "To the people of a thousand years from now 千年先の人たちへ",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-30",
+    "kind": "special",
+    "artists": [
+      "xu-ning"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.tomiokoyamagallery.com/exhibitions/xu_ning_2026/",
+    "summary": "千年先の人々に向けた思いを、シュ・ニンが京橋の会場でひとつの作品群として形にする個展です。",
+    "firstSeenAt": "2026-12-05",
+    "lastSeenAt": "2026-12-05",
+    "description": "本展では、作家シュ・ニン（許寧）の新作を中心に、過去の作品も交えて構成されています。作家は日々の暮らしで出会う自然の美しさや生命の営みに目を向け、中国の古典文学や思想から影響を受けながら絵画を制作してきました。新作の自画像は、42歳の誕生日に撮影された写真をきっかけに生まれ、理想化されない自分をありのままに描こうとする姿勢が示されています。また、千年という長い時間の中で変わらず続くものとして、月の光や花、鳥や虫といった自然と、人々が愛や美を求める心を見つめた作品もあります。過去の詩人の言葉を受け継ぎながら、限りある人生で絵画を描く意味を問い続ける作家の思いに触れられる展示です。",
+    "describedAt": "2026-12-05"
   }
 ]
