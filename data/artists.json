@@ -1683,6 +1683,12 @@
     "aliases": [],
     "nameKana": "まなべひろし"
   },
+  "hiroshi-noda": {
+    "name": "野田弘志",
+    "nameRomaji": "Hiroshi Noda",
+    "nameKana": "のだひろし",
+    "aliases": []
+  },
   "hiroshi-senju": {
     "name": "千住博",
     "nameRomaji": "Hiroshi Senju",
@@ -5004,6 +5010,12 @@
     "nameRomaji": "Soshi Matsunobe",
     "aliases": [],
     "nameKana": "まつのべそうし"
+  },
+  "sosuke-morimoto": {
+    "name": "森本草介",
+    "nameRomaji": "Sosuke Morimoto",
+    "nameKana": "もりもとそうすけ",
+    "aliases": []
   },
   "stanislav-libensky": {
     "name": "スタニスラフ・リベンスキー",
