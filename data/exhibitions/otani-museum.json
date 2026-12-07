@@ -37,5 +37,22 @@
     "firstSeenAt": "2026-10-18",
     "lastSeenAt": "2026-10-30",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "otani-museum-20270116-8209ab",
+    "museumId": "otani-museum",
+    "title": "2025年度受贈新収蔵品展「コレクション ☆ エイト」館蔵作家研究 大石輝一",
+    "startDate": "2027-01-16",
+    "endDate": "2027-03-07",
+    "kind": "collection",
+    "artists": [
+      "kiichi-oishi"
+    ],
+    "genres": [],
+    "detailUrl": "https://otanimuseum.jp/exhibition_270116.html",
+    "summary": "美術館が新たに受け入れた収蔵品を紹介し、館蔵作家として所蔵する大石輝一の仕事を取り上げる展覧会です。",
+    "firstSeenAt": "2026-12-07",
+    "lastSeenAt": "2026-12-07",
+    "describedAt": "2026-12-07"
   }
 ]

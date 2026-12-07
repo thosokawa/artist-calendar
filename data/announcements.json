@@ -1589,5 +1589,21 @@
       "hiroshi-noda",
       "sosuke-morimoto"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "exhibitionId": "momaw-20260804-8911c0",
+    "museumId": "momaw",
+    "artists": [
+      "osamu-kokufu"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "exhibitionId": "otani-museum-20270116-8209ab",
+    "museumId": "otani-museum",
+    "artists": [
+      "kiichi-oishi"
+    ]
   }
 ]
