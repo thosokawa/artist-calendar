@@ -1605,5 +1605,75 @@
     "artists": [
       "kiichi-oishi"
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "fukushima-art-20280321-32ba7e",
+    "museumId": "fukushima-art",
+    "artists": [
+      "yoko-sano"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "gifu-art-20270105-8ff9e0",
+    "museumId": "gifu-art",
+    "artists": [
+      "odilon-redon"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "kaikai-kiki-gallery-20261212-8c46fd",
+    "museumId": "kaikai-kiki-gallery",
+    "artists": [
+      "hideki-maekawa"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "niigata-kinbi-20270302-cb4c8e",
+    "museumId": "niigata-kinbi",
+    "artists": []
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "osaka-city-art-20271016-efaa2c",
+    "museumId": "osaka-city-art",
+    "artists": [
+      "alphonse-mucha"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "perrotin-tokyo-20270113-dd6b96",
+    "museumId": "perrotin-tokyo",
+    "artists": [
+      "xavier-veilhan"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "shiga-art-20261209-cf55db",
+    "museumId": "shiga-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "shiga-art-20261222-80e274",
+    "museumId": "shiga-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "shiga-art-20270216-bc5b02",
+    "museumId": "shiga-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-08",
+    "exhibitionId": "ycam-20260711-a27130",
+    "museumId": "ycam",
+    "artists": []
   }
 ]

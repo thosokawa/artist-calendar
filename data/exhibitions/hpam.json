@@ -22,7 +22,7 @@
   {
     "id": "hpam-20261017-2fea72",
     "museumId": "hpam",
-    "title": "第３期 コレクション・フォーカス：山を描く 佐々木邦彦―知られざる絵と言葉／戦前戦後の前衛―特別展「没後30年 菅井汲」にちなんで",
+    "title": "コレクション・フォーカス：山を描く 佐々木邦彦―知られざる絵と言葉／戦前戦後の前衛",
     "startDate": "2026-10-17",
     "endDate": "2027-01-17",
     "kind": "collection",
@@ -37,7 +37,7 @@
     "detailUrl": null,
     "summary": "広島出身の日本画家佐々木邦彦の絵と文筆を初めて回顧し、菅井汲ら戦前戦後の前衛作品もあわせて紹介する。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-10-17",
+    "lastSeenAt": "2026-12-08",
     "describedAt": "2026-11-08"
   },
   {
@@ -59,7 +59,7 @@
     "detailUrl": null,
     "summary": "昭和のキャバレー王福富太郎が集めた美人画や明治以降の油彩画を通して、その収集の魅力に迫る展覧会。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-10-17",
+    "lastSeenAt": "2026-12-08",
     "describedAt": "2026-11-08"
   },
   {
@@ -69,12 +69,16 @@
     "startDate": "2027-01-22",
     "endDate": "2027-04-18",
     "kind": "collection",
-    "artists": [],
-    "genres": [],
+    "artists": [
+      "yukiya-tsuzuki"
+    ],
+    "genres": [
+      "工芸"
+    ],
     "detailUrl": null,
     "summary": "推し活をテーマに所蔵品との新たな付き合い方を提案するとともに、令和7年度の新収蔵作品を初披露する。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-10-17",
+    "lastSeenAt": "2026-12-08",
     "describedAt": "2026-11-08"
   }
 ]

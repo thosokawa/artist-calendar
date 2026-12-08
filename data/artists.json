@@ -198,10 +198,13 @@
   "alphonse-mucha": {
     "name": "アルフォンス・ミュシャ",
     "nameRomaji": "Alphonse Mucha",
-    "aliases": [],
+    "aliases": [
+      "ミュシャ"
+    ],
     "website": "https://www.muchafoundation.org/en",
     "snsCheckedAt": "2026-10-27",
-    "profileCheckedAt": "2026-11-18"
+    "profileCheckedAt": "2026-11-18",
+    "nameKana": "みゅしゃ"
   },
   "amedeo-modigliani": {
     "name": "アメデオ・モディリアーニ",
@@ -1608,6 +1611,12 @@
     "profileUrl": "https://www.imuraart.com/artist/works/post_25.html",
     "profileSource": "イムラアートギャラリー",
     "profileCheckedAt": "2026-11-18"
+  },
+  "hideki-maekawa": {
+    "name": "前川秀樹",
+    "nameRomaji": "Hideki Maekawa",
+    "nameKana": "まえかわひでき",
+    "aliases": []
   },
   "hideki-makiguchi": {
     "name": "牧口英樹",
@@ -4096,7 +4105,8 @@
     "name": "ゴーガン",
     "nameRomaji": "Paul Gauguin",
     "aliases": [
-      "ゴーギャン"
+      "ゴーギャン",
+      "ポール・ゴーギャン"
     ],
     "snsCheckedAt": "2026-10-20",
     "nameKana": "ぽーるごーぎゃん",
@@ -6055,6 +6065,12 @@
     "profile": "1933年に東京で生まれ、1950年代にニューヨークの前衛芸術の中心的存在として活動を始めた作家です。美術、音楽、映像、詩、パフォーマンスなど多様な表現を用い、政治や社会の矛盾に切り込んできました。観客が参加して完成するパフォーマンス作品を開拓し、コンセプチュアル・アートの先駆者として知られています。2001年にアメリカ美術批評家国際協会の賞を受け、2009年にはヴェネチア・ビエンナーレで金獅子賞（生涯業績部門）を受賞しました。",
     "profileCheckedAt": "2026-11-18"
   },
+  "yoko-sano": {
+    "name": "佐野洋子",
+    "nameRomaji": "Yoko Sano",
+    "nameKana": "さのようこ",
+    "aliases": []
+  },
   "yoko-segawa": {
     "name": "瀬川葉子",
     "nameRomaji": "Yoko Segawa",
@@ -6285,6 +6301,12 @@
     "profileSource": "ギャラリーヤマキファインアート",
     "profile": "1950年名古屋市生まれで、現在は大阪市在住の作家です。「音」を「かたち」として捉えたサウンド・オブジェを中心に、人間の知覚を呼び起こす作品を発表しています。作品を通して外界の新たな認識の仕方を見出すことを鑑賞者の感覚に委ねる姿勢が特徴で、インスタレーションやパフォーマンスを通して空間での音の体験を広げています。1975年に大阪芸術大学音楽科を卒業し、現在は京都造形大学の教授も務めています。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "yukiya-tsuzuki": {
+    "name": "都筑幸哉",
+    "nameRomaji": "Yukiya Tsuzuki",
+    "nameKana": "つづきゆきや",
+    "aliases": []
   },
   "yuko-mohri": {
     "name": "毛利悠子",

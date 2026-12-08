@@ -56,6 +56,25 @@
     "describedAt": "2026-11-08"
   },
   {
+    "id": "perrotin-tokyo-20270113-dd6b96",
+    "museumId": "perrotin-tokyo",
+    "title": "Xavier VEILHAN",
+    "startDate": "2027-01-13",
+    "endDate": "2027-03-06",
+    "kind": "special",
+    "artists": [
+      "xavier-veilhan"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "彫刻やインスタレーションで知られるフランス人作家が、東京の会場で新作を含む作品を発表する個展です。",
+    "firstSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-08",
+    "describedAt": "2026-12-08"
+  },
+  {
     "id": "perrotin-tokyo-20270114-dd6b96",
     "museumId": "perrotin-tokyo",
     "title": "Xavier VEILHAN",
