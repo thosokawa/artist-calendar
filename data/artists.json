@@ -2156,7 +2156,9 @@
     "name": "三成花奈｜Kana Mitsunari",
     "nameRomaji": "Kana Mitsunari",
     "nameKana": "みつなりかな",
-    "aliases": []
+    "aliases": [
+      "三成花奈"
+    ]
   },
   "kana-ueda": {
     "name": "上田 佳奈",
@@ -2389,6 +2391,12 @@
     "nameKana": "しぶやけいいちろう",
     "aliases": []
   },
+  "keiji-ichinoki": {
+    "name": "市ノ木慶治",
+    "nameRomaji": "Keiji Ichinoki",
+    "nameKana": "いちのきけいじ",
+    "aliases": []
+  },
   "keiji-izumi": {
     "name": "泉 啓司",
     "nameRomaji": "Keiji Izumi",
@@ -2434,6 +2442,12 @@
     "name": "渓雪",
     "nameRomaji": "Keisetsu",
     "nameKana": "けいせつ",
+    "aliases": []
+  },
+  "keisuke-azuma": {
+    "name": "Keisuke Azuma",
+    "nameRomaji": "Keisuke Azuma",
+    "nameKana": "あずまけいすけ",
     "aliases": []
   },
   "keisuke-katsuki": {
@@ -2493,6 +2507,12 @@
     "profileUrl": "https://www.tagboat.com/products/list.php?author_id=11020",
     "profileSource": "タグボート",
     "profileCheckedAt": "2026-11-18"
+  },
+  "kenichi-hoshine": {
+    "name": "Kenichi Hoshine",
+    "nameRomaji": "Kenichi Hoshine",
+    "nameKana": "ほしねけんいち",
+    "aliases": []
   },
   "kenji-kohiyama": {
     "name": "小檜山賢二",
@@ -2690,6 +2710,12 @@
     "nameRomaji": "Koami Nagashige",
     "aliases": [],
     "nameKana": "こうあみながしげ"
+  },
+  "kodai-mishiro": {
+    "name": "三代宏大",
+    "nameRomaji": "Kodai Mishiro",
+    "nameKana": "みしろこうだい",
+    "aliases": []
   },
   "kodai-nakahara": {
     "name": "中原浩大",
@@ -3529,6 +3555,12 @@
     "nameKana": "たじまみか",
     "aliases": []
   },
+  "mikaze-nonaka": {
+    "name": "野中実風",
+    "nameRomaji": "Mikaze Nonaka",
+    "nameKana": "のなかみかぜ",
+    "aliases": []
+  },
   "miki-ikeda": {
     "name": "池田美樹",
     "nameRomaji": "Miki Ikeda",
@@ -3706,6 +3738,12 @@
     "name": "黒宮 菜菜",
     "nameRomaji": "Nana Kuromiya",
     "nameKana": "くろみやなな",
+    "aliases": []
+  },
+  "nana-yokono": {
+    "name": "横野奈々",
+    "nameRomaji": "Nana Yokono",
+    "nameKana": "よこのなな",
     "aliases": []
   },
   "nanako-ishihara": {
@@ -5975,6 +6013,12 @@
     "aliases": [],
     "nameKana": "ひらまつやすき",
     "snsCheckedAt": "2026-10-27"
+  },
+  "yasuko-hirano": {
+    "name": "Yasuko Hirano",
+    "nameRomaji": "Yasuko Hirano",
+    "nameKana": "ひらのやすこ",
+    "aliases": []
   },
   "yasumasa-morimura": {
     "name": "森村泰昌",

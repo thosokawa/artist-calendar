@@ -1675,5 +1675,45 @@
     "exhibitionId": "ycam-20260711-a27130",
     "museumId": "ycam",
     "artists": []
+  },
+  {
+    "date": "2026-12-09",
+    "exhibitionId": "aisho-20270109-6bba5d",
+    "museumId": "aisho",
+    "artists": [
+      "keisuke-azuma",
+      "kenichi-hoshine",
+      "yasuko-hirano"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "exhibitionId": "biscuit-gallery-20270116-d8af21",
+    "museumId": "biscuit-gallery",
+    "artists": [
+      "mikaze-nonaka",
+      "kodai-mishiro",
+      "nana-yokono"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "exhibitionId": "ehime-art-20261010-acdf3d",
+    "museumId": "ehime-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-09",
+    "exhibitionId": "nagoya-20261210-1c43ac",
+    "museumId": "nagoya",
+    "artists": []
+  },
+  {
+    "date": "2026-12-09",
+    "exhibitionId": "nagoya-20261210-42f461",
+    "museumId": "nagoya",
+    "artists": [
+      "keiji-ichinoki"
+    ]
   }
 ]
