@@ -1715,5 +1715,69 @@
     "artists": [
       "keiji-ichinoki"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "biscuit-gallery-20270103-690716",
+    "museumId": "biscuit-gallery",
+    "artists": []
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "hachinohe-art-20270309-ddc498",
+    "museumId": "hachinohe-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "hokkaido-modern-20261210-db19bb",
+    "museumId": "hokkaido-modern",
+    "artists": []
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "kyohaku-20270810-4c15a7",
+    "museumId": "kyohaku",
+    "artists": []
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "nagasaki-art-20270128-30c74a",
+    "museumId": "nagasaki-art",
+    "artists": [
+      "yasutake-funakoshi"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "nagasaki-art-20270210-827950",
+    "museumId": "nagasaki-art",
+    "artists": [
+      "kimi-shimauchi"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "teien-20270703-4244c8",
+    "museumId": "teien",
+    "artists": [
+      "rene-lalique"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "teien-20271009-ed706a",
+    "museumId": "teien",
+    "artists": [
+      "ayao-yamana"
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "exhibitionId": "teien-20280122-f6835c",
+    "museumId": "teien",
+    "artists": [
+      "chiyo-tanaka"
+    ]
   }
 ]

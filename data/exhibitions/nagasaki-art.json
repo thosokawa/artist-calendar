@@ -53,11 +53,50 @@
     "genres": [
       "日本画"
     ],
-    "detailUrl": "https://www.nagasaki-museum.jp/archives/exhibition_post/30725",
+    "detailUrl": "https://www.nagasaki-museum.jp/exhibition/future-exhibition",
     "summary": "シーピー化成所蔵の日本画約80点で、大観・春草から杉山寧へ至る近代以降の日本画の歩みをたどる展覧会。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-12-09",
+    "lastSeenAt": "2026-12-10",
     "description": "本展は、岡山県井原市のシーピー化成株式会社が所蔵する約80点の日本画を、ひろしま美術館への寄託作品によって紹介する展覧会です。日本画の草創期を支えた横山大観や菱田春草から、画壇の改革を進めた杉山寧までの作品をたどり、近代以降の日本画の流れを見渡せる構成になっています。作品からは、伝統と革新の間で模索を重ねた画家たちの創作の姿が感じられます。一人ひとりの個性が際立つ多彩な表現を比べながら鑑賞できる点が、見どころといえるでしょう。",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "nagasaki-art-20270128-30c74a",
+    "museumId": "nagasaki-art",
+    "title": "舟越保武と長崎",
+    "startDate": "2027-01-28",
+    "endDate": "2027-04-25",
+    "kind": "collection",
+    "artists": [
+      "yasutake-funakoshi"
+    ],
+    "genres": [
+      "彫刻"
+    ],
+    "detailUrl": "https://www.nagasaki-museum.jp/exhibition/future-exhibition",
+    "summary": "長崎と縁の深い彫刻家舟越保武の代表作を、長崎ゆかりの作品を中心に紹介します。",
+    "firstSeenAt": "2026-12-10",
+    "lastSeenAt": "2026-12-10",
+    "description": "舟越保武の作品を長崎という土地との関わりから見せる展覧会です。長崎市西坂の《長崎26殉教者記念像》や、原城跡に取材した《原の城》など、長崎に縁の深い彫刻が取り上げられています。",
+    "describedAt": "2026-12-10"
+  },
+  {
+    "id": "nagasaki-art-20270210-827950",
+    "museumId": "nagasaki-art",
+    "title": "島内きみ―2025年度新収蔵作品を中心に",
+    "startDate": "2027-02-10",
+    "endDate": "2027-05-09",
+    "kind": "collection",
+    "artists": [
+      "kimi-shimauchi"
+    ],
+    "genres": [
+      "日本画"
+    ],
+    "detailUrl": "https://www.nagasaki-museum.jp/exhibition/future-exhibition",
+    "summary": "佐世保で過ごした洋画家島内きみの、新たに収蔵された作品を中心にご紹介します。",
+    "firstSeenAt": "2026-12-10",
+    "lastSeenAt": "2026-12-10",
+    "describedAt": "2026-12-10"
   }
 ]

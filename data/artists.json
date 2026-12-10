@@ -708,6 +708,12 @@
     "profile": "坂本紬野子は1992年長崎県生まれの陶芸を中心に制作する作家です。ロンドン芸術大学キャンバウェルカレッジオブアーツで彫刻を学び、卒業後はイギリスで制作と発表を行いました。現在は長崎を拠点に、陶土による立体作品を発表し続けています。個展はロンドンやアルル、東京など国内外で重ねられており、奈良美智キュレーション展など多くのグループ展にも参加しています。",
     "profileCheckedAt": "2026-11-18"
   },
+  "chiyo-tanaka": {
+    "name": "田中千代",
+    "nameRomaji": "Chiyo Tanaka",
+    "nameKana": "たなかちよ",
+    "aliases": []
+  },
   "chobunsai-eishi": {
     "name": "鳥文斎栄之",
     "nameRomaji": "Chobunsai Eishi",
@@ -1966,6 +1972,12 @@
     "nameKana": "じゃすぱーじょーんず",
     "aliases": []
   },
+  "jaume-plensa": {
+    "name": "ジャウメ・プレンサ",
+    "nameRomaji": "Jaume Plensa",
+    "nameKana": "じゃうめぷれんさ",
+    "aliases": []
+  },
   "jean-baptiste-camille-corot": {
     "name": "コロー",
     "nameRomaji": "Jean-Baptiste-Camille Corot",
@@ -2616,6 +2628,12 @@
     "nameKana": "おおいしきいち",
     "aliases": []
   },
+  "kimi-shimauchi": {
+    "name": "島内きみ",
+    "nameRomaji": "Kimi Shimauchi",
+    "nameKana": "しまうちきみ",
+    "aliases": []
+  },
   "kimiko-kobayashi": {
     "name": "小林喜巳子",
     "nameRomaji": "Kimiko Kobayashi",
@@ -3142,7 +3160,9 @@
     "name": "コバヤシ麻衣子",
     "nameRomaji": "Maiko Kobayashi",
     "nameKana": "こばやしまいこ",
-    "aliases": []
+    "aliases": [
+      "Maiko Kobayashi"
+    ]
   },
   "mako-idemitsu": {
     "name": "出光真子",
@@ -3592,6 +3612,12 @@
     "aliases": [],
     "nameKana": "ふくだみらん",
     "snsCheckedAt": "2026-10-24"
+  },
+  "misako-maegaki": {
+    "name": "前垣 美沙子",
+    "nameRomaji": "Misako Maegaki",
+    "nameKana": "まえがきみさこ",
+    "aliases": []
   },
   "misako-shine": {
     "name": "新恵美佐子",
@@ -4278,6 +4304,12 @@
     "profileSource": "ギャルリ・シェーヌ",
     "profile": "レンブラント・ファン・レインは1604年生まれのオランダの画家で、版画作品で知られています。1630年代には有力者の娘サスキアと結婚し、アムステルダムで画家としての成功を収めたと紹介されています。自画像や母親、妻サスキアを題材にした銅版画が多く、エッチングやドライポイントの技法を用いて人物の表情を細やかに描き出しました。風景版画も手がけ、制作数は少ないものの評価が高いとされています。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "rene-lalique": {
+    "name": "ルネ・ラリック",
+    "nameRomaji": "René Lalique",
+    "nameKana": "られっくれね",
+    "aliases": []
   },
   "rene-magritte": {
     "name": "マグリット",
@@ -6050,6 +6082,12 @@
     "aliases": [],
     "nameKana": "すぎやまやすし",
     "snsCheckedAt": "2026-10-23"
+  },
+  "yasutake-funakoshi": {
+    "name": "舟越保武",
+    "nameRomaji": "Yasutake Funakoshi",
+    "nameKana": "ふなこしやすたけ",
+    "aliases": []
   },
   "yasutake-iwana": {
     "name": "岩名泰岳",

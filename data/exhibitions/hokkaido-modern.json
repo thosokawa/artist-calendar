@@ -2,7 +2,7 @@
   {
     "id": "hokkaido-modern-20260912-5f6832",
     "museumId": "hokkaido-modern",
-    "title": "わたしのつくりかた",
+    "title": "わたしのつくりかた My Ways of Making",
     "startDate": "2026-09-12",
     "endDate": "2026-12-20",
     "kind": "special",
@@ -20,7 +20,7 @@
     "detailUrl": "https://artmuseum.pref.hokkaido.lg.jp/knb/exhibition/program/",
     "summary": "北海道で活動する障がいのあるアーティストの作品を館蔵品と並べ、三つの切り口で制作の動機や手法に迫る展覧会。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-06",
+    "lastSeenAt": "2026-12-10",
     "description": "本展は、作品がどのように作られたのかという制作の過程に目を向けることで、作者の内面の確かさに迫る展覧会です。作者が素材や道具を選び、手順を工夫しながら自分ならではの作り方にたどり着くまでの道のりを、表現を通して自分であることの意味を問う営みとして捉えています。展示では「リズムがわき上がる」「あなたとわたし」「生をうたう」という三つのキーワードで作品を結び、北海道で活動する障がいのあるアーティストの作品を、北海道立近代美術館のコレクションとあわせて紹介します。作者の精神と造形の奥深さを、鑑賞者の目と心で感じ取れる構成になっています。",
     "describedAt": "2026-11-08"
   },
@@ -63,6 +63,25 @@
     "firstSeenAt": "2026-11-08",
     "lastSeenAt": "2026-11-08",
     "describedAt": "2026-11-09"
+  },
+  {
+    "id": "hokkaido-modern-20261210-db19bb",
+    "museumId": "hokkaido-modern",
+    "title": "新道展70周年記念展 －継承する自由な表現",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-17",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "日本画",
+      "洋画",
+      "工芸"
+    ],
+    "detailUrl": "https://artmuseum.pref.hokkaido.lg.jp/knb/exhibition/program/",
+    "summary": "創立から七十年を迎えた新道展の歩みを振り返り、受け継がれてきた自由な表現を紹介する記念展。",
+    "firstSeenAt": "2026-12-10",
+    "lastSeenAt": "2026-12-10",
+    "describedAt": "2026-12-10"
   },
   {
     "id": "hokkaido-modern-20270109-670c6b",
