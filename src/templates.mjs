@@ -43,7 +43,7 @@ document.querySelectorAll('.sb.fb').forEach((a) => a.addEventListener('click', a
 }));</script>`;
 }
 
-function layout({ site, title, path, description, body, wide = false, noindex = false }) {
+function layout({ site, title, path, description, body, wide = false, noindex = false, jsonld = null }) {
   const full = path === '/' ? `${site.name} | ${site.tagline}` : `${title} | ${site.name}`;
   const line = lineAddUrl(site);
   return `<!doctype html>
@@ -53,6 +53,7 @@ function layout({ site, title, path, description, body, wide = false, noindex = 
 <meta name="description" content="${esc(description ?? site.tagline)}">
 ${site.noindex || noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${esc(site.baseUrl + path)}">
+${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="${path === '/' ? 'website' : 'article'}">
 <meta property="og:site_name" content="${esc(site.name)}">
@@ -228,13 +229,32 @@ ${by('past').length ? `<h2>${esc(a.name)}の過去の展覧会</h2>${by('past').
 ${shopBox(site, a.name)}`;
   // Search shows only artists with 3+ exhibitions: fewer shows mostly repeat the exhibition and venue pages,
   // and Google cut the site back to ~200 pages in Oct 2026 for having many near-identical pages (decided 2026-12-10).
-  return layout({ site, wide: true, noindex: shows.length < 3, path: `/artists/${slug}/`, title: `${a.name}の展覧会`, description: `${a.name}${a.nameRomaji ? `（${a.nameRomaji}）` : ''}の開催中・開催予定の展覧会と、カレンダー登録。`, body: `
+  const jsonld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'Person', name: a.name, ...(a.nameRomaji ? { alternateName: a.nameRomaji } : {}), ...(a.website ? { url: a.website } : {}) }, ...eventsLd(site, shows, ctx)] };
+  return layout({ site, wide: true, noindex: shows.length < 3, jsonld, path: `/artists/${slug}/`, title: `${a.name}の展覧会`, description: `${a.name}${a.nameRomaji ? `（${a.nameRomaji}）` : ''}の開催中・開催予定の展覧会と、カレンダー登録。`, body: `
 ${pageHead('ARTIST', esc(a.name), esc(a.nameRomaji ?? ''), `${a.website || a.sns ? `<p class="head-links">${a.website ? `<a href="${esc(a.website)}" target="_blank" rel="noopener">公式サイト</a>` : ''}${snsRow(a.sns, a.name)}</p>` : ''}${genres.length ? `<div class="tags">${genres.map((g) => `<a href="/search/?genre=${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}</div>` : ''}`)}
 ${lineBox(a.name, lineUrl)}
 ${cols(main, side)}` });
 }
 
 // Address, nearest station and closing days read from the venue's official access page (no prices or hours), plus a map.
+// schema.org data for search engines: the venue, and its current and upcoming exhibitions as events.
+function placeLd(m) {
+  return { '@type': m.kind === 'gallery' ? 'ArtGallery' : 'Museum', name: m.name, url: m.officialUrl, address: { '@type': 'PostalAddress', addressCountry: 'JP', addressRegion: m.prefecture, ...(m.address ? { streetAddress: m.address } : { addressLocality: m.city ?? '' }) } };
+}
+function eventLd(site, e, ctx) {
+  const m = ctx.museums[e.museumId];
+  const names = e.artists.map((s) => ctx.artists[s]?.name).filter(Boolean);
+  return {
+    '@type': 'ExhibitionEvent', name: e.title, startDate: e.startDate, endDate: e.endDate,
+    eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+    location: placeLd(m), url: `${site.baseUrl}/exhibitions/${e.id}/`,
+    ...(e.summary ? { description: e.summary } : {}),
+    ...(names.length ? { performer: names.slice(0, 10).map((name) => ({ '@type': 'Person', name })) } : {}),
+    organizer: { '@type': 'Organization', name: m.name, url: m.officialUrl },
+  };
+}
+const eventsLd = (site, shows, ctx) => shows.filter((e) => e.endDate >= ctx.today).slice(0, 30).map((e) => eventLd(site, e, ctx));
+
 function info(m) {
   if (!m.address && !m.access && !m.closed) return '';
   const q = encodeURIComponent(`${m.name} ${m.address ?? `${m.prefecture}${m.city ?? ''}`}`);
@@ -261,7 +281,8 @@ ${represents.length ? `<h2>${esc(m.name)}の取り扱い作家</h2><ul class="ch
   const side = `${info(m)}
 ${lineUrl ? notifyCard(m.name, lineUrl) : line ? `<section class="notify-card side-notify">${NB}<p class="notify-title"><span class="dot" aria-hidden="true"></span>好きな作家の新しい展覧会を、LINEでお知らせ</p><p class="meta">LINEで友だち追加して、作家名を送るだけ。無料・会員登録なし。</p><a class="btn line" href="${esc(line)}" rel="nofollow" data-track="line-about">LINEで友だち追加</a></section>` : ''}
 ${nearby.length ? `<section class="side-box"><h2>${esc(m.prefecture)}のほかの美術館・ギャラリー</h2><ul class="chips">${nearby.map((x) => `<li><a href="/museums/${esc(x.id)}/">${esc(x.name)}</a></li>`).join('')}</ul></section>` : ''}`;
-  return layout({ site, wide: true, path: `/museums/${m.id}/`, title: `${m.name}の展覧会`, description: `${m.name}（${m.prefecture}${m.city}）の開催中・開催予定の展覧会。`, body: `
+  const jsonld = { '@context': 'https://schema.org', '@graph': [placeLd(m), ...eventsLd(site, shows, ctx)] };
+  return layout({ site, wide: true, jsonld, path: `/museums/${m.id}/`, title: `${m.name}の展覧会`, description: `${m.name}（${m.prefecture}${m.city}）の開催中・開催予定の展覧会。`, body: `
 ${pageHead(m.kind === 'gallery' ? 'GALLERY' : 'MUSEUM', esc(m.name), esc(m.prefecture) + esc(m.city), `<p class="head-links"><a href="${esc(m.officialUrl)}" rel="noopener">公式サイト</a><a href="${esc(m.exhibitionsUrl)}" rel="noopener">公式の展覧会一覧</a>${snsRow(m.sns, m.name)}</p>`)}
 ${lineUrl ? lineBox(m.name, lineUrl) : ''}
 ${cols(main, side)}` });
