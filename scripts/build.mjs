@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { homePage, artistPage, museumPage, exhibitionPage, searchPage, indexPage, requestPage, areaPage, monthlyPage, weekPage, esc } from '../src/templates.mjs';
+import { homePage, artistPage, museumPage, exhibitionPage, searchPage, indexPage, requestPage, areaPage, monthlyPage, weekPage, districtPage, esc } from '../src/templates.mjs';
 import { GENRES, isSameTour, statusOn } from '../src/exhibitions.mjs';
 import { buildCalendar, exhibitionEvent, googleCalendarUrl, addDays } from '../src/ics.mjs';
 import { followText, museumFollowText } from '../src/line.mjs';
@@ -10,6 +10,7 @@ import { artistProfiles, recommend } from '../src/recommend.mjs';
 import { AREAS } from '../src/filter.mjs';
 import { sha256 } from '../src/text.mjs';
 import { weekStart, weekOpenings } from '../src/weekly.mjs';
+import { DISTRICTS, weekend } from '../src/districts.mjs';
 
 const root = process.env.ART_ROOT ?? join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -83,7 +84,7 @@ for (const m of museumList) {
   const nearby = museumList.filter((n) => n.prefecture === m.prefecture && n.id !== m.id).slice(0, 12);
   // Venues we read can be followed on LINE like artists (not closed or unreadable ones: no new shows would reach us).
   const museumLine = site.lineBasicId && m.status === 'ok' ? `https://line.me/R/oaMessage/${encodeURIComponent(site.lineBasicId)}/?${encodeURIComponent(museumFollowText(m.name, m.id))}` : null;
-  page(`/museums/${m.id}/`, museumPage({ site, m, ctx, shows, nearby, lineUrl: museumLine }), latest([m.describedAt, m.infoCheckedAt, ...shows.map(touched)]));
+  page(`/museums/${m.id}/`, museumPage({ site, m, ctx, shows, nearby, lineUrl: museumLine, district: DISTRICTS.find((d) => d.venues.includes(m.id)) }), latest([m.describedAt, m.infoCheckedAt, ...shows.map(touched)]));
 }
 // One list per kind (museums, then galleries), each grouped by area.
 const venueChips = (ms) => `<ul class="chips">${ms.map((m) => `<li><a href="/museums/${esc(m.id)}/">${esc(m.name)}</a></li>`).join('')}</ul>`;
@@ -102,7 +103,7 @@ for (const [area, label] of AREAS) {
   const shows = live.filter((e) => museums[e.museumId].area === area);
   const prefs = [...new Set(museumList.filter((m) => m.area === area).map((m) => m.prefecture))]
     .map((p) => [p, shows.filter((e) => museums[e.museumId].prefecture === p)]).filter(([, xs]) => xs.length);
-  page(`/areas/${area}/`, areaPage({ site, area, label, prefs, ctx, description: `${label}（${prefs.map(([p]) => p).join('・')}）の美術館・ギャラリーで開催中・開催予定の展覧会${shows.length}件。会期と会場、作家から探せます。` }));
+  page(`/areas/${area}/`, areaPage({ site, area, label, prefs, ctx, districts: DISTRICTS.filter((d) => d.area === area), description: `${label}（${prefs.map(([p]) => p).join('・')}）の美術館・ギャラリーで開催中・開催予定の展覧会${shows.length}件。会期と会場、作家から探せます。` }));
 }
 
 // Monthly round-ups: what opens and closes each month, from the site's first month to two months ahead.
@@ -126,6 +127,22 @@ page('/monthly/', indexPage({ site, path: '/monthly/', title: '月別の展覧�
   const monday = weekStart(today);
   const openings = weekOpenings(exhibitions, museums, monday);
   page('/this-week/', weekPage({ site, ctx, monday, sunday: addDays(monday, 6), openings }), latest(openings.map(touched)));
+}
+
+// Art districts: what can be seen now in each neighbourhood (src/districts.mjs).
+{
+  const [sat, sun] = weekend(today, addDays);
+  const shown = DISTRICTS.filter((d) => d.venues.some((v) => museums[v]));
+  for (const d of shown) {
+    const ids = new Set(d.venues.filter((v) => museums[v]));
+    const here = exhibitions.filter((e) => ids.has(e.museumId));
+    const current = here.filter((e) => e.startDate <= today && e.endDate >= today).sort((a, b) => a.endDate.localeCompare(b.endDate));
+    const weekendShows = here.filter((e) => e.startDate <= sun && e.endDate >= sat).sort((a, b) => a.endDate.localeCompare(b.endDate));
+    const soon = here.filter((e) => e.startDate > today && e.startDate <= addDays(today, 30)).sort(byStart);
+    const venues = [...ids].map((v) => ({ m: museums[v], n: current.filter((e) => e.museumId === v).length })).sort((a, b) => b.n - a.n);
+    page(`/districts/${d.id}/`, districtPage({ site, d, ctx, venues, weekendShows, current, soon, sat, sun, others: shown.filter((o) => o !== d) }), today);
+  }
+  page('/districts/', indexPage({ site, path: '/districts/', title: 'エリア別 いま見られる展覧会', html: `<p class="lede">美術館やギャラリーが歩いて回れる距離に集まっているエリアごとに、いま見られる展覧会をまとめています。</p><ul class="rows">${shown.map((d) => `<li><span class="what"><a href="/districts/${d.id}/">${d.name}で今見られる展覧会</a><span class="meta">${d.venues.filter((v) => museums[v]).map((v) => museums[v].name).slice(0, 4).join('・')}など</span></span></li>`).join('')}</ul>` }));
 }
 
 // Exhibitions, each with a one-event calendar file for "add to my calendar".

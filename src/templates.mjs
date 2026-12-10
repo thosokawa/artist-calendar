@@ -77,7 +77,7 @@ ${line ? `<a class="btn line small" href="${esc(line)}" rel="nofollow" data-trac
 <footer><div class="foot-in"><span class="foot-brand">${esc(site.name)}</span>
 <p>展覧会情報は各美術館・ギャラリーの公式サイトをもとに自動で集めています。お出かけ前に必ず公式サイトをご確認ください。</p>
 <p class="areas">${AREAS.map(([k, label]) => `<a href="/areas/${k}/">${esc(label)}の展覧会</a>`).join(' · ')}</p>
-<p><a href="/this-week/">今週はじまる展覧会</a> · <a href="/monthly/">月別の展覧会</a> · <a href="/about/">このサイトについて</a> · <a href="/request/">施設のリクエスト</a> · <a href="/privacy/">プライバシー</a></p></div></footer>
+<p><a href="/this-week/">今週はじまる展覧会</a> · <a href="/districts/">エリア別 いま見られる展覧会</a> · <a href="/monthly/">月別の展覧会</a> · <a href="/about/">このサイトについて</a> · <a href="/request/">施設のリクエスト</a> · <a href="/privacy/">プライバシー</a></p></div></footer>
 <script>document.addEventListener('click', (e) => { const a = e.target.closest('[data-track]'); if (a && a.getAttribute('href') && navigator.sendBeacon) navigator.sendBeacon('/api/click', JSON.stringify({ k: a.dataset.track, p: location.pathname })); });</script>
 ${body.includes('nb-run') ? '<script type="module" src="/assets/notify-motion.js"></script>\n' : ''}${body.includes('search-big') ? '<script type="module" src="/assets/suggest.js"></script>\n' : ''}</body></html>
 `;
@@ -263,7 +263,7 @@ function info(m) {
 <p class="hint">開館時間・休館日は変わることがあります。お出かけ前に<a href="${esc(m.accessUrl ?? m.officialUrl)}" rel="noopener">公式サイト</a>でご確認ください。</p></section>`;
 }
 
-export function museumPage({ site, m, ctx, shows, nearby = [], lineUrl = null }) {
+export function museumPage({ site, m, ctx, shows, nearby = [], lineUrl = null, district = null }) {
   const by = (st) => shows.filter((e) => statusOn(e, ctx.today) === st);
   // How often each artist has shown here (ArtPing's own records).
   const n = {};
@@ -280,6 +280,7 @@ ${topArtists.length ? `<h2>${topArtists.some((t) => t.n > 1) ? `${esc(m.name)}�
 ${represents.length ? `<h2>${esc(m.name)}の取り扱い作家</h2><ul class="chips">${represents.map((s) => `<li><a href="/artists/${esc(s)}/">${esc(ctx.artists[s].name)}</a></li>`).join('')}</ul>` : ''}`;
   const side = `${info(m)}
 ${lineUrl ? notifyCard(m.name, lineUrl) : line ? `<section class="notify-card side-notify">${NB}<p class="notify-title"><span class="dot" aria-hidden="true"></span>好きな作家の新しい展覧会を、LINEでお知らせ</p><p class="meta">LINEで友だち追加して、作家名を送るだけ。無料・会員登録なし。</p><a class="btn line" href="${esc(line)}" rel="nofollow" data-track="line-about">LINEで友だち追加</a></section>` : ''}
+${district ? `<section class="side-box"><h2>${esc(district.name)}エリア</h2><p><a href="/districts/${esc(district.id)}/">${esc(district.name)}で今見られる展覧会 →</a></p></section>` : ''}
 ${nearby.length ? `<section class="side-box"><h2>${esc(m.prefecture)}のほかの美術館・ギャラリー</h2><ul class="chips">${nearby.map((x) => `<li><a href="/museums/${esc(x.id)}/">${esc(x.name)}</a></li>`).join('')}</ul></section>` : ''}`;
   const jsonld = { '@context': 'https://schema.org', '@graph': [placeLd(m), ...eventsLd(site, shows, ctx)] };
   return layout({ site, wide: true, jsonld, path: `/museums/${m.id}/`, title: `${m.name}の展覧会`, description: `${m.name}（${m.prefecture}${m.city}）の開催中・開催予定の展覧会。`, body: `
@@ -390,11 +391,12 @@ f.addEventListener('submit', async (e) => {
 </script>` });
 }
 
-export function areaPage({ site, area, label, prefs, ctx, description }) {
+export function areaPage({ site, area, label, prefs, ctx, description, districts = [] }) {
   const total = prefs.reduce((n, [, shows]) => n + shows.length, 0);
   return layout({ site, path: `/areas/${area}/`, title: `${label}で開催中・開催予定の展覧会`, description, body: `
 ${pageHead('AREA', `${esc(label)}の展覧会`)}
 <p class="lede">${esc(label)}の美術館・ギャラリーで開催中・開催予定の展覧会${total}件を、都道府県ごとに開幕日の順で並べています。条件を細かく指定したいときは <a href="/search/?area=${esc(area)}">探すページ</a> をお使いください。</p>
+${districts.length ? `<p class="areas">エリア別: ${districts.map((d) => `<a href="/districts/${esc(d.id)}/">${esc(d.name)}</a>`).join(' · ')}</p>` : ''}
 ${prefs.map(([pref, shows]) => `<h2>${esc(pref)}（${shows.length}件）</h2>${list(shows, ctx)}`).join('')}` });
 }
 
@@ -421,6 +423,25 @@ ${pageHead('THIS WEEK', '今週はじまる展覧会')}
 <p class="lede">${label}に始まる展覧会は${openings.length}件です。地域ごとに開幕日の順で並べています。毎週月曜に新しい週に切り替わります。</p>
 ${byArea.length ? byArea.map(([a, xs]) => `<h2>${esc(a)}（${xs.length}件）</h2>${rows(xs, ctx)}`).join('') : '<p class="empty">今週始まる展覧会は、いまのところありません。</p>'}
 <p class="month-nav"><a href="/monthly/${monday.slice(0, 7)}/">${+monday.slice(5, 7)}月の展覧会をすべて見る</a></p>` });
+}
+
+// "いま見られる展覧会" for an art district (src/districts.mjs): this weekend's shows, what opens next, and the venues.
+export function districtPage({ site, d, ctx, venues, weekendShows, current, soon, sat, sun, others }) {
+  const md2 = (iso) => `${+iso.slice(5, 7)}月${+iso.slice(8, 10)}日`;
+  const title = `${d.name}で今見られる展覧会`;
+  const venueRows = venues.map(({ m, n }) => `<li><span class="what"><a href="/museums/${esc(m.id)}/">${esc(m.name)}</a><span class="meta">${m.kind === 'gallery' ? 'ギャラリー' : '美術館'}${m.closed ? `・休み: ${esc(m.closed)}` : ''}</span></span>${n ? `<span class="badge current">会期中${n}件</span>` : ''}</li>`).join('');
+  const q = encodeURIComponent(`${d.name} ${d.area === 'kansai' ? '' : '東京 '}美術館`);
+  const jsonld = { '@context': 'https://schema.org', '@graph': [...current.slice(0, 30).map((e) => eventLd(site, e, ctx))] };
+  return layout({ site, wide: true, jsonld, path: `/districts/${d.id}/`, title, description: `${d.name}の美術館・ギャラリー${venues.length}か所で、${md2(sat)}・${md2(sun)}の週末に見られる展覧会${weekendShows.length}件と、これから始まる展覧会をまとめています。毎日更新。`, body: `
+${pageHead('DISTRICT', esc(title))}
+${cols(`<p class="intro">${esc(d.lede)}</p>
+<p class="lede">${d.name}の${venues.length}か所で、いま会期中の展覧会は${current.length}件です。毎日、各館の公式サイトから更新しています。</p>
+<h2>この週末（${md2(sat)}・${md2(sun)}）に見られる展覧会</h2>${weekendShows.length ? rows(weekendShows, ctx) : '<p class="empty">この週末に見られる展覧会は、いまのところありません。</p>'}
+<p class="hint">ギャラリーは日曜・月曜休みのところが多くあります。下の一覧の「休み」と公式サイトをご確認ください。</p>
+<h2>これから始まる展覧会（30日以内）</h2>${soon.length ? rows(soon, ctx) : '<p class="empty">いまのところありません。</p>'}
+<h2>${esc(d.name)}の美術館・ギャラリー</h2><ul class="rows">${venueRows}</ul>
+<div class="map"><iframe title="${esc(d.name)}の地図" src="https://maps.google.com/maps?q=${q}&amp;output=embed&amp;hl=ja" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>`,
+`<section class="side-box"><h2>ほかのエリア</h2><ul class="chips">${others.map((o) => `<li><a href="/districts/${esc(o.id)}/">${esc(o.name)}</a></li>`).join('')}</ul></section>`)}` });
 }
 
 export function indexPage({ site, path, title, html }) {
