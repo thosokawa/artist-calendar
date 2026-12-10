@@ -215,10 +215,32 @@ ${step('03', '新着情報が届く', '新しい展覧会が発表された日�
 </div>` });
 }
 
+// "どこで見られるか" summary for an artist, from ArtPing's records across all venues.
+function artistGlance(a, shows, ctx) {
+  const today = ctx.today;
+  const jp = (x) => `${+x.slice(5, 7)}月${+x.slice(8, 10)}日`;
+  const now = shows.filter((e) => e.startDate <= today && e.endDate >= today);
+  const next = shows.filter((e) => e.startDate > today).sort((x, y) => x.startDate.localeCompare(y.startDate))[0];
+  const venueOf = (e) => ctx.museums[e.museumId];
+  const facts = [];
+  facts.push(['いま見られる', now.length ? now.map((e) => `${venueOf(e).name}（${jp(e.endDate)}まで）`).join('、') : '開催中の展覧会はありません']);
+  if (next) facts.push(['次の展覧会', `${jp(next.startDate)}から ${venueOf(next).name}`]);
+  const count = {};
+  for (const e of shows) count[e.museumId] = (count[e.museumId] ?? 0) + 1;
+  const venues = Object.entries(count).sort((x, y) => y[1] - x[1]);
+  const prefs = [...new Set(shows.map((e) => venueOf(e).prefecture))];
+  facts.push(['記録した展覧会', `${shows.length}件（${venues.length}か所・${prefs.slice(0, 4).join('、')}${prefs.length > 4 ? 'ほか' : ''}）`]);
+  if (venues[0][1] >= 2) facts.push(['よく展示される場所', venues.filter(([, n]) => n >= 2).slice(0, 3).map(([id, n]) => `${ctx.museums[id].name}（${n}回）`).join('・')]);
+  const solo = shows.filter((e) => e.artists.length === 1).length;
+  if (solo) facts.push(['個展', `${solo}件（ほかはグループ展・所蔵品展など）`]);
+  return `<section class="glance"><h2>${esc(a.name)}の作品が見られる場所</h2><dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p class="hint">ArtPingが全国の美術館・ギャラリーの公式サイトから集めた記録をもとにしています。</p></section>`;
+}
+
 export function artistPage({ site, slug, ctx, shows, recs, genres, lineUrl, represented = [] }) {
   const a = ctx.artists[slug];
   const by = (st) => shows.filter((e) => statusOn(e, ctx.today) === st);
-  const main = `<h2>開催中</h2>${list(by('current'), ctx)}
+  const main = `${shows.length >= 2 ? artistGlance(a, shows, ctx) : ''}
+<h2>開催中</h2>${list(by('current'), ctx)}
 <h2>開催予定</h2>${list(by('upcoming'), ctx)}
 ${represented.length ? `<h2>取り扱いギャラリー</h2><ul class="chips">${represented.map((g) => `<li><a href="/museums/${esc(g.id)}/">${esc(g.name)}</a></li>`).join('')}</ul>` : ''}
 ${recs.length ? `<h2>${esc(a.name)}が好きな人におすすめの作家</h2><ul class="chips">${recs.map((r) => `<li><a href="/artists/${esc(r.slug)}/">${esc(ctx.artists[r.slug].name)}</a></li>`).join('')}</ul>` : ''}
