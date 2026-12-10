@@ -347,3 +347,6 @@ h3.year{font-size:.95rem;font-weight:700;margin:1.4em 0 .4em;padding-bottom:4px;
 body:has(.subscribe){padding-bottom:0}
 body:has(.subscribe) footer{padding-bottom:96px}
 @media (max-width:640px){body:has(.subscribe) footer{padding-bottom:110px}}
+/* Venue "ひと目で" summary */
+.glance{border:1px solid #C9C3B8;padding:16px 20px;margin:8px 0 24px}.glance h2{margin-top:0}.glance .facts{grid-template-columns:8em 1fr;gap:6px 12px}
+@media (max-width:640px){.glance .facts{grid-template-columns:1fr}.glance .facts dt{margin-top:6px}}

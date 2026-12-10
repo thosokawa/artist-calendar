@@ -263,6 +263,30 @@ function info(m) {
 <p class="hint">開館時間・休館日は変わることがあります。お出かけ前に<a href="${esc(m.accessUrl ?? m.officialUrl)}" rel="noopener">公式サイト</a>でご確認ください。</p></section>`;
 }
 
+// "行く前に" summary for a venue, from ArtPing's own records: what's on, what's next, gaps with nothing on, and its tendencies.
+function venueGlance(m, shows, ctx) {
+  const today = ctx.today;
+  const dayMs = 864e5;
+  const d = (iso) => Date.parse(`${iso}T00:00:00Z`);
+    const jp = (x) => `${+x.slice(5, 7)}月${+x.slice(8, 10)}日`;
+  const now = shows.filter((e) => e.startDate <= today && e.endDate >= today);
+  const next = shows.filter((e) => e.startDate > today).sort((a, b) => a.startDate.localeCompare(b.startDate))[0];
+  const facts = [];
+  facts.push(['いま', now.length ? `${now.length}件の展覧会を開催中${now.length === 1 ? `（${jp(now[0].endDate)}まで）` : ''}` : '開催中の展覧会はありません']);
+  if (next) facts.push(['次の展覧会', `${jp(next.startDate)}から「${next.title.length > 28 ? `${next.title.slice(0, 27)}…` : next.title}」`]);
+  // (No 'closed between shows' line: collection displays are often not in our records, so gaps would mislead.)
+  if (shows.length >= 3) {
+    const days = shows.map((e) => (d(e.endDate) - d(e.startDate)) / dayMs + 1).sort((a, b) => a - b);
+    const median = days[Math.floor(days.length / 2)];
+    facts.push(['会期の長さ', `ふつう${median >= 45 ? `${Math.round(median / 7)}週間` : `${median}日`}ほど（記録した${shows.length}件の中央値）`]);
+    const g = {};
+    for (const e of shows) for (const x of e.genres ?? []) g[x] = (g[x] ?? 0) + 1;
+    const top = Object.entries(g).sort((a, b) => b[1] - a[1]).slice(0, 3).filter(([, n]) => n >= 2);
+    if (top.length) facts.push(['よく扱うジャンル', top.map(([x, n]) => `${x}（${n}件）`).join('・')]);
+  }
+  return `<section class="glance"><h2>${esc(m.name)}をひと目で</h2><dl class="facts">${facts.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p class="hint">ArtPingが各館の公式サイトから集めた記録をもとにしています。</p></section>`;
+}
+
 export function museumPage({ site, m, ctx, shows, nearby = [], lineUrl = null, district = null }) {
   const by = (st) => shows.filter((e) => statusOn(e, ctx.today) === st);
   // How often each artist has shown here (ArtPing's own records).
@@ -272,6 +296,7 @@ export function museumPage({ site, m, ctx, shows, nearby = [], lineUrl = null, d
   const represents = (m.represents ?? []).filter((s) => ctx.artists[s]);
   const line = lineAddUrl(site);
   const main = `${m.intro ? `<p class="intro">${esc(m.intro)}</p>` : ''}
+${m.status === 'ok' && shows.length ? venueGlance(m, shows, ctx) : ''}
 ${m.status === 'closed' ? '<p class="note">現在休館中です。</p>' : ''}${m.status === 'unreadable' ? '<p class="note">この施設の公式サイトは自動で読み取れないため、展覧会情報は公式サイトでご確認ください。</p>' : ''}
 <h2>開催中</h2>${list(by('current'), ctx, { showMuseum: false })}
 <h2>開催予定</h2>${list(by('upcoming'), ctx, { showMuseum: false })}
