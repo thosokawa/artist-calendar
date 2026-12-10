@@ -369,3 +369,8 @@ body:has(.subscribe) footer{padding-bottom:96px}
   .today-stats span{font-size:.72rem}
 }
 .today-stats,.genre-row{max-width:880px;margin-left:auto;margin-right:auto}.today-stats{margin-top:24px}
+/* Genre buttons inside the coral search band */
+.hero-search .genre-row{max-width:820px;margin:12px auto 4px;justify-content:center}
+.hero-search .genre-row a{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+.hero-search .genre-row a:hover{background:#fff;color:var(--coral);border-color:#fff}
+@media (max-width:640px){.hero-search .genre-row{justify-content:flex-start}.hero-search .genre-row a{padding:4px 10px;font-size:.8rem}}

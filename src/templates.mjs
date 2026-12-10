@@ -174,7 +174,7 @@ function notifyCard(name, lineUrl) {
 // PC: main column + right sidebar. Phones: one column; sidebar blocks marked m-top come before the main column.
 const cols = (main, side) => `<div class="cols"><div class="col-main">${main}</div><aside class="col-side">${side}</aside></div>`;
 
-export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, topArtists, districts = [], stats = null, genres = [] }) {
+export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, topArtists, districts = [], genres = [] }) {
   const open = Object.values(ctx.museums).filter((m) => m.status !== 'closed');
   const galleries = open.filter((m) => m.kind === 'gallery').length;
   const count = open.length - galleries;
@@ -190,10 +190,9 @@ export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, 
 </div>
 <div class="hero-search"><p class="tag"><i aria-hidden="true"></i>条件で探して、そのまま通知に登録</p>
 <form action="/search/" class="search-big" role="search"><input name="q" type="search" placeholder="作家名・展覧会名・会場名でさがす" aria-label="作家名・展覧会名・会場名でさがす"><button>さがす</button></form>
-<p class="more-search">地域・ジャンル・会期で絞り込む → <a href="/search/">くわしく検索</a></p></div>
-</section>
-${stats ? `<ul class="today-stats" aria-label="今日の展覧会の数"><li><a href="/search/?when=current"><b>${stats.current}</b><span>開催中</span></a></li><li><a href="/this-week/"><b>${stats.thisWeek}</b><span>今週はじまる</span></a></li><li><a href="/ending-soon/"><b>${stats.endingWeekend}</b><span>今週末までに終わる</span></a></li></ul>` : ''}
 ${genres.length ? `<p class="genre-row">${genres.map((g) => `<a href="/search/?genre=${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}</p>` : ''}
+<p class="more-search">地域・会期で絞り込む → <a href="/search/">くわしく検索</a></p></div>
+</section>
 <dialog id="about" class="about" aria-labelledby="about-h">
 <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
 <p class="kicker">HOW ArtPing WORKS</p>
