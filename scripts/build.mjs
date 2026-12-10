@@ -45,7 +45,15 @@ const urls = [];
 // Pages marked noindex are left out of the sitemap too.
 // lastmod tells Google which pages changed, so updated pages are crawled again sooner.
 const lastmods = {};
-const page = (path, html, lastmod) => { write(`${path.replace(/^\//, '')}index.html`, html); if (!html.includes('<meta name="robots" content="noindex">')) { urls.push(path); if (lastmod) lastmods[path] = lastmod; } };
+// Links to other sites open in a new tab (user request 2026-12-10).
+const externalLinks = (html) => html.replace(/<a\s([^>]*?)href="(https?:\/\/[^"]+)"([^>]*)>/g, (tag, pre, url, post) => {
+  if (url.startsWith(site.baseUrl) || /\starget=/.test(pre + post)) return tag;
+  const attrs = pre + post;
+  const rel = /\srel="([^"]*)"/.exec(attrs);
+  const relVal = [...new Set([...(rel?.[1].split(/\s+/).filter(Boolean) ?? []), 'noopener'])].join(' ');
+  return `<a ${(pre + `href="${url}"` + post).replace(/\srel="[^"]*"/, '')} target="_blank" rel="${relVal}">`;
+});
+const page = (path, html, lastmod) => { html = externalLinks(html); write(`${path.replace(/^\//, '')}index.html`, html); if (!html.includes('<meta name="robots" content="noindex">')) { urls.push(path); if (lastmod) lastmods[path] = lastmod; } };
 // When an exhibition's page content last changed: first seen, or given its description.
 const touched = (e) => [e.firstSeenAt, e.describedAt].filter(Boolean).sort().pop();
 const latest = (xs) => xs.filter(Boolean).sort().pop();
