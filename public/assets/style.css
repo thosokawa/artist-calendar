@@ -352,3 +352,20 @@ body:has(.subscribe) footer{padding-bottom:96px}
 @media (max-width:640px){.glance .facts{grid-template-columns:1fr}.glance .facts dt{margin-top:6px}}
 /* Home: "もっと見る" links under the short lists */
 .more-link{text-align:right;margin:8px 0 28px}.more-link a{font-weight:700}
+/* Home: today's numbers and genre buttons under the search box */
+.today-stats{list-style:none;padding:0;margin:20px 0 12px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.today-stats a{display:flex;flex-direction:column;align-items:center;padding:12px 8px;border:1px solid #C9C3B8;color:var(--fg);text-decoration:none}
+.today-stats a:hover{border-color:var(--ink)}
+.today-stats b{font:600 clamp(24px,4vw,34px)/1.1 Outfit,sans-serif;color:var(--coral)}
+.today-stats span{font-size:.8rem;color:var(--muted);margin-top:2px}
+.genre-row{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 28px}
+.genre-row a{padding:5px 12px;border:1px solid #C9C3B8;background:#fff;font-size:.85rem;color:var(--fg);text-decoration:none}
+.genre-row a:hover{border-color:var(--ink)}
+/* Phones: a shorter hero so the picks come into view sooner */
+@media (max-width:640px){
+  .hero-panel{padding:20px 16px 44px}.hero-labels{font-size:11px;padding-bottom:10px}
+  .catch{margin:20px 0 16px;font-size:24px}.hero-labels span:last-child{display:none}.hero-panel::before,.hero-panel::after{width:calc(100% - 24px);height:calc(100% - 24px)}.hero-panel .btn.big{padding:10px 16px;font-size:.9rem}
+  .hero-search{margin-top:16px}
+  .today-stats span{font-size:.72rem}
+}
+.today-stats,.genre-row{max-width:880px;margin-left:auto;margin-right:auto}.today-stats{margin-top:24px}

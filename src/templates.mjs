@@ -174,7 +174,7 @@ function notifyCard(name, lineUrl) {
 // PC: main column + right sidebar. Phones: one column; sidebar blocks marked m-top come before the main column.
 const cols = (main, side) => `<div class="cols"><div class="col-main">${main}</div><aside class="col-side">${side}</aside></div>`;
 
-export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, topArtists, districts = [] }) {
+export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, topArtists, districts = [], stats = null, genres = [] }) {
   const open = Object.values(ctx.museums).filter((m) => m.status !== 'closed');
   const galleries = open.filter((m) => m.kind === 'gallery').length;
   const count = open.length - galleries;
@@ -192,6 +192,8 @@ export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, 
 <form action="/search/" class="search-big" role="search"><input name="q" type="search" placeholder="作家名・展覧会名・会場名でさがす" aria-label="作家名・展覧会名・会場名でさがす"><button>さがす</button></form>
 <p class="more-search">地域・ジャンル・会期で絞り込む → <a href="/search/">くわしく検索</a></p></div>
 </section>
+${stats ? `<ul class="today-stats" aria-label="今日の展覧会の数"><li><a href="/search/?when=current"><b>${stats.current}</b><span>開催中</span></a></li><li><a href="/this-week/"><b>${stats.thisWeek}</b><span>今週はじまる</span></a></li><li><a href="/ending-soon/"><b>${stats.endingWeekend}</b><span>今週末までに終わる</span></a></li></ul>` : ''}
+${genres.length ? `<p class="genre-row">${genres.map((g) => `<a href="/search/?genre=${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}</p>` : ''}
 <dialog id="about" class="about" aria-labelledby="about-h">
 <form method="dialog"><button class="close" aria-label="閉じる">×</button></form>
 <p class="kicker">HOW ArtPing WORKS</p>
@@ -213,7 +215,7 @@ ${picks.length ? `<h2>開催中のおすすめ展覧会</h2><p class="hint">い�
 <h2>これから始まる展覧会</h2>${list(upcoming.slice(0, 5), ctx)}${upcoming.length > 5 ? '<p class="more-link"><a href="/upcoming/">これから始まる展覧会をもっと見る →</a></p>' : ''}
 ${districts.length ? `<h2>エリアから探す</h2><ul class="chips">${districts.map((d) => `<li><a href="/districts/${esc(d.id)}/">${esc(d.name)}</a></li>`).join('')}</ul>` : ''}
 <p class="more-search"><a href="/this-week/">今週はじまる展覧会 →</a> · <a href="/monthly/${ctx.today.slice(0, 7)}/">${+ctx.today.slice(5, 7)}月に始まる展覧会・終わる展覧会のまとめ →</a></p>
-<h2>展覧会の多い作家</h2><ul class="chips">${topArtists.map((s) => `<li><a href="/artists/${esc(s)}/">${esc(ctx.artists[s].name)}</a></li>`).join('')}</ul>
+${topArtists.length ? `<h2>もうすぐ展覧会がはじまる作家</h2><p class="hint">60日以内に個展や少人数の展覧会が始まる作家です。LINEで登録しておくと、次の展覧会の発表も届きます。</p><ul class="chips">${topArtists.map(({ slug, date }) => `<li><a href="/artists/${esc(slug)}/">${esc(ctx.artists[slug].name)}<small class="n">${+date.slice(5, 7)}/${+date.slice(8, 10)}〜</small></a></li>`).join('')}</ul>` : ''}
 </div>` });
 }
 

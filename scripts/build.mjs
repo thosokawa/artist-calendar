@@ -84,10 +84,18 @@ const picks = (() => {
   }
   return out;
 })();
-const counts = {};
-for (const e of exhibitions) for (const s of e.artists) counts[s] = (counts[s] ?? 0) + 1;
-const topArtists = Object.keys(counts).filter((s) => artists[s]).sort((a, b) => counts[b] - counts[a] || artists[a].name.localeCompare(artists[b].name, 'ja')).slice(0, 30);
-page('/', homePage({ site, ctx, picks, recent, endingSoon, upcoming, topArtists, districts: DISTRICTS }));
+// Artists with a solo or small show opening within 60 days (soonest first).
+const topArtists = [...new Map(upcoming.filter((e) => e.artists.length >= 1 && e.artists.length <= 3)
+  .flatMap((e) => e.artists.filter((a) => artists[a]).map((slug) => [slug, { slug, date: e.startDate }])).reverse()).values()]
+  .sort((a, b) => a.date.localeCompare(b.date) || artists[a.slug].name.localeCompare(artists[b.slug].name, 'ja')).slice(0, 30);
+// Today's numbers under the search box.
+const sunday = addDays(today, (7 - new Date(`${today}T00:00:00Z`).getUTCDay()) % 7);
+const stats = {
+  current: live.filter((e) => statusOn(e, today) === 'current').length,
+  thisWeek: weekOpenings(exhibitions, museums, weekStart(today)).length,
+  endingWeekend: live.filter((e) => statusOn(e, today) === 'current' && e.endDate <= sunday).length,
+};
+page('/', homePage({ site, ctx, picks, recent, endingSoon, upcoming, topArtists, districts: DISTRICTS, stats, genres: GENRES }));
 page('/new/', listPage({ site, ctx, path: '/new/', kicker: 'NEW', title: '新しく発表された展覧会', items: recent, lede: `この30日間に各館の公式サイトで新しく発表された展覧会${recent.length}件です。新しい順に並べています。`, description: '全国の美術館・ギャラリーで、この30日間に新しく発表された展覧会の一覧。毎朝更新。' }));
 page('/ending-soon/', listPage({ site, ctx, path: '/ending-soon/', kicker: 'ENDING SOON', title: 'まもなく終了する展覧会', items: endingSoon, lede: `3週間以内に会期が終わる展覧会${endingSoon.length}件です。終わるのが早い順に並べています。`, description: '全国の美術館・ギャラリーで、3週間以内に会期が終わる展覧会の一覧。見逃したくない展覧会の確認に。' }));
 page('/upcoming/', listPage({ site, ctx, path: '/upcoming/', kicker: 'UPCOMING', title: 'これから始まる展覧会', items: upcoming, lede: `60日以内に始まる展覧会${upcoming.length}件です。始まるのが早い順に並べています。`, description: '全国の美術館・ギャラリーで、60日以内に始まる展覧会の一覧。' }));
