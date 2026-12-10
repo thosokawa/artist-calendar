@@ -2,7 +2,7 @@
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { homePage, artistPage, museumPage, exhibitionPage, searchPage, indexPage, requestPage, areaPage, monthlyPage, weekPage, districtPage, esc } from '../src/templates.mjs';
+import { homePage, artistPage, museumPage, exhibitionPage, searchPage, indexPage, requestPage, areaPage, monthlyPage, weekPage, districtPage, listPage, esc } from '../src/templates.mjs';
 import { GENRES, isSameTour, statusOn } from '../src/exhibitions.mjs';
 import { buildCalendar, exhibitionEvent, googleCalendarUrl, addDays } from '../src/ics.mjs';
 import { followText, museumFollowText } from '../src/line.mjs';
@@ -58,13 +58,39 @@ const compact = (e) => ({
   m: museums[e.museumId].name, mid: e.museumId, ...(museums[e.museumId].kind === 'gallery' ? { v: 'gallery' } : {}), p: museums[e.museumId].prefecture, r: museums[e.museumId].area,
   a: e.artists.map((s) => [s, artists[s]?.name ?? s, ...(artists[s]?.aliases ?? []), artists[s]?.nameRomaji ?? '', artists[s]?.nameKana ?? '']),
 });
-const recent = [...announcements].reverse().map((a) => exById[a.exhibitionId]).filter((e) => e && e.endDate >= today).slice(0, 12);
-const endingSoon = live.filter((e) => statusOn(e, today) === 'current' && e.endDate <= addDays(today, 21)).sort((a, b) => a.endDate.localeCompare(b.endDate)).slice(0, 12);
-const upcoming = live.filter((e) => statusOn(e, today) === 'upcoming').slice(0, 12);
+// Announced in the last 30 days and not yet over (newest first); each exhibition once.
+const recent = [...new Map([...announcements].reverse().filter((a) => a.date >= addDays(today, -30)).map((a) => [a.exhibitionId, exById[a.exhibitionId]])).values()].filter((e) => e && e.endDate >= today);
+const endingSoon = live.filter((e) => statusOn(e, today) === 'current' && e.endDate <= addDays(today, 21)).sort((a, b) => a.endDate.localeCompare(b.endDate));
+const upcoming = live.filter((e) => statusOn(e, today) === 'upcoming' && e.startDate <= addDays(today, 60));
+// "開催中のおすすめ": no popularity data, so favour museum special exhibitions, contemporary art (the site's focus),
+// shows that opened recently and have time left; one per venue and at most 3 per region. Rotates by day.
+const picks = (() => {
+  const daysLeft = (e) => (Date.parse(e.endDate) - Date.parse(today)) / 864e5;
+  const score = (e) => {
+    const m = museums[e.museumId];
+    return (m.kind === 'gallery' ? 0 : 3) + (e.kind === 'special' ? 2 : 0) + (e.genres?.some((g) => g === '現代美術' || g === 'メディアアート') ? 0.5 : 0)
+      + (e.startDate >= addDays(today, -45) ? 1 : 0) + (e.summary ? 0.5 : 0) + (e.artists.length ? 0.5 : 0);
+  };
+  const seed = [...today].reduce((n, c) => n + c.charCodeAt(0), 0);
+  const jitter = (e) => (([...e.id].reduce((n, c) => n * 31 + c.charCodeAt(0), seed) >>> 0) % 1000) / 1000;
+  const pool = live.filter((e) => statusOn(e, today) === 'current' && daysLeft(e) >= 7 && !/[(（]\s*[)）]/.test(e.title) && museums[e.museumId].status === 'ok')
+    .sort((a, b) => score(b) + jitter(b) - (score(a) + jitter(a)));
+  const out = []; const venues = new Set(); const areas = {};
+  for (const e of pool) {
+    const m = museums[e.museumId];
+    if (venues.has(m.id) || (areas[m.area] ?? 0) >= 3) continue;
+    venues.add(m.id); areas[m.area] = (areas[m.area] ?? 0) + 1; out.push(e);
+    if (out.length === 6) break;
+  }
+  return out;
+})();
 const counts = {};
 for (const e of exhibitions) for (const s of e.artists) counts[s] = (counts[s] ?? 0) + 1;
 const topArtists = Object.keys(counts).filter((s) => artists[s]).sort((a, b) => counts[b] - counts[a] || artists[a].name.localeCompare(artists[b].name, 'ja')).slice(0, 30);
-page('/', homePage({ site, ctx, recent, endingSoon, upcoming, topArtists }));
+page('/', homePage({ site, ctx, picks, recent, endingSoon, upcoming, topArtists, districts: DISTRICTS }));
+page('/new/', listPage({ site, ctx, path: '/new/', kicker: 'NEW', title: '新しく発表された展覧会', items: recent, lede: `この30日間に各館の公式サイトで新しく発表された展覧会${recent.length}件です。新しい順に並べています。`, description: '全国の美術館・ギャラリーで、この30日間に新しく発表された展覧会の一覧。毎朝更新。' }));
+page('/ending-soon/', listPage({ site, ctx, path: '/ending-soon/', kicker: 'ENDING SOON', title: 'まもなく終了する展覧会', items: endingSoon, lede: `3週間以内に会期が終わる展覧会${endingSoon.length}件です。終わるのが早い順に並べています。`, description: '全国の美術館・ギャラリーで、3週間以内に会期が終わる展覧会の一覧。見逃したくない展覧会の確認に。' }));
+page('/upcoming/', listPage({ site, ctx, path: '/upcoming/', kicker: 'UPCOMING', title: 'これから始まる展覧会', items: upcoming, lede: `60日以内に始まる展覧会${upcoming.length}件です。始まるのが早い順に並べています。`, description: '全国の美術館・ギャラリーで、60日以内に始まる展覧会の一覧。' }));
 
 // Artists
 const profiles = artistProfiles(exhibitions);

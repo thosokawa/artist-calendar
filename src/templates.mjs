@@ -174,7 +174,7 @@ function notifyCard(name, lineUrl) {
 // PC: main column + right sidebar. Phones: one column; sidebar blocks marked m-top come before the main column.
 const cols = (main, side) => `<div class="cols"><div class="col-main">${main}</div><aside class="col-side">${side}</aside></div>`;
 
-export function homePage({ site, ctx, recent, endingSoon, upcoming, topArtists }) {
+export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, topArtists, districts = [] }) {
   const open = Object.values(ctx.museums).filter((m) => m.status !== 'closed');
   const galleries = open.filter((m) => m.kind === 'gallery').length;
   const count = open.length - galleries;
@@ -207,9 +207,11 @@ ${step('03', '新着情報が届く', '新しい展覧会が発表された日�
 </dialog>
 <script>document.querySelectorAll('[data-open]').forEach((b) => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));</script>
 <div class="home-lists">
-<h2>新しく発表された展覧会</h2>${list(recent, ctx)}
-<h2>まもなく終了</h2>${list(endingSoon, ctx)}
-<h2>これから始まる展覧会</h2>${list(upcoming, ctx)}
+${picks.length ? `<h2>開催中のおすすめ展覧会</h2><p class="hint">いま会期中の展覧会から、美術館の企画展を中心に会場や地域が偏らないよう選んでいます。毎日入れ替わります。</p>${list(picks, ctx)}` : ''}
+<h2>新しく発表された展覧会</h2>${list(recent.slice(0, 5), ctx)}${recent.length > 5 ? '<p class="more-link"><a href="/new/">新しく発表された展覧会をもっと見る →</a></p>' : ''}
+<h2>まもなく終了</h2>${list(endingSoon.slice(0, 5), ctx)}${endingSoon.length > 5 ? '<p class="more-link"><a href="/ending-soon/">まもなく終了する展覧会をもっと見る →</a></p>' : ''}
+<h2>これから始まる展覧会</h2>${list(upcoming.slice(0, 5), ctx)}${upcoming.length > 5 ? '<p class="more-link"><a href="/upcoming/">これから始まる展覧会をもっと見る →</a></p>' : ''}
+${districts.length ? `<h2>エリアから探す</h2><ul class="chips">${districts.map((d) => `<li><a href="/districts/${esc(d.id)}/">${esc(d.name)}</a></li>`).join('')}</ul>` : ''}
 <p class="more-search"><a href="/this-week/">今週はじまる展覧会 →</a> · <a href="/monthly/${ctx.today.slice(0, 7)}/">${+ctx.today.slice(5, 7)}月に始まる展覧会・終わる展覧会のまとめ →</a></p>
 <h2>展覧会の多い作家</h2><ul class="chips">${topArtists.map((s) => `<li><a href="/artists/${esc(s)}/">${esc(ctx.artists[s].name)}</a></li>`).join('')}</ul>
 </div>` });
@@ -489,6 +491,14 @@ ${cols(`<p class="intro">${esc(d.lede)}</p>
 <h2>${esc(d.name)}の美術館・ギャラリー</h2><ul class="rows">${venueRows}</ul>
 <div class="map"><iframe title="${esc(d.name)}の地図" src="https://maps.google.com/maps?q=${q}&amp;output=embed&amp;hl=ja" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>`,
 `<section class="side-box"><h2>ほかのエリア</h2><ul class="chips">${others.map((o) => `<li><a href="/districts/${esc(o.id)}/">${esc(o.name)}</a></li>`).join('')}</ul></section>`)}` });
+}
+
+// Full lists behind the home page's "もっと見る" links.
+export function listPage({ site, ctx, path, kicker, title, lede, items, description }) {
+  return layout({ site, wide: true, path, title, description, body: `
+${pageHead(kicker, esc(title))}
+<p class="lede">${lede}</p>
+${list(items, ctx)}` });
 }
 
 export function indexPage({ site, path, title, html }) {

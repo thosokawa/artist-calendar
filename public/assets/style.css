@@ -350,3 +350,5 @@ body:has(.subscribe) footer{padding-bottom:96px}
 /* Venue "ひと目で" summary */
 .glance{border:1px solid #C9C3B8;padding:16px 20px;margin:8px 0 24px}.glance h2{margin-top:0}.glance .facts{grid-template-columns:8em 1fr;gap:6px 12px}
 @media (max-width:640px){.glance .facts{grid-template-columns:1fr}.glance .facts dt{margin-top:6px}}
+/* Home: "もっと見る" links under the short lists */
+.more-link{text-align:right;margin:8px 0 28px}.more-link a{font-weight:700}
