@@ -226,8 +226,9 @@ ${bookShelf(`${a.name}の画集・作品集`, ctx.books?.[slug]?.items)}
 ${by('past').length ? `<h2>${esc(a.name)}の過去の展覧会</h2>${by('past').length >= 2 ? groupBy([...by('past')].reverse(), (e) => e.startDate.slice(0, 4)).map(([y, xs]) => `<h3 class="year">${y}年</h3>${rows(xs, ctx)}`).join('') : list(by('past'), ctx)}` : ''}`;
   const side = `${notifyCard(a.name, lineUrl)}
 ${shopBox(site, a.name)}`;
-  // With a single show and no profile the page repeats that exhibition's page; it stays out of search until it has more.
-  return layout({ site, wide: true, noindex: shows.length < 2 && !a.profile, path: `/artists/${slug}/`, title: `${a.name}の展覧会`, description: `${a.name}${a.nameRomaji ? `（${a.nameRomaji}）` : ''}の開催中・開催予定の展覧会と、カレンダー登録。`, body: `
+  // Search shows only artists with 3+ exhibitions: fewer shows mostly repeat the exhibition and venue pages,
+  // and Google cut the site back to ~200 pages in Oct 2026 for having many near-identical pages (decided 2026-12-10).
+  return layout({ site, wide: true, noindex: shows.length < 3, path: `/artists/${slug}/`, title: `${a.name}の展覧会`, description: `${a.name}${a.nameRomaji ? `（${a.nameRomaji}）` : ''}の開催中・開催予定の展覧会と、カレンダー登録。`, body: `
 ${pageHead('ARTIST', esc(a.name), esc(a.nameRomaji ?? ''), `${a.website || a.sns ? `<p class="head-links">${a.website ? `<a href="${esc(a.website)}" target="_blank" rel="noopener">公式サイト</a>` : ''}${snsRow(a.sns, a.name)}</p>` : ''}${genres.length ? `<div class="tags">${genres.map((g) => `<a href="/search/?genre=${encodeURIComponent(g)}">${esc(g)}</a>`).join('')}</div>` : ''}`)}
 ${lineBox(a.name, lineUrl)}
 ${cols(main, side)}` });
@@ -304,7 +305,8 @@ ${e.genres.length ? `<dt>ジャンル</dt><dd>${e.genres.map(esc).join('、')}</
 <p class="side-actions"><a class="btn" href="${esc(e.detailUrl ?? m.exhibitionsUrl)}" rel="noopener">公式サイトで詳細を見る</a>${st !== 'past' ? `<a class="btn alt" href="${esc(googleUrl)}" target="_blank" rel="nofollow noopener">Googleカレンダーに追加</a><a class="btn alt" href="${esc(icsUrl)}" target="_blank" rel="nofollow noopener">iPhoneのカレンダーに追加</a>` : ''}</p></section>
 ${e.artists.length ? `<section class="notify-card side-notify">${NB}<p class="notify-title"><span class="dot" aria-hidden="true"></span>この作家の次の展覧会を、LINEでお知らせします</p><p class="meta">作家ページの「LINEで通知を受け取る」から登録できます。無料・会員登録なし。</p><ul class="chips">${e.artists.filter((x) => ctx.artists[x]).slice(0, 6).map((x) => `<li><a href="/artists/${esc(x)}/#notify">${esc(ctx.artists[x].name)}</a></li>`).join('')}</ul></section>` : ''}
 ${e.kind !== 'collection' && m.kind !== 'gallery' ? catalogBox(site, e, st) : ''}`;
-  return layout({ site, wide: true, path: `/exhibitions/${e.id}/`, title: `${e.title}（${m.name}）`, description: `${e.title}。${m.name}にて${period(e)}。${e.summary}`, body: `
+  // Exhibition pages largely restate the venue's official page, so they stay out of search (2026-12-10); venue, area, monthly and weekly pages list them.
+  return layout({ site, wide: true, noindex: true, path: `/exhibitions/${e.id}/`, title: `${e.title}（${m.name}）`, description: `${e.title}。${m.name}にて${period(e)}。${e.summary}`, body: `
 ${pageHead(`EXHIBITION · <a href="/museums/${esc(m.id)}/">${esc(m.name)}</a>`, esc(e.title), '', `<p class="head-date"><span class="badge ${st}">${STATUS[st]}</span> ${period(e)}</p>`)}
 ${cols(main, side)}` });
 }
