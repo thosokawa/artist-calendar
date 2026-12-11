@@ -27,8 +27,26 @@
     "detailUrl": "https://tokyointernationalgallery.co.jp/ja/exhibition/animate-jp",
     "summary": "東京のギャラリーで11月7日から12月26日まで開かれる、「ANIMATE」と題した展覧会です。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-10-29",
+    "lastSeenAt": "2026-12-11",
     "description": "本展は、長野県出身で東京を拠点に活動する渡辺明日香の作品によって、「animate」という言葉を軸に静止した絵画の中の動きと生命感を探る展覧会です。植物や光、風景など身のまわりの自然を出発点に、平面的な形と鮮やかな色彩へ置き換えた作品が並びます。複数の色面や形、モチーフを一枚の画面に重ねて一つのビジュアルとして構成し、具象と抽象のあいだを行き来させているのが特徴です。また、作品をポスターを思わせる構成でまとめ、色や形そのものが見る人に働きかけるよう試みています。見る位置や距離によって形が動いて見えたり、別のものに見えたりする点も見どころといえるでしょう。",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "tokyo-international-gallery-20270116-4d698d",
+    "museumId": "tokyo-international-gallery",
+    "title": "WARP NOSTALGIA",
+    "startDate": "2027-01-16",
+    "endDate": "2027-02-27",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://tokyointernationalgallery.co.jp/ja/exhibition/warp-nostalgia-jp",
+    "summary": "2027年1月中旬から2月末にかけて、当ギャラリーの展示スペースで開かれる現代美術の展覧会です。",
+    "firstSeenAt": "2026-12-11",
+    "lastSeenAt": "2026-12-11",
+    "description": "本展は、OLIが独自に展開するWARPという手法による新作群を紹介する展覧会です。写実的に描かれた人物像の一部を渦巻き状に歪めるWARPは、西洋絵画や映画に着想を得たもので、作家はこの手法で新しい美のかたちを探っています。今回は未来感と懐かしさが交じり合うレトロフューチャーの世界を描き、渦巻きが異なる時代のイメージを結び合わせ、未来へ開く通路のように働いています。過去への単なる郷愁を超えて、ありえたかもしれない世界を思い描く力に目を向けさせる構成で、作家自身と世界との関係の中で発展し続けるWARPの現在を見ることができます。",
+    "describedAt": "2026-12-11"
   }
 ]

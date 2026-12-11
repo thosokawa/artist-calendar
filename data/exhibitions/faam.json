@@ -72,6 +72,23 @@
     "describedAt": "2026-11-08"
   },
   {
+    "id": "faam-20261217-d02524",
+    "museumId": "faam",
+    "title": "第三回亜州の光 当代芸術展",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-22",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://faam.city.fukuoka.lg.jp/exhibition/schedule/",
+    "summary": "アジアの現代美術作品を集め、交流ギャラリーで紹介する企画展示です。",
+    "firstSeenAt": "2026-12-11",
+    "lastSeenAt": "2026-12-11",
+    "describedAt": "2026-12-11"
+  },
+  {
     "id": "faam-20270130-ee0fcc",
     "museumId": "faam",
     "title": "MAPPA EXPO 15th Anniversary",
@@ -86,7 +103,7 @@
     "detailUrl": "https://faam.city.fukuoka.lg.jp/exhibition/schedule/",
     "summary": "アニメスタジオMAPPAの設立15周年を記念して開かれる企画展です。",
     "firstSeenAt": "2026-10-30",
-    "lastSeenAt": "2026-12-03",
+    "lastSeenAt": "2026-12-11",
     "describedAt": "2026-11-08"
   },
   {
@@ -103,7 +120,7 @@
     "detailUrl": "https://faam.city.fukuoka.lg.jp/exhibition/schedule/",
     "summary": "東南アジアに焦点を当て、アジア美術をどのように鑑賞し楽しめばよいかを案内するアジアギャラリーでの展覧会。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-12-03",
+    "lastSeenAt": "2026-12-11",
     "describedAt": "2026-11-08"
   }
 ]

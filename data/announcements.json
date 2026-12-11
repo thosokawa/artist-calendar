@@ -1779,5 +1779,49 @@
     "artists": [
       "chiyo-tanaka"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "exhibitionId": "camk-20270104-14a2af",
+    "museumId": "camk",
+    "artists": [
+      "tetsuya-umeda"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "exhibitionId": "ehime-art-20270213-8823d8",
+    "museumId": "ehime-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-11",
+    "exhibitionId": "faam-20261217-d02524",
+    "museumId": "faam",
+    "artists": []
+  },
+  {
+    "date": "2026-12-11",
+    "exhibitionId": "ibaraki-moma-20261112-b6b427",
+    "museumId": "ibaraki-moma",
+    "artists": []
+  },
+  {
+    "date": "2026-12-11",
+    "exhibitionId": "senoku-tokyo-20270918-c8f461",
+    "museumId": "senoku-tokyo",
+    "artists": []
+  },
+  {
+    "date": "2026-12-11",
+    "exhibitionId": "tokyo-international-gallery-20270116-4d698d",
+    "museumId": "tokyo-international-gallery",
+    "artists": []
+  },
+  {
+    "date": "2026-12-11",
+    "exhibitionId": "toyama-tad-20261210-c72a82",
+    "museumId": "toyama-tad",
+    "artists": []
   }
 ]

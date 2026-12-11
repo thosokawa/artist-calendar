@@ -15,7 +15,7 @@
     "detailUrl": "https://tad-toyama.jp/",
     "summary": "館が所蔵する瀧口修造ゆかりのコレクションを紹介するシリーズの第3期として、年末まで開かれている展示です。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-12-10",
+    "lastSeenAt": "2026-12-11",
     "describedAt": "2026-11-08"
   },
   {
@@ -35,7 +35,7 @@
     "detailUrl": "https://tad-toyama.jp/",
     "summary": "シモン・ゴールドベルクと山根美代子にまつわる所蔵コレクションを紹介する、シリーズ第3期の展示となっています。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-12-10",
+    "lastSeenAt": "2026-12-11",
     "describedAt": "2026-11-08"
   },
   {
@@ -52,7 +52,7 @@
     "detailUrl": "https://tad-toyama.jp/",
     "summary": "館の所蔵作品を二つの展示室で紹介するコレクション展で、展示室ごとに開始日をずらして公開されます。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-12-10",
+    "lastSeenAt": "2026-12-11",
     "describedAt": "2026-11-08"
   },
   {
@@ -70,7 +70,25 @@
     "detailUrl": "https://tad-toyama.jp/",
     "summary": "創設30周年を迎えたファッション・テキスタイルブランドの歩みを「つぐ」という言葉を手がかりに紹介する企画展です。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-12-10",
+    "lastSeenAt": "2026-12-11",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "toyama-tad-20261210-c72a82",
+    "museumId": "toyama-tad",
+    "title": "富山県美術展 新人賞受賞者展",
+    "startDate": "2026-12-10",
+    "endDate": "2027-01-19",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://tad-toyama.jp/exhibition-event/20979",
+    "summary": "県美術展で新人賞を受けた作家たちの作品を紹介する展覧会です。",
+    "firstSeenAt": "2026-12-11",
+    "lastSeenAt": "2026-12-11",
+    "description": "「県展」の名で親しまれる県内最大級の公募美術展、富山県美術展で新人賞を受賞した作家たちの展覧会です。洋画、日本画、彫刻、工芸、写真、書という幅広い分野から六名が出品し、それぞれの意欲に満ちた作品を一堂に紹介します。ジャンルを横断して並べることで、県内で新しく注目される作り手たちの多様な表現を見比べられる構成になっています。会場は富山県美術館一階のTADギャラリーで、入場は無料です。",
+    "describedAt": "2026-12-11"
   }
 ]
