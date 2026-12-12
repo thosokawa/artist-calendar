@@ -1159,7 +1159,9 @@
   "fujio-yoshida": {
     "name": "吉田ふじを",
     "nameRomaji": "Fujio Yoshida",
-    "aliases": [],
+    "aliases": [
+      "吉田冨士夫"
+    ],
     "nameKana": "よしだふじお",
     "snsCheckedAt": "2026-10-25"
   },
@@ -1269,7 +1271,8 @@
     "profileUrl": "https://www.tagboat.com/products/list.php?author_id=590",
     "profileSource": "タグボート",
     "profile": "ゲルハルト・リヒターは1932年にドイツで生まれた画家です。雲や風景、キャンドルやアイスといったモチーフが並んでいます。",
-    "profileCheckedAt": "2026-11-18"
+    "profileCheckedAt": "2026-11-18",
+    "nameKana": "げるはるとりひたー"
   },
   "gerrit-thomas-rietveld": {
     "name": "ヘリット・トーマス・リートフェルト",
@@ -1374,6 +1377,12 @@
     "name": "グレゴリー・オリンピオ",
     "nameRomaji": "Gregory Olympio",
     "nameKana": "おりんぴおぐれごりー",
+    "aliases": []
+  },
+  "gustav-klimt": {
+    "name": "グスタフ・クリムト",
+    "nameRomaji": "Gustav Klimt",
+    "nameKana": "ぐすたふくりむと",
     "aliases": []
   },
   "gustave-caillebotte": {
@@ -2066,6 +2075,12 @@
     "aliases": [],
     "nameKana": "じょせふだるとんふっかー"
   },
+  "joseph-kosuth": {
+    "name": "ジョゼフ・コスース",
+    "nameRomaji": "Joseph Kosuth",
+    "nameKana": "じょぜふこすーす",
+    "aliases": []
+  },
   "julia": {
     "name": "ジュリア",
     "nameRomaji": "Julia",
@@ -2261,6 +2276,12 @@
     },
     "snsCheckedAt": "2026-10-26",
     "profileCheckedAt": "2026-11-18"
+  },
+  "katei-yokonishi": {
+    "name": "横西霞亭",
+    "nameRomaji": "Katei Yokonishi",
+    "nameKana": "よこにしかてい",
+    "aliases": []
   },
   "katsuhisa-sato": {
     "name": "佐藤克久",
@@ -5190,6 +5211,12 @@
     "nameKana": "すみともともなり",
     "aliases": []
   },
+  "susumu-komizu": {
+    "name": "小清水 漸",
+    "nameRomaji": "Susumu Komizu",
+    "nameKana": "こしみずすすむ",
+    "aliases": []
+  },
   "suyeon": {
     "name": "スヨン",
     "nameRomaji": "Suyeon",
@@ -5879,6 +5906,12 @@
     "aliases": [],
     "snsCheckedAt": "2026-10-21"
   },
+  "usan-kimura": {
+    "name": "木村雨山",
+    "nameRomaji": "Usan Kimura",
+    "nameKana": "きむらうざん",
+    "aliases": []
+  },
   "usen-ogawa": {
     "name": "小川芋銭",
     "nameRomaji": "Usen Ogawa",
@@ -6106,7 +6139,9 @@
   "yayoi-kusama": {
     "name": "草間彌生",
     "nameRomaji": "Yayoi Kusama",
-    "aliases": [],
+    "aliases": [
+      "Yayoi Kusama"
+    ],
     "nameKana": "くさまやよい",
     "website": "https://yayoi-kusama.jp/",
     "snsCheckedAt": "2026-10-18",

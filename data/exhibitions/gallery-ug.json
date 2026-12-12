@@ -104,7 +104,7 @@
     "detailUrl": "https://gallery-ug.com/exhibitions/joy-of-art2026/",
     "summary": "福岡のギャラリーUGで、三人の作家が参加する12月の展覧会を開催しています。",
     "firstSeenAt": "2026-11-20",
-    "lastSeenAt": "2026-12-11",
+    "lastSeenAt": "2026-12-12",
     "description": "三名の作家、アサノジュンコ、野原邦彦、渡辺おさむの作品を集めた展覧会です。現代美術を身近に、自由に楽しんでもらいたいという思いから、明るく遊び心のある作品が中心に並びます。作品を眺めながら、それぞれが好きな一点を見つける楽しみがあり、難しく考えずに感性で向き合える構成になっています。会場では、日常を少し彩るアートの魅力を感じられる場になっています。展示には、ミクストメディアの小品や、FRPとアクリル絵具による立体作品などが含まれ、素材の違いも見どころとして味わえます。",
     "describedAt": "2026-11-20"
   },
@@ -126,7 +126,7 @@
     "detailUrl": "https://gallery-ug.com/exhibitions/nomuranaoki-ta-da2026/",
     "summary": "年末に天王洲のギャラリーで開かれる、野村直城の作品を紹介する個展です。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-12-11",
+    "lastSeenAt": "2026-12-12",
     "describedAt": "2026-11-08"
   },
   {
@@ -146,8 +146,44 @@
     "detailUrl": "https://gallery-ug.com/exhibitions/new-year-new-art2027/",
     "summary": "年明けに福岡の会場で開かれる展示で、新しい年のはじまりに作品と出会える機会になっています。",
     "firstSeenAt": "2026-12-05",
-    "lastSeenAt": "2026-12-11",
+    "lastSeenAt": "2026-12-12",
     "description": "新しい年を迎えるにあたり、暮らしに新しい作品を迎える楽しみを伝える展覧会です。会場には、それぞれ個性豊かな表現で知られる作家たちの作品が並び、来場者が自分のお気に入りの一点を見つけられる構成になっています。作家は野原邦彦で、代表作の一部が並ぶ点も見どころです。",
     "describedAt": "2026-12-05"
+  },
+  {
+    "id": "gallery-ug-20270108-fb7a8d",
+    "museumId": "gallery-ug",
+    "title": "企画展 “エディションワークス× ピックルボール”",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-28",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "エディションワークスとピックルボールを組み合わせた企画を、天王洲の会場で紹介する。",
+    "firstSeenAt": "2026-12-12",
+    "lastSeenAt": "2026-12-12",
+    "describedAt": "2026-12-12"
+  },
+  {
+    "id": "gallery-ug-20270205-9aee28",
+    "museumId": "gallery-ug",
+    "title": "Butterfly Dream",
+    "startDate": "2027-02-05",
+    "endDate": "2027-02-27",
+    "kind": "special",
+    "artists": [
+      "yoshinori-toizumi"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://gallery-ug.com/exhibitions/toizumi_solo2027/",
+    "summary": "戸泉恵徳の作品を、天王洲の会場で二〇二七年二月に紹介する展覧会。",
+    "firstSeenAt": "2026-12-12",
+    "lastSeenAt": "2026-12-12",
+    "describedAt": "2026-12-12"
   }
 ]

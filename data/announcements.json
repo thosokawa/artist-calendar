@@ -1823,5 +1823,69 @@
     "exhibitionId": "toyama-tad-20261210-c72a82",
     "museumId": "toyama-tad",
     "artists": []
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "gallery-ug-20270108-fb7a8d",
+    "museumId": "gallery-ug",
+    "artists": []
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "gallery-ug-20270205-9aee28",
+    "museumId": "gallery-ug",
+    "artists": [
+      "yoshinori-toizumi"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "icc-20261205-1d8338",
+    "museumId": "icc",
+    "artists": []
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "ishikawa-art-20261212-bff568",
+    "museumId": "ishikawa-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "ishikawa-art-20261212-9d0569",
+    "museumId": "ishikawa-art",
+    "artists": [
+      "fujio-yoshida"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "ishikawa-art-20261212-806068",
+    "museumId": "ishikawa-art",
+    "artists": [
+      "katei-yokonishi"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "ishikawa-art-20261212-71c25a",
+    "museumId": "ishikawa-art",
+    "artists": [
+      "usan-kimura"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "momaw-20260804-e31b88",
+    "museumId": "momaw",
+    "artists": []
+  },
+  {
+    "date": "2026-12-12",
+    "exhibitionId": "ota-fine-arts-20261219-7d61cb",
+    "museumId": "ota-fine-arts",
+    "artists": [
+      "yayoi-kusama"
+    ]
   }
 ]
