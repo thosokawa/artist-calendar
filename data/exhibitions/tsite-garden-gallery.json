@@ -1,1 +1,77 @@
-[]
+[
+  {
+    "id": "tsite-garden-gallery-20261201-d5f6dd",
+    "museumId": "tsite-garden-gallery",
+    "title": "I mimi aka mimichan「26fw」",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-18",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "デザイン"
+    ],
+    "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58179-1110021120.html",
+    "summary": "ブランドI mimi aka mimichanが2026年秋冬コレクションの世界観を店内で紹介する展示です。",
+    "firstSeenAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13",
+    "description": "本展は、韓国出身のアーティスト、い・みみが手がける展示です。作家は、現代の少女を象徴するイメージとは何かを問い、自身が好むものや、セーラームーンやプリンセスといった存在へのあこがれを作品に込めてきました。Tシャツを画面に見立て、ファブリックマーカーで直接描いた20着以上の作品が並びます。一着ごとに異なる作家の好みと憧れが表れており、それらをまとめて見ることで、少女らしさがどのように描かれ、受け取られているのかを考える機会になります。",
+    "describedAt": "2026-12-13"
+  },
+  {
+    "id": "tsite-garden-gallery-20261207-9eb5c5",
+    "museumId": "tsite-garden-gallery",
+    "title": "ICELAND",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-17",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58245-1648401123.html",
+    "summary": "袖山力穂子が撮影したアイスランドの風景や日常を写し出す、ギャラリーでの展示です。",
+    "firstSeenAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13",
+    "description": "イラストレーターのそで山かほ子さんが、アイスランドを旅したときに出会った風景を題材にした個展です。旅の記憶を、絵画とプライウッドという異なる素材の上でそれぞれかたちにしています。作家が旅先で受けた広い空や大地の印象、色や静けさの感触が、どのように作品へ移し替えられているのかを見どころとして味わえる展示です。作家ならではの、作家の目に映ったアイスランドを身近に感じられる内容になっています。",
+    "describedAt": "2026-12-13"
+  },
+  {
+    "id": "tsite-garden-gallery-20261218-ed2280",
+    "museumId": "tsite-garden-gallery",
+    "title": "WONDER VENDERS 〜たのしみになりそう！〜",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-25",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58546-1744011207.html",
+    "summary": "ワクワクする気持ちを軽やかに表現した作品を集めた、年末のギャラリー展示です。",
+    "firstSeenAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13",
+    "description": "NINE STORIES、創作集団SPONGE BOOKSTOREから独立したゲーム制作スタジオSPONGE GAMES、インディペンデント・カルチャーZINE『KAZAK』の編集者aggiiiiiiiの三者が集まり、「読むこと」と「本」をキーワードにした期間限定のストアです。読書にまつわるグッズや選書コーナーに加え、SPONGE GAMESによるゲーム体験、aggiiiiiiiのジン、初披露となるオリジナル什器などが並びます。また、NINE STORIESの出版レーベルLOST GIRLS BOOKSから、アメリカの作家カーソン・マッカラーズの国内初翻訳エッセイが新作として登場します。ネットプリントで活動するあゆみんのジンも紙媒体として無料で配布され、本とゲーム、ZINEが交わる多彩な催しです。",
+    "describedAt": "2026-12-13"
+  },
+  {
+    "id": "tsite-garden-gallery-20261219-2feb2d",
+    "museumId": "tsite-garden-gallery",
+    "title": "大・長沢明展",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-31",
+    "kind": "special",
+    "artists": [
+      "akira-nagasawa"
+    ],
+    "genres": [
+      "日本画",
+      "現代美術"
+    ],
+    "detailUrl": "https://store.tsite.jp/daikanyama/event/t-site/58523-1808281206.html",
+    "summary": "画家長沢明の作品を大規模に紹介し、その画業をたどる展覧会です。",
+    "firstSeenAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13",
+    "description": "代官山Tギャラリーのこけら落としとして開かれる展覧会で、画家の長沢明が手がけた作品を紹介します。原画に加え、色彩や筆致、絵肌の質感まで高精細に再現した「蔦重プレミアムエディション」を並べ、原画とエディションの両方から作品世界に触れられる構成です。長沢は「祈り」を象徴的に表したイコンシリーズや、本を土で閉じ込めた土本シリーズ、本を粉砕したBOOKシリーズなどを発表してきました。神格化したトラやクジラ、トリを描いた「トラ」シリーズや、近年の物語性が強く明るい色彩の絵画も見どころです。初日には作家と技術者によるトークセッションも予定されています。",
+    "describedAt": "2026-12-13"
+  }
+]

@@ -1887,5 +1887,31 @@
     "artists": [
       "yayoi-kusama"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "tsite-garden-gallery-20261207-9eb5c5",
+    "museumId": "tsite-garden-gallery",
+    "artists": []
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "tsite-garden-gallery-20261201-d5f6dd",
+    "museumId": "tsite-garden-gallery",
+    "artists": []
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "tsite-garden-gallery-20261218-ed2280",
+    "museumId": "tsite-garden-gallery",
+    "artists": []
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "tsite-garden-gallery-20261219-2feb2d",
+    "museumId": "tsite-garden-gallery",
+    "artists": [
+      "akira-nagasawa"
+    ]
   }
 ]
