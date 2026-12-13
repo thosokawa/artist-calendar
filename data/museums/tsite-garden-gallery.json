@@ -18,5 +18,11 @@
   "closed": "年中無休（元日を除く）",
   "accessUrl": "https://store.tsite.jp/daikanyama/access/",
   "infoCheckedAt": "2026-12-13",
-  "representsCheckedAt": "2026-12-13"
+  "representsCheckedAt": "2026-12-13",
+  "sns": {
+    "instagram": "https://www.instagram.com/daikanyama.tsutaya/",
+    "x": "https://x.com/DAIKANYAMATSITE",
+    "facebook": "https://www.facebook.com/DAIKANYAMA.TSUTAYA.BOOKS"
+  },
+  "snsCheckedAt": "2026-12-13"
 }
