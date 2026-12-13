@@ -1024,5 +1024,10 @@
     "failures": 0,
     "lastCheckedAt": "2026-12-12T10:41:16.872Z",
     "hash": "e619558c81b9be7c2ddc3dad7cc253df4b98767c53940a877efb358460c8d359"
+  },
+  "tsite-garden-gallery": {
+    "failures": 0,
+    "lastCheckedAt": "2026-12-13T00:52:58.034Z",
+    "hash": "1933734a59229faf9dbd3be23c76ad7c73312ea481161730159dcd130863277d"
   }
 }
