@@ -1913,5 +1913,31 @@
     "artists": [
       "akira-nagasawa"
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "momaw-20260804-8911c0",
+    "museumId": "momaw",
+    "artists": []
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "okimu-20260526-2b91e6",
+    "museumId": "okimu",
+    "artists": []
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "okimu-20261201-b3daa5",
+    "museumId": "okimu",
+    "artists": []
+  },
+  {
+    "date": "2026-12-13",
+    "exhibitionId": "tsite-garden-gallery-20261207-9a7579",
+    "museumId": "tsite-garden-gallery",
+    "artists": [
+      "kahoko-sodeyama"
+    ]
   }
 ]

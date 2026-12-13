@@ -36,6 +36,26 @@
     "describedAt": "2026-12-13"
   },
   {
+    "id": "tsite-garden-gallery-20261207-9a7579",
+    "museumId": "tsite-garden-gallery",
+    "title": "KAHOKO SODEYAMA『ICELAND』",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-17",
+    "kind": "special",
+    "artists": [
+      "kahoko-sodeyama"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58245-1648401123.html",
+    "summary": "アイスランドへの旅から生まれた作品を、代官山の書店空間で静かに見せる展示です。",
+    "firstSeenAt": "2026-12-13",
+    "lastSeenAt": "2026-12-13",
+    "description": "旅好きのイラストレーター、そで山かほ子さんがアイスランドを訪れた際に見た風景を題材にした個展です。旅先で心に残った広い空や遠くまで続く大地、そこにある色や静けさを、絵画とプライウッドという異なる素材の上に描き分けています。同じ旅の記憶が素材によってどのような形をとるかが、見どころの一つになっています。作家の目を通したアイスランドの姿を、作品ごとに感じ取ることができる展示です。",
+    "describedAt": "2026-12-13"
+  },
+  {
     "id": "tsite-garden-gallery-20261218-ed2280",
     "museumId": "tsite-garden-gallery",
     "title": "WONDER VENDERS 〜たのしみになりそう！〜",
