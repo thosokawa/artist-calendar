@@ -1,0 +1,16 @@
+{
+  "id": "tsite-garden-gallery",
+  "kind": "gallery",
+  "name": "代官山T-SITE GARDEN GALLERY",
+  "nameEn": "Daikanyama T-SITE GARDEN GALLERY",
+  "nameKana": "だいかんやまてぃーさいとがーでんぎゃらりー",
+  "prefecture": "東京都",
+  "city": "渋谷区",
+  "area": "kanto",
+  "officialUrl": "https://store.tsite.jp/daikanyama/",
+  "exhibitionsUrl": "https://store.tsite.jp/daikanyama/event/garden-gallery/?input_order=new",
+  "era": "contemporary",
+  "status": "ok",
+  "address": "〒150-0033 東京都渋谷区猿楽町16-15",
+  "addedAt": "2026-12-13"
+}

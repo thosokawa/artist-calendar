@@ -14,7 +14,7 @@ export const DISTRICTS = [
   { id: 'omotesando', name: '表参道・原宿・渋谷', area: 'kanto', lede: '根津美術館や太田記念美術館などの美術館と、ブランドが運営するスペース、現代アートのギャラリーが混ざり合うエリアです。',
     venues: ['nezu', 'ukiyoe-ota', 'watarium', 'spiral', 'espace-lv-tokyo', 'eukaryote', 'koen-dori-gallery', 'nanzuka'] },
   { id: 'ebisu', name: '恵比寿・代官山・広尾', area: 'kanto', lede: '東京都写真美術館と山種美術館を軸に、写真やアートブックに強いギャラリーが集まるエリアです。',
-    venues: ['topmuseum', 'yamatane', 'mem', 'loko-gallery'] },
+    venues: ['topmuseum', 'yamatane', 'mem', 'loko-gallery', 'tsite-garden-gallery'] },
   { id: 'kagurazaka', name: '神楽坂・早稲田', area: 'kanto', lede: '草間彌生美術館と、ミヅマアートギャラリーなど現代アートのギャラリーが点在するエリアです。',
     venues: ['kusama-museum', 'mizuma-art-gallery', 'maki-fine-arts', 'root-k-contemporary', 'waitingroom'] },
   { id: 'shinjuku', name: '新宿・初台', area: 'kanto', lede: '西新宿のSOMPO美術館と、初台の東京オペラシティ アートギャラリー・ICCを中心としたエリアです。',
