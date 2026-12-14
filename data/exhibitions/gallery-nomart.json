@@ -43,7 +43,7 @@
     "detailUrl": null,
     "summary": "ギャラリーにゆかりのある15名の作家が一堂に会し、それぞれの作品を持ち寄って見せる年末恒例のグループ展です。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-10-29",
+    "lastSeenAt": "2026-12-14",
     "describedAt": "2026-11-08"
   },
   {
@@ -62,13 +62,13 @@
     "detailUrl": null,
     "summary": "田中朝子による個展で、空に満ちたものを想起させる「skyful」という題のもとで作品を紹介します。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-10-29",
+    "lastSeenAt": "2026-12-14",
     "describedAt": "2026-11-08"
   },
   {
     "id": "gallery-nomart-20270227-b1609f",
     "museumId": "gallery-nomart",
-    "title": "個展",
+    "title": "上田 佳奈",
     "startDate": "2027-02-27",
     "endDate": "2027-03-27",
     "kind": "special",
@@ -81,7 +81,121 @@
     "detailUrl": null,
     "summary": "2027年の早春に開かれる上田佳奈の個展で、ギャラリーノマルの空間で作家の新たな仕事を紹介します。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-10-18",
+    "lastSeenAt": "2026-12-14",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "gallery-nomart-20270410-60163d",
+    "museumId": "gallery-nomart",
+    "title": "池上 恵一",
+    "startDate": "2027-04-10",
+    "endDate": "2027-05-15",
+    "kind": "special",
+    "artists": [
+      "keiichi-ikegami"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "池上恵一の個展が2027年春に開かれ、ギャラリーで作品を見ることができます。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "gallery-nomart-20270529-947570",
+    "museumId": "gallery-nomart",
+    "title": "松井 智惠",
+    "startDate": "2027-05-29",
+    "endDate": "2027-06-26",
+    "kind": "special",
+    "artists": [
+      "chie-matsui"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "松井智惠が2027年初夏に個展を行い、ギャラリーで作品を発表します。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "gallery-nomart-20270710-66650e",
+    "museumId": "gallery-nomart",
+    "title": "安藤榮作",
+    "startDate": "2027-07-10",
+    "endDate": "2027-08-07",
+    "kind": "special",
+    "artists": [
+      "eisaku-ando"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "安藤榮作の個展が2027年夏に開催され、ギャラリーで作品を紹介します。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "gallery-nomart-20270828-ec0102",
+    "museumId": "gallery-nomart",
+    "title": "栗田 咲子",
+    "startDate": "2027-08-28",
+    "endDate": "2027-09-25",
+    "kind": "special",
+    "artists": [
+      "sakiko-kurita"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "栗田咲子が2027年の夏から秋へかけて個展を開く、ギャラリーでの展覧会です。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "gallery-nomart-20271009-8b02ce",
+    "museumId": "gallery-nomart",
+    "title": "稲垣 元則",
+    "startDate": "2027-10-09",
+    "endDate": "2027-11-06",
+    "kind": "special",
+    "artists": [
+      "motonori-inagaki"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "稲垣元則の個展が2027年秋にギャラリーで開かれる予定の展覧会です。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "gallery-nomart-20271120-637cd8",
+    "museumId": "gallery-nomart",
+    "title": "藤本 由紀夫",
+    "startDate": "2027-11-20",
+    "endDate": "2027-12-25",
+    "kind": "special",
+    "artists": [
+      "yukio-fujimoto"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "藤本由紀夫が個展を開き、2027年の年末にかけて作品を公開する。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
   }
 ]

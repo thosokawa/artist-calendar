@@ -1939,5 +1939,101 @@
     "artists": [
       "kahoko-sodeyama"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "gallery-nomart-20271120-637cd8",
+    "museumId": "gallery-nomart",
+    "artists": [
+      "yukio-fujimoto"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "gallery-nomart-20271009-8b02ce",
+    "museumId": "gallery-nomart",
+    "artists": [
+      "motonori-inagaki"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "gallery-nomart-20270828-ec0102",
+    "museumId": "gallery-nomart",
+    "artists": [
+      "sakiko-kurita"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "gallery-nomart-20270710-66650e",
+    "museumId": "gallery-nomart",
+    "artists": [
+      "eisaku-ando"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "gallery-nomart-20270529-947570",
+    "museumId": "gallery-nomart",
+    "artists": [
+      "chie-matsui"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "gallery-nomart-20270410-60163d",
+    "museumId": "gallery-nomart",
+    "artists": [
+      "keiichi-ikegami"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "ibaraki-moma-20261112-25243f",
+    "museumId": "ibaraki-moma",
+    "artists": []
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "kawagoe-art-20270123-08eb52",
+    "museumId": "kawagoe-art",
+    "artists": [
+      "ken-saito"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "kawagoe-art-20270105-7a7bbb",
+    "museumId": "kawagoe-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "kawagoe-art-20270105-08aeec",
+    "museumId": "kawagoe-art",
+    "artists": [
+      "kyuichiro-aihara"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "kawagoe-art-20270105-0cb6a6",
+    "museumId": "kawagoe-art",
+    "artists": [
+      "akira-sato"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "kyotocity-kyocera-20260320-9e58e9",
+    "museumId": "kyotocity-kyocera",
+    "artists": []
+  },
+  {
+    "date": "2026-12-14",
+    "exhibitionId": "tsite-garden-gallery-20261226-602056",
+    "museumId": "tsite-garden-gallery",
+    "artists": []
   }
 ]

@@ -139,6 +139,12 @@
     "nameKana": "ながさわあきら",
     "aliases": []
   },
+  "akira-sato": {
+    "name": "佐藤晃",
+    "nameRomaji": "Akira Sato",
+    "nameKana": "さとうあきら",
+    "aliases": []
+  },
   "akira-yamaguchi": {
     "name": "山口 晃",
     "nameRomaji": "Akira Yamaguchi",
@@ -953,6 +959,12 @@
     "nameRomaji": "Eikyu Matsuoka",
     "aliases": [],
     "nameKana": "まつおかえいきゅう"
+  },
+  "eisaku-ando": {
+    "name": "安藤榮作",
+    "nameRomaji": "Eisaku Ando",
+    "nameKana": "あんどうえいさく",
+    "aliases": []
   },
   "eisaku-wada": {
     "name": "和田英作",
@@ -2436,6 +2448,12 @@
     "aliases": [],
     "nameKana": "きくちけいげつ"
   },
+  "keiichi-ikegami": {
+    "name": "池上 恵一",
+    "nameRomaji": "Keiichi Ikegami",
+    "nameKana": "いけがみけいいち",
+    "aliases": []
+  },
   "keiichiro-shibuya": {
     "name": "渋谷慶一郎",
     "nameRomaji": "Keiichiro Shibuya",
@@ -2540,6 +2558,12 @@
     "name": "黒井健",
     "nameRomaji": "Ken Kuroi",
     "nameKana": "くろいけん",
+    "aliases": []
+  },
+  "ken-saito": {
+    "name": "齋藤研",
+    "nameRomaji": "Ken Saito",
+    "nameKana": "さいとうけん",
     "aliases": []
   },
   "ken-yonetani": {
@@ -3326,7 +3350,9 @@
     "name": "マーリオ・チェローリ",
     "nameRomaji": "Mario Ceroli",
     "nameKana": "ちぇろーりまーりお",
-    "aliases": []
+    "aliases": [
+      "マ－リオ・チェローリ"
+    ]
   },
   "mario-ebiko": {
     "name": "蛯子真理央",
@@ -4613,6 +4639,12 @@
     "aliases": [],
     "nameKana": "さかきていとく",
     "snsCheckedAt": "2026-10-26"
+  },
+  "sakiko-kurita": {
+    "name": "栗田 咲子",
+    "nameRomaji": "Sakiko Kurita",
+    "nameKana": "くりたさきこ",
+    "aliases": []
   },
   "sakuji-yoshimoto": {
     "name": "吉本 作次",

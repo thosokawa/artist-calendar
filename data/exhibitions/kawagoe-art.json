@@ -39,5 +39,71 @@
     "firstSeenAt": "2026-10-17",
     "lastSeenAt": "2026-12-07",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "kawagoe-art-20270105-7a7bbb",
+    "museumId": "kawagoe-art",
+    "title": "常設展第4期 戦後の美術",
+    "startDate": "2027-01-05",
+    "endDate": "2027-03-22",
+    "kind": "collection",
+    "artists": [],
+    "genres": [],
+    "detailUrl": "https://www.city.kawagoe.saitama.jp/artmuseum/tenrankai/1016366/1020895.html",
+    "summary": "川越市立美術館の所蔵品から、戦後に制作された美術作品を紹介する常設展の第4期です。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "kawagoe-art-20270105-08aeec",
+    "museumId": "kawagoe-art",
+    "title": "相原求一朗の画業4",
+    "startDate": "2027-01-05",
+    "endDate": "2027-03-22",
+    "kind": "collection",
+    "artists": [
+      "kyuichiro-aihara"
+    ],
+    "genres": [],
+    "detailUrl": "https://www.city.kawagoe.saitama.jp/artmuseum/tenrankai/1018596/1018862.html",
+    "summary": "相原求一朗記念室で、画家・相原求一朗の画業をたどる展示を行います。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "kawagoe-art-20270105-0cb6a6",
+    "museumId": "kawagoe-art",
+    "title": "佐藤晃展 かたまりとひだ",
+    "startDate": "2027-01-05",
+    "endDate": "2027-03-22",
+    "kind": "special",
+    "artists": [
+      "akira-sato"
+    ],
+    "genres": [],
+    "detailUrl": "https://www.city.kawagoe.saitama.jp/artmuseum/tenrankai/1013606/1020858.html",
+    "summary": "タッチアートコーナーで、佐藤晃の作品を「かたまり」と「ひだ」をテーマに紹介します。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
+  },
+  {
+    "id": "kawagoe-art-20270123-08eb52",
+    "museumId": "kawagoe-art",
+    "title": "齋藤研と仲間たち",
+    "startDate": "2027-01-23",
+    "endDate": "2027-03-22",
+    "kind": "special",
+    "artists": [
+      "ken-saito"
+    ],
+    "genres": [],
+    "detailUrl": "https://www.city.kawagoe.saitama.jp/artmuseum/a-event/1023552/index.html",
+    "summary": "齋藤研とその仲間たちの作品を、企画展示室で一堂に紹介する展覧会です。",
+    "firstSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-14",
+    "describedAt": "2026-12-14"
   }
 ]
