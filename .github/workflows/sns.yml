@@ -31,7 +31,12 @@ jobs:
         with:
           node-version: 22
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
+      # The runner's Microsoft apt source sometimes answers 403 and fails the whole install (2026-12-15);
+      # Playwright needs nothing from it, so drop it and retry once.
+      - name: Install the browser
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list
+          npx playwright install --with-deps chromium || { sleep 30; npx playwright install --with-deps chromium; }
       - name: Venues
         run: node scripts/sns-venues.mjs ${{ inputs.venues_all && '--all' || '' }}
         continue-on-error: true
