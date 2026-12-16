@@ -57,6 +57,14 @@ CREATE TABLE IF NOT EXISTS comments (
   created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS comments_by_exhibition ON comments (exhibition_id, status);
+-- Extra details of a comment: the exhibition's title and venue (for the top page) and an optional photo (JPEG, metadata removed).
+CREATE TABLE IF NOT EXISTS comment_info (
+  comment_id INTEGER PRIMARY KEY,
+  title TEXT NOT NULL DEFAULT '',
+  venue TEXT NOT NULL DEFAULT '',
+  image BLOB,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
 -- Small settings the site keeps between requests, e.g. the X (Twitter) login used for the weekly post.
 CREATE TABLE IF NOT EXISTS kv (
   key TEXT PRIMARY KEY,

@@ -55,7 +55,7 @@ jobs:
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
         run: |
           [ -f wrangler.toml ] || exit 0
-          npx wrangler@3 d1 execute artist-calendar --remote --json --command "SELECT id, exhibition_id, name, body, created_at FROM comments WHERE status = 'ok' ORDER BY id DESC" > "$RUNNER_TEMP/comments.json" || exit 0
+          npx wrangler@3 d1 execute artist-calendar --remote --json --command "SELECT c.id, c.exhibition_id, c.name, c.body, c.created_at, (i.image IS NOT NULL) AS img FROM comments c LEFT JOIN comment_info i ON i.comment_id = c.id WHERE c.status = 'ok' ORDER BY c.id DESC" > "$RUNNER_TEMP/comments.json" || exit 0
           node -e 'const p=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));const rows=(Array.isArray(p)?p:[p]).flatMap(r=>r.results??[]);require("fs").writeFileSync("data/comments.json",JSON.stringify(rows));console.log(rows.length+" comments")' "$RUNNER_TEMP/comments.json"
       - run: npm test
       - run: npm run build

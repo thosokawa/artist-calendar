@@ -174,7 +174,13 @@ function notifyCard(name, lineUrl) {
 // PC: main column + right sidebar. Phones: one column; sidebar blocks marked m-top come before the main column.
 const cols = (main, side) => `<div class="cols"><div class="col-main">${main}</div><aside class="col-side">${side}</aside></div>`;
 
-export function homePage({ site, ctx, picks = [], recent, endingSoon, upcoming, topArtists, districts = [], genres = [] }) {
+// One card in the top page's "みんなの感想" (same markup as /assets/home-comments.js).
+function latestCommentCard(c) {
+  const body = String(c.body).replace(/\s+/g, ' ');
+  return `<li><a href="/exhibitions/${esc(c.exhibition_id)}/#comments">${c.img ? `<img src="/api/comments/image?id=${esc(c.id)}" alt="" loading="lazy">` : ''}<span class="lc-text"><span class="lc-body">${esc(body.length > 70 ? body.slice(0, 70) + '…' : body)}</span><span class="lc-ex">${esc(c.title)}<small>${esc(c.venue)}</small></span><span class="lc-meta">${esc(c.name)}・${esc(String(c.created_at).slice(0, 10).replace(/-/g, '/'))}</span></span></a></li>`;
+}
+
+export function homePage({ site, ctx, latestComments = [], picks = [], recent, endingSoon, upcoming, topArtists, districts = [], genres = [] }) {
   const open = Object.values(ctx.museums).filter((m) => m.status !== 'closed');
   const galleries = open.filter((m) => m.kind === 'gallery').length;
   const count = open.length - galleries;
@@ -209,6 +215,8 @@ ${step('03', '新着情報が届く', '新しい展覧会が発表された日�
 <script>document.querySelectorAll('[data-open]').forEach((b) => b.addEventListener('click', () => document.getElementById(b.dataset.open).showModal()));</script>
 <div class="home-lists">
 ${picks.length ? `<h2>開催中のおすすめ展覧会</h2><p class="hint">いま会期中の展覧会から、美術館の企画展を中心に会場や地域が偏らないよう選んでいます。毎日入れ替わります。</p>${list(picks, ctx)}` : ''}
+<section class="latest-comments"${latestComments.length ? '' : ' hidden'}><h2>みんなの最新の感想</h2><p class="hint">展覧会に行った人の感想と写真です。各展覧会のページから、どなたでも投稿できます。</p><ul class="lc-list">${latestComments.map(latestCommentCard).join('')}</ul></section>
+<script type="module" src="/assets/home-comments.js"></script>
 <h2>新しく発表された展覧会</h2>${list(recent.slice(0, 5), ctx)}${recent.length > 5 ? '<p class="more-link"><a href="/new/">新しく発表された展覧会をもっと見る →</a></p>' : ''}
 <h2>まもなく終了</h2>${list(endingSoon.slice(0, 5), ctx)}${endingSoon.length > 5 ? '<p class="more-link"><a href="/ending-soon/">まもなく終了する展覧会をもっと見る →</a></p>' : ''}
 <h2>これから始まる展覧会</h2>${list(upcoming.slice(0, 5), ctx)}${upcoming.length > 5 ? '<p class="more-link"><a href="/upcoming/">これから始まる展覧会をもっと見る →</a></p>' : ''}
@@ -339,22 +347,25 @@ ${lineUrl ? lineBox(m.name, lineUrl) : ''}
 ${cols(main, side)}` });
 }
 
+const commentPhoto = (c) => (c.img ? `<a class="c-photo" href="/api/comments/image?id=${esc(c.id)}" target="_blank" rel="noopener"><img src="/api/comments/image?id=${esc(c.id)}" alt="投稿された写真" loading="lazy"></a>` : '');
 function commentItem(c) {
-  return `<li data-id="${esc(c.id)}"><p class="c-body">${esc(c.body).replace(/\n/g, '<br>')}</p><p class="c-meta"><span class="c-name">${esc(c.name)}</span><span>${esc(String(c.created_at).slice(0, 10).replace(/-/g, '/'))}</span><button type="button" class="c-report">通報</button></p></li>`;
+  return `<li data-id="${esc(c.id)}"><p class="c-body">${esc(c.body).replace(/\n/g, '<br>')}</p>${commentPhoto(c)}<p class="c-meta"><span class="c-name">${esc(c.name)}</span><span>${esc(String(c.created_at).slice(0, 10).replace(/-/g, '/'))}</span><button type="button" class="c-report">通報</button></p></li>`;
 }
 
 // Visitors' impressions. Shown ones are baked into the page at build time and refreshed by /assets/comments.js.
-function commentsBox(e, comments) {
-  return `<section class="comments" id="comments" data-e="${esc(e.id)}" data-t="${esc(e.title)}">
+function commentsBox(e, comments, venue = '') {
+  return `<section class="comments" id="comments" data-e="${esc(e.id)}" data-t="${esc(e.title)}" data-v="${esc(venue)}">
 <h2>みんなの感想${comments.length ? `<small class="c-count">${comments.length}件</small>` : ''}</h2>
 <ul class="comment-list">${comments.map(commentItem).join('')}</ul>
 <p class="c-empty"${comments.length ? ' hidden' : ''}>まだ感想はありません。行った方は、ぜひ最初の感想を書いてください。</p>
-<form class="comment-form" method="post" action="/api/comments">
+<form class="comment-form" method="post" action="/api/comments" enctype="multipart/form-data">
 <input type="hidden" name="e" value="${esc(e.id)}"><input type="hidden" name="t" value="${esc(e.title)}">
 <label>ニックネーム（任意）<input name="name" maxlength="20" placeholder="匿名" autocomplete="nickname"></label>
 <label>感想<textarea name="body" required minlength="10" maxlength="400" rows="4" placeholder="見どころ、混み具合、よかった作品など（10〜400字）"></textarea></label>
+<div class="c-photo-field"><label>写真（任意・1枚）<input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></label>
+<label class="c-check" hidden><input type="checkbox" name="photo_ok" value="1">撮影が許可された場所で、自分が撮った写真です（ほかの人の顔が写っていません）</label></div>
 <label class="hp" aria-hidden="true">website<input name="website" tabindex="-1" autocomplete="off"></label>
-<div class="c-actions"><button type="submit" class="btn">感想を投稿する</button><span class="meta">内容を自動で確認してから掲載します。URL・個人情報は書けません。</span></div>
+<div class="c-actions"><button type="submit" class="btn">感想を投稿する</button><span class="meta">内容を自動で確認してから掲載します。URL・個人情報は書けません。写真の位置情報は消してから保存します。</span></div>
 <p class="c-result" role="status" hidden></p>
 </form></section>
 <script type="module" src="/assets/comments.js"></script>`;
@@ -365,7 +376,7 @@ export function exhibitionPage({ site, e, ctx, otherVenues, googleUrl, icsUrl, s
   const st = statusOn(e, ctx.today);
   const main = `<p>${esc(e.summary)}</p>
 ${e.description ? `<h2>展覧会の内容</h2><p class="intro">${esc(e.description)}</p>` : ''}
-${commentsBox(e, comments)}
+${commentsBox(e, comments, ctx.museums[e.museumId]?.name ?? '')}
 ${bookShelf(e.artists.length === 1 ? `${ctx.artists[e.artists[0]]?.name ?? ''}の画集・作品集` : '出品作家の画集・作品集', e.artists.flatMap((x) => ctx.books?.[x]?.items ?? []).slice(0, 4))}
 ${otherVenues.length ? `<h2>ほかの会場（巡回）</h2>${list(otherVenues, ctx)}` : ''}
 ${sameArtists.length ? `<h2>同じ作家のほかの展覧会</h2>${list(sameArtists, ctx)}` : ''}
@@ -423,6 +434,8 @@ ${pageHead('REQUEST', '掲載してほしい施設をリクエスト')}
 <label>施設名<span class="req">必須</span><input name="name" required maxlength="80" placeholder="例：〇〇ギャラリー"></label>
 <label>公式サイトのURL<input name="url" type="url" maxlength="300" placeholder="https://"></label>
 <label>ひとこと（任意）<textarea name="note" maxlength="500" rows="3" placeholder="好きな作家がよく個展をしている、など"></textarea></label>
+<div class="c-photo-field"><label>写真（任意・1枚）<input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></label>
+<label class="c-check" hidden><input type="checkbox" name="photo_ok" value="1">撮影が許可された場所で、自分が撮った写真です（ほかの人の顔が写っていません）</label></div>
 <label class="hp" aria-hidden="true">website<input name="website" tabindex="-1" autocomplete="off"></label>
 <p><button type="submit" class="btn big">リクエストを送る</button></p>
 <p class="result" role="status" hidden></p>
