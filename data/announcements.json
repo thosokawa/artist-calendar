@@ -2035,5 +2035,53 @@
     "exhibitionId": "tsite-garden-gallery-20261226-602056",
     "museumId": "tsite-garden-gallery",
     "artists": []
+  },
+  {
+    "date": "2026-12-15",
+    "exhibitionId": "gallery-koyanagi-20270123-5421d2",
+    "museumId": "gallery-koyanagi",
+    "artists": [
+      "yuta-nakamura"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "exhibitionId": "gunma-moma-20261222-c9f088",
+    "museumId": "gunma-moma",
+    "artists": []
+  },
+  {
+    "date": "2026-12-15",
+    "exhibitionId": "ishikawa-art-20261212-c7f639",
+    "museumId": "ishikawa-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-15",
+    "exhibitionId": "sapporo-artpark-20270123-c97c2f",
+    "museumId": "sapporo-artpark",
+    "artists": []
+  },
+  {
+    "date": "2026-12-15",
+    "exhibitionId": "topmuseum-20261215-02bd2f",
+    "museumId": "topmuseum",
+    "artists": [
+      "vik-muniz"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "exhibitionId": "tsite-garden-gallery-20261201-30387c",
+    "museumId": "tsite-garden-gallery",
+    "artists": []
+  },
+  {
+    "date": "2026-12-15",
+    "exhibitionId": "tsite-garden-gallery-20261226-f9d35d",
+    "museumId": "tsite-garden-gallery",
+    "artists": [
+      "yachiyo-katsuyama"
+    ]
   }
 ]

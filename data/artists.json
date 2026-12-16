@@ -1719,6 +1719,12 @@
     "profileSource": "タグボート",
     "profileCheckedAt": "2026-11-18"
   },
+  "hiroshi-ikushima": {
+    "name": "生島浩",
+    "nameRomaji": "Hiroshi Ikushima",
+    "nameKana": "いくしまひろし",
+    "aliases": []
+  },
   "hiroshi-kakizaki": {
     "name": "柿﨑熙",
     "nameRomaji": "Hiroshi Kakizaki",
@@ -5995,6 +6001,12 @@
     "nameKana": "とるっびあーにゔぁれりあーの",
     "aliases": []
   },
+  "vik-muniz": {
+    "name": "ヴィック・ムニーズ",
+    "nameRomaji": "Vik Muniz",
+    "nameKana": "むにーずういっく",
+    "aliases": []
+  },
   "vincent-van-gogh": {
     "name": "ゴッホ",
     "nameRomaji": "Vincent van Gogh",
@@ -6092,6 +6104,12 @@
     "nameKana": "しゅにん",
     "aliases": []
   },
+  "yachiyo-katsuyama": {
+    "name": "YACHIYO KATSUYAMA",
+    "nameRomaji": "Yachiyo Katsuyama",
+    "nameKana": "かつやまやちよ",
+    "aliases": []
+  },
   "yajuro-takashima": {
     "name": "髙島野十郎",
     "nameRomaji": "Yajuro Takashima",
@@ -6103,6 +6121,12 @@
     "nameRomaji": "Yan Wengui",
     "aliases": [],
     "nameKana": "えんぶんき"
+  },
+  "yasuaki-uchima": {
+    "name": "内間安瑆・俊子",
+    "nameRomaji": "Yasuaki Uchima",
+    "nameKana": "うちまやすあき",
+    "aliases": []
   },
   "yasuhiko-hishida": {
     "name": "菱田安彦",
@@ -6549,6 +6573,12 @@
     "nameRomaji": "Yusuke Omuro + Kawachogumi",
     "aliases": [],
     "nameKana": "おおむろゆうすけかわちょうぐみ"
+  },
+  "yuta-nakamura": {
+    "name": "中村裕太",
+    "nameRomaji": "Yuta Nakamura",
+    "nameKana": "なかむらゆうた",
+    "aliases": []
   },
   "yuta-okuda": {
     "name": "奥田雄太",

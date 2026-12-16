@@ -31,8 +31,27 @@
     "detailUrl": "https://gallerykoyanagi.com/exhibitions/sudayoshihiro/",
     "summary": "須田悦弘を取り上げる展覧会で、11月上旬から翌年1月中旬まで年をまたいでギャラリー小柳で開催される。",
     "firstSeenAt": "2026-10-18",
-    "lastSeenAt": "2026-10-29",
+    "lastSeenAt": "2026-12-15",
     "description": "ギャラリー小柳で開かれる須田悦弘の個展は、新作を中心に構成されます。須田は本物と見紛うほど精緻な草や花の木彫を制作し、それを部屋の片隅や壁・床のわずかな隙間など思いがけない場所に配して、空間全体をインスタレーションとして見せてきました。今回は、前回の個展で杉本博司が選んだ骨董の器を場としていたのとは異なり、須田自身が2016年に改装されたギャラリーの空間を改めて見つめ直し、そこに作品を展開します。作品と空間との対話を見どころとする展示です。会期中には作品集の刊行も予定されています。",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "gallery-koyanagi-20270123-5421d2",
+    "museumId": "gallery-koyanagi",
+    "title": "中村裕太｜みんな、おとうふ",
+    "startDate": "2027-01-23",
+    "endDate": "2027-03-20",
+    "kind": "special",
+    "artists": [
+      "yuta-nakamura"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://gallerykoyanagi.com/exhibitions/whiteonwhite/",
+    "summary": "身近な食べ物を題材に、ユーモアを交えて日常の風景を描き出す中村裕太の個展を紹介する展覧会です。",
+    "firstSeenAt": "2026-12-15",
+    "lastSeenAt": "2026-12-15",
+    "describedAt": "2026-12-16"
   }
 ]
