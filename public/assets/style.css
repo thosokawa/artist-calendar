@@ -391,3 +391,4 @@ body:has(.subscribe) footer{padding-bottom:96px}
 .lc-ex{font-weight:700;font-size:.85rem;color:var(--link)}
 .lc-ex small{display:block;font-weight:400;color:var(--muted)}
 .lc-meta{font-size:.75rem;color:var(--muted)}
+.foot-sns a{display:inline-flex;align-items:center;gap:6px;font-weight:700}

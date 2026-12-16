@@ -76,6 +76,7 @@ ${line ? `<a class="btn line small" href="${esc(line)}" rel="nofollow" data-trac
 <main${wide ? ' class="wide"' : ''}>${body}${shareBox(site, path, full)}</main>
 <footer><div class="foot-in"><span class="foot-brand">${esc(site.name)}</span>
 <p>展覧会情報は各美術館・ギャラリーの公式サイトをもとに自動で集めています。お出かけ前に必ず公式サイトをご確認ください。</p>
+${site.xAccount ? `<p class="foot-sns"><a href="https://x.com/${esc(site.xAccount)}" target="_blank" rel="noopener me" aria-label="ArtPingのXアカウント"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M18.9 1.2h3.7l-8 9.2 9.4 12.4h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L.1 1.2h7.6l5.2 6.9zm-1.3 19.4h2L6.5 3.3H4.3z"/></svg>@${esc(site.xAccount)}</a> ・ 毎週月曜に「今週はじまる展覧会」を投稿しています</p>` : ''}
 <p class="areas">${AREAS.map(([k, label]) => `<a href="/areas/${k}/">${esc(label)}の展覧会</a>`).join(' · ')}</p>
 <p><a href="/this-week/">今週はじまる展覧会</a> · <a href="/districts/">エリア別 いま見られる展覧会</a> · <a href="/monthly/">月別の展覧会</a> · <a href="/about/">このサイトについて</a> · <a href="/request/">施設のリクエスト</a> · <a href="/privacy/">プライバシー</a></p></div></footer>
 <script>document.addEventListener('click', (e) => { const a = e.target.closest('[data-track]'); if (a && a.getAttribute('href') && navigator.sendBeacon) navigator.sendBeacon('/api/click', JSON.stringify({ k: a.dataset.track, p: location.pathname })); });</script>
