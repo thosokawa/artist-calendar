@@ -2089,5 +2089,27 @@
     "exhibitionId": "2121-20270116-1ae6c5",
     "museumId": "2121",
     "artists": []
+  },
+  {
+    "date": "2026-12-17",
+    "exhibitionId": "nezu-20271211-cbe219",
+    "museumId": "nezu",
+    "artists": []
+  },
+  {
+    "date": "2026-12-17",
+    "exhibitionId": "pola-20270427-f81de9",
+    "museumId": "pola",
+    "artists": [
+      "shun-owada"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "exhibitionId": "tsite-garden-gallery-20261219-5659d0",
+    "museumId": "tsite-garden-gallery",
+    "artists": [
+      "ryuji-okura"
+    ]
   }
 ]

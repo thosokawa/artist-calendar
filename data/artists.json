@@ -3614,6 +3614,12 @@
     "profile": "土肥美穂は、神奈川県在住の作家で、2002年に東京造形大学大学院彫刻科研究生を修了しています。真鍮、銅板、木、布、糸、アクリルなどを組み合わせた立体作品を制作しており、「buttai」と題したシリーズが展示されています。ロサンゼルス、パリ、ニューヨーク、シカゴなど海外の画廊での個展や、第8回横浜トリエンナーレなどのグループ展で作品を発表しています。",
     "profileCheckedAt": "2026-11-18"
   },
+  "mika-chiba": {
+    "name": "千葉美香",
+    "nameRomaji": "Mika Chiba",
+    "nameKana": "ちばみか",
+    "aliases": []
+  },
   "mika-kato": {
     "name": "加藤美佳",
     "nameRomaji": "Mika Kato",
@@ -3696,6 +3702,12 @@
     "nameKana": "しんえみさこ",
     "aliases": [],
     "snsCheckedAt": "2026-10-24"
+  },
+  "mitsuaki-tachibana": {
+    "name": "立花光朗",
+    "nameRomaji": "Mitsuaki Tachibana",
+    "nameKana": "たちばなみつあき",
+    "aliases": []
   },
   "mitsuko-tabe": {
     "name": "田部光子",
@@ -4584,6 +4596,12 @@
     "nameKana": "さかもとりゅういち",
     "aliases": []
   },
+  "ryuji-okura": {
+    "name": "ryuji okura",
+    "nameRomaji": "Ryuji Okura",
+    "nameKana": "おおくらりゅうじ",
+    "aliases": []
+  },
   "ryusei-kishida": {
     "name": "岸田劉生",
     "nameRomaji": "Ryusei Kishida",
@@ -5091,6 +5109,12 @@
     "nameRomaji": "Shugoro Hasuda",
     "aliases": [],
     "nameKana": "はすだしゅうごろう"
+  },
+  "shun-owada": {
+    "name": "大和田俊",
+    "nameRomaji": "Shun Owada",
+    "nameKana": "おおわだしゅん",
+    "aliases": []
   },
   "shunso-hishida": {
     "name": "菱田春草",
