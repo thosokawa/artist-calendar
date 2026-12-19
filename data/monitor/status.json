@@ -1,104 +1,104 @@
 {
   "2121": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "2e791064e824d130caf03f263b979eb69d8d206bbf218ec7a16441af2daaba94"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "63dab4da6844ee5050a325e450842468692f233cb7b70ab3e9b80cf2cafa7daf"
   },
   "4649": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2d4f9da382b343f4e531594318d4dddec4f9b0637798802afffa1be1684733a8"
   },
   "aichi": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2d8c457b1f62b2fd50bc133e5c2071271a82c7c0cefa4a0e6e09e5a4052abcd4"
   },
   "aomori": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "c47a46257a4d1d1bc958614e5853667515dfc32981d98a455837a7eb01903764"
   },
   "artizon": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "80a6b99081ffb6633bc48d8e6353f7a942a0e342146706fca21b84bad1f458ec"
   },
   "artm-hyogo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0444a5b8cfc28b0f230797c08e40a8eb1265c32f9a5278bdfdfd17a696578304"
   },
   "crafts-momat": {
-    "failures": 50,
+    "failures": 51,
     "lastCheckedAt": "2026-10-26T23:59:31.195Z",
     "hash": "5119e313f458e46dc2afe3dd87df954f5dde6debb0cc23ebc9530bcd4a085041",
-    "lastError": "2026-12-18: error page: Just a moment... www.momat.go.jp Performing security verific"
+    "lastError": "2026-12-19: error page: Just a moment... www.momat.go.jp Performing security verific"
   },
   "ejrcf": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "75fcdee4758f44a52ca2c070d61ec9281a8c783cfa5a952e5fcef2517b6966ca"
   },
   "fukuoka-city": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a957baf8c1ab1a0b86a7cf32a25098a9dc054dce3e8ee8a99780a44c02b2526b"
   },
   "hiroshima-moca": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "37c7d2e73da3b81d6dd8691daeb0fe1a9995bf76c66cf0cac286c5e39e81d211"
   },
   "hokkaido-modern": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "672510e73ada7c4fdcd02b6153dea7754fa9ecb61984ae91dc21cab38d68d8c9"
   },
   "kamakura-hayama": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "108e95dfd75a7056fe4715dca41390751c75bfe0edcd4dd41d8e9ac03a55333d"
   },
   "kanazawa21": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fcbf09eab5c3fa246589a6612b103fab13874b0d0f6274ef6f0c5d4284364a5b"
   },
   "kyohaku": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7742c9bf23d53e1a0eff77058a77c84b6fa9325a9eb5db710cd2548e262d801e"
   },
   "kyotocity-kyocera": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fa18695de1c1a657ca1a22dfcdd6813a9fe6ac26366e1d23abe0e82cef81539f"
   },
   "mimt": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "4cc07ec35886488b9d80356f1b71a5ad3bfccb3439ec06986a384bebcf40497b"
   },
   "momak": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "15189d92c752ba3c4deb0b640292acdb1b20ed81f071d34c0f8a0cffee2fa26e"
   },
   "momas": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2181c568577d3e2a47ca65470b217cfce08b859dd19bf5eee72946678d87bf94"
   },
   "momat": {
-    "failures": 50,
+    "failures": 51,
     "lastCheckedAt": "2026-10-28T00:38:22.528Z",
     "hash": "50a9c9bfa69ab4227350fb52c1666541e0954cd23aeb4d37d339e56c6f78a32e",
-    "lastError": "2026-12-18: error page: Just a moment... www.momat.go.jp Performing security verific"
+    "lastError": "2026-12-19: error page: Just a moment... www.momat.go.jp Performing security verific"
   },
   "mori": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e288640cb6f554254eff60f413d86c0391f440334d7a91684123a427affcba2a"
   },
   "mot": {
@@ -109,62 +109,62 @@
   },
   "nact": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "c2c9affc0bd71d24b416e5ef03bd3eb4e9e60e3d59f243ade934559f935a0767"
   },
   "nagoya": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "67c74273711a70937cd09ec7829c3b0954f56d9ac8c60e38f49d5b7a48e8095e"
   },
   "nakka": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "8e2d8c23e44c33fe404ecbeb260d747937792c1d2d9b3b3d3588727692dae80f"
   },
   "nezu": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "141d0914852d13538007b5598f5172ff15c79f5632ec7629985b58384cb1302a"
   },
   "nmao": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e0fd737f88f8bf980782911b05f382985de06d811b06d8e131523612367a766d"
   },
   "nmwa": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0a74deb0c11ad7ff6b99e7ecbc6c6c392aa6b09a1495a513396f74ecaf2af263"
   },
   "operacity": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "26478d7746415b5ae80b16ae472ffc43cf6b1b89f79cb0e6d2d6418b9ea546b0"
   },
   "panasonic-shiodome": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "dc29cf0d9ff47b20d11279add5e4501e512fac3078d650c9c430c9993301578e"
   },
   "pola": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "6c789e2f0178e69a8e12498de5e2799c325bde4d9307daa2308503120b18be65"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "9df8ed0059c06ab0319404599f185728293116025f94e95ffe5c33928ab5f0d1"
   },
   "setagaya": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7a5928dd5aa0a2617ada92ebef964186cd75e6e2f2a6eb29719aa24f5852a642"
   },
   "shizuoka": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "ffd9fafcc3d9139daab1f84a91eddfc496de1d5e617119bbd2e2561245b7619f"
   },
   "sompo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "da7d4ff5c5fb3c09d97c12eab2b17d49a843a8179446db9216e4ca8ed3a13a51"
   },
   "suntory": {
@@ -175,332 +175,332 @@
   },
   "teien": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "c0e89261864962bbee31612a2abbe064bb43fd0a2b2191cab8703e77d4e077af"
   },
   "tnm": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "f34ddf42c18f79192e938dcdd2f1e43270cb90d6fab13af8dc01ed9aa0b74d23"
   },
   "tobikan": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "8535bb8f30ca8de2752206f9407d0bb90a73d13db8c1b1d91116c4da9aa2ef2e"
   },
   "topmuseum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0490a62c379e248b5f8312b5d55b0343895f2c63ed7bfa3a05f6284957c64e12"
   },
   "towada": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "8c47c724396b51ca782360bf451dd469a161cd0faf6817ef5aa1f606f2cc4060"
   },
   "toyota": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0c6d772fd51e551ccd9283d6a95bc0afd1bf155efafdfa614d145c5d2d0f099d"
   },
   "ueno-mori": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a55455caaadcfce9de849f5d49a5232809cced9c00d113f24780fefc15a79797"
   },
   "ukiyoe-ota": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "669f03d1c75c1d30eb67cc5f1500b427ed49b21c3fe5ccc64235101b9434b394"
   },
   "yamatane": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "3ada4c6404d1cd75e9ce841c291abd720317b1872db741940cf1a97f0318adb7"
   },
   "yokohama": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "aa4d4d0f651448a6ca1e282a14d1b7e32d546d43f2149d613e6fada40fd91270"
   },
   "aham": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "344eab59d9cb600c5d20b31379f3e4b3fb04ff7a589af13f3c579d97cd645610"
   },
   "arts-maebashi": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "90f55b500ec1eacbea525072bf4680f3f917447b1ea84862d441f80fdeffa3c2"
   },
   "bunpaku": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "abfd703b9ac374e4298889ccad87c9611d49b069bdd1895ce221060577886f2c"
   },
   "camk": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "14914706f020e1d76c3c645de177d5361e1fe3c4e148df4739d0d51b582ba371"
   },
   "chiba-city-museum": {
-    "failures": 25,
+    "failures": 26,
     "lastCheckedAt": "2026-11-23T01:02:33.352Z",
     "hash": "72441af56f9b35bb9bd7e10f5d1b7d76c8baaa6277d64485716f3b5421cf0e60",
-    "lastError": "2026-12-18: page text too short (193 chars)"
+    "lastError": "2026-12-19: page text too short (193 chars)"
   },
   "ehime-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "87f30836164a0c1e0fcf7896da26300c36c49d8f28dd020bddc744e079d3de07"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "9fcc88aed1fc9ffeba026fe85a332c1ad62aa03b3250efe7011248cde3163af3"
   },
   "fuchu-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7b6c54b8aad4837212daff650e09b86502b89dede2ff5bc215c5966d07de2aa1"
   },
   "fukui-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "85e86f14fc64e46ec882376d11c7020878dc41699b833b51c2e3d0a3069ead2c"
   },
   "fukushima-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "536a886c5257b1bb808428db3bae3671f90028270af3a9cf65992c9ab4ba5b81"
   },
   "gifu-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "ab6fef6360f85439dd6344993525e1885716287488a38cc5aae1bd534fb85803"
   },
   "gunma-moma": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "eadc50970873ec1d1fb754f3dd16ebe8d3229406b883c3b98f2ea6caf4292c83"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "e5871ab215e39830c7cbe8a45a12b1f8c2a0cbb2be001a4ebb22d863c227d65d"
   },
   "hamamatsu-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "ece18a77e01b344e9647eeef44beda02930fc228680f8a4bd12b9154685e622e"
   },
   "hiratsuka-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "348cbe3828130a402456b053b0f163b4a8f019f64c699dc4aba7972bbab318e3"
   },
   "hirosaki-moca": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "6876c320cc735b293fc1dd63fede3ea54e98da0cd119d6b2c76205e8125a2fb6"
   },
   "hiroshima-museum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "6bbae021cf78787b56c43d0bfc09e2eb14a02b88454b79abd69c737bda5e8885"
   },
   "hpam": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "dea2f174638cb58cf9280002c8bec119f5148161f9214e009bec387a2302f31d"
   },
   "ibaraki-moma": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "85b240f33342b4ae77f92849067fe65640ad1fa968684aaaf33ce582c5ae9d09"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "77c2e9bdc1775598f7123492b7dfa36c8f9a29fca20d9dfdeb44dcbca22d5d07"
   },
   "ima-iwate": {
-    "failures": 56,
+    "failures": 57,
     "lastCheckedAt": "2026-10-20T23:17:51.974Z",
     "hash": "9a46d326e0cf12ffed2442ef10dce91d86be34c9cd1174598c64362896ab235f",
-    "lastError": "2026-12-18: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.ima.or.jp/exhibition/temporary/\", waiting until \"domcontentloaded\"\n"
+    "lastError": "2026-12-19: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.ima.or.jp/exhibition/temporary/\", waiting until \"domcontentloaded\"\n"
   },
   "ishikawa-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "4bd4c394ddf17787fcb24b849833310d62f3a731d4fd8999c83b4a5a4ef55213"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "78059456b2b3c004e76603462f878c39c1a383b1bed217a2683060791e36f091"
   },
   "kagoshima-city-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "d4eb8a02a1cc601fd8f7f630d5ed693a72d48599e6018e155aa02da3932752d5"
   },
   "kawagoe-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0badcd473f992f7e5bf44629f8622c320d10553ba2e911bef6e3b6e54fe8cb84"
   },
   "kumamoto-pref-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "1e8155e2c17b6f653d86b27ddb372b1f1bcc51f88fc95e94a76fd9c0f2b91dbc"
   },
   "mie-art": {
-    "failures": 55,
+    "failures": 56,
     "lastCheckedAt": "2026-10-21T23:31:36.459Z",
     "hash": "c42a1720e8aabaddedd6512023a7150eed494623deed1e5685e833ac4555eb5d",
-    "lastError": "2026-12-18: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bunka.pref.mie.lg.jp/art-museum/54798037874.htm\", waiting until \"domcontentloaded\"\n"
+    "lastError": "2026-12-19: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bunka.pref.mie.lg.jp/art-museum/54798037874.htm\", waiting until \"domcontentloaded\"\n"
   },
   "mitsui-memorial": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "da56da185e38a14f1052ac44ae799caa2bbc2a4d1e03e226a55dad863b91dba7"
   },
   "moak": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "30c3238f0fd65e9dc5151ff2f95fedb7691c6c6826299eaf9f606e70fb4bad06"
   },
   "nagano-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e508b54e816209388ce7d70e1ce23533bc5d027928e13424fb2edeb9b9b16d91"
   },
   "nagasaki-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "44717ce9b717a851ef0782e26e53821fe19791713be56e9f7e51de8a8fc97522"
   },
   "nerima-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7c19792c17ff5e16bee026d5b519b4cb317dc0405125c0fc8cb3f0e7b40158e7"
   },
   "niigata-city-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "c8a2f7e72f19f0b2b83665cac3bf16a0bf7cd7d478fb01ea676f923367ad8280"
   },
   "niigata-kinbi": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "f77632d465209cebb0f792b678879ccc50936b777f19d575cc68410e3090e50f"
   },
   "okayama-kenbi": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "b0e69aa472b34361b5bdd243bd3082725d4604be13eff5c4acf27c1abb8ca973"
   },
   "okimu": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0d2022b4153261f8d8bade715ce3276fb45308883bafe009addfb6c6ec4e603a"
   },
   "opam": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "9d90c378750907d7b104caba1c488ad9de4461a111119dd6dc2ddd9d1636a71a"
   },
   "osaka-city-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e39109b41e04cd75bca0bf4f80c6a08eb958c3d5074fb970c2b0ec71011e4d29"
   },
   "sapporo-artpark": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "59146aab2bb1d08f195b5e0e8f3aacefbbe7d2d6e391f49c2d03bf83e2835b54"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "e0db56d2f6f728c9d9312a13bf89fbb654d94442ba42d1670981b8baded2c9ec"
   },
   "seikado": {
-    "failures": 56,
+    "failures": 57,
     "lastCheckedAt": "2026-10-20T23:17:51.974Z",
     "hash": "e45a275a633b33c62c37052c3c35002525e5fe4292f78f8a30047da54a0192f6",
-    "lastError": "2026-12-18: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.seikado.or.jp/\", waiting until \"domcontentloaded\"\n"
+    "lastError": "2026-12-19: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.seikado.or.jp/\", waiting until \"domcontentloaded\"\n"
   },
   "senoku-tokyo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "f728374b9cec5082af8e0bd9fb2d31e78af678d2b60fe7dd45afdda81564541b"
   },
   "shimane-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7046b67ed92c46795cfe05007085592378b1c1e15bd521d4e1da28a960b341eb"
   },
   "shizuoka-city-art": {
-    "failures": 21,
+    "failures": 22,
     "lastCheckedAt": "2026-11-27T03:04:09.347Z",
     "hash": "a19d83b87f96c5a176229c078794741ff06335ffa7a421d128cf85c17ae1eee8",
-    "lastError": "2026-12-18: page text too short (159 chars)"
+    "lastError": "2026-12-19: page text too short (159 chars)"
   },
   "toyama-tad": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "edb4d1e0930dd3ceeee6c41536d136958ef787b90e8547dbcc70d73439ff84bf"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "81113853e3270b12b4b773540d11e2f2a4e3eb6de231041113a3c825527b6b6e"
   },
   "utsunomiya-moa": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "23295ee93b233530f13fbe6d180235885847c54971892c819a767b85f96351b5"
   },
   "yamagata-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "990dbde97f54efee0a2ecea0ff024ebbd894518142ce6754879bfc05f5445cd3"
   },
   "yayoi-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e7964d5c564ca78b4bd8ee81cd803d9d7caa5ef1da6058f64ff3b19aa7165c8a"
   },
   "yokosuka-moa": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e81652ab06b9b90e6654969e74c465234e56b6546c9e1abd685f9321e2089f6f"
   },
   "aisho": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "dc6ea34b603891675832d80da119234f5f6d35e96049710facee9f26f8277afa"
   },
   "anomaly": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "4f22795aace03ef9a1431c610cda2335e3a6e9479be09207cbcd07936aaecd8a"
   },
   "artcourt-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "5ec13950089ac2f164b443c5f4dfd49fd8b9f18cd1cd794f4e43ed50077a424b"
   },
   "biscuit-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a2138e12f6fa9813280776a73099048e045be4d26f26c8c11b35be44e6865ee7"
   },
   "con-tokyo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a99de9f3c724c0cd6c633fecea284d412e95b808b2518c7ba4c5a4b0b83aebf9"
   },
   "eukaryote": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "b864a4018b25c123a39490a4a657eb0459715b3bd8d0e2935925506050f993e9"
   },
   "fergus-mccaffrey-tokyo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fa92a759d9d3d1156cfb641c63c97680f668a2aa01f8456e80b3e5eb5db63e15"
   },
   "finch-arts": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e688eea8c94d97f96ff3a400fb5abc4909e25a2603d41d2df3e45e23930c1b47"
   },
   "galerie-chene": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fb0c51e77f798e9ddd9e4f89a028e09b759bcd2cae1fa482f8b95945dda07cab"
   },
   "galerie-miyawaki": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "bf6638d74938d3a5efb5664604c8b364f6883af77fa3a52b93603b0b06287100"
   },
   "gallery-38": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2c3618ddbd095c0b47b2a7ee3e1e0bc6b193b29261fbaf789e4826c0345ca6db"
   },
   "gallery-common": {
@@ -509,114 +509,114 @@
   },
   "gallery-koyanagi": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "b90383c77dbf2c25fa37d470cda18753512674ebec7f4b99c34eca817955caf6"
   },
   "gallery-monma": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "e30ede0a47ab0b9f1a9d6c1ef75ff77f768f7b65f8bc7c788893eef8e0d480c9"
   },
   "gallery-nomart": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "52909a51e7345bde15c666ff9d3496cc048595ec9d2be0db8ecbfc2f97588118"
   },
   "gallery-ug": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7745c4bd3a195bb328ac284129d9b72d4c311dfc95c1f90a343189fefc088470"
   },
   "gallery-yamaki": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0c8a5071b5fc8669fae8a748cc076772b46e58eba89daf65c6b4877cc95c0b03"
   },
   "goyo-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "36dc00b9f52ad5d47989522e5e16f35af6b1459fa12f690c95eee70beab3fb3b"
   },
   "hagiwara-projects": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "27f196e5d6d13995b4b492ee2f1744fc7c0d7eec6a0c0b1b90efe438b5c47960"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "810cf9290060622568f15d6232ba4277b22622b5ee3c2e6cb9c8266f400a5c03"
   },
   "imura-art": {
-    "failures": 7,
+    "failures": 8,
     "lastCheckedAt": "2026-12-12T10:41:16.872Z",
     "hash": "0cc387cb6c5d2b1e76fe3366ef0a6f3f1a4c9b837eab5b165ff958965fe9ee86",
-    "lastError": "2026-12-18: page text too short (86 chars)"
+    "lastError": "2026-12-19: page text too short (86 chars)"
   },
   "kaikai-kiki-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "ed799b8243a8db67bc0b9ce9df5f71d1e89089defdd292cbaa2e968854311cb7"
   },
   "kana-kawanishi": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2fbb509b678cb19fcec9108a95eee6d1b09b8619d90410658f0ceb0559041242"
   },
   "kayokoyuki": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "d713e2bbb8f1a2c2feebd86dfc39b8deaa6aabd6cf622e782732ece20db3c61c"
   },
   "kenji-taki": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "06ecc4519df40c76c015df6e33b51ad3b72632aea0585bd2e8fad4ebc7b5f2ed"
   },
   "koki-arts": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "134b549801b3233f84d988aff46a1351c3a7681d136bf46221378ac2e8ebf456"
   },
   "kosaku-kanechika": {
-    "failures": 1,
+    "failures": 2,
     "lastCheckedAt": "2026-12-17T23:45:53.181Z",
     "hash": "262e0a95b4cc7655069acfd8edbd0ed0136da8f4c0c40d5321244a777287a59e",
-    "lastError": "2026-12-18: page text too short (123 chars)"
+    "lastError": "2026-12-19: page text too short (123 chars)"
   },
   "kotaro-nukaga": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "0e6543ec02caac7e4f80f8244d2667ae86af6b7be147face569d43d6afde3416"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "4fad906b22f9764e218d5685fe689672e4935bdf703eac254626c7f903e0f68c"
   },
   "leesaya": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "f0f49adf6dc777d147316c0157238b69cdcc0e9a1677f5dd244cba477a783a89"
   },
   "loko-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "00a5849d2992a96c331560a9514b636b52f5179eb5ca152eed5a6b3d469339e8"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "5b5f84aea16a406f495db15996abc2cea482e489d17a85be3123b51aaa316774"
   },
   "maho-kubota-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "80ec5cedb7db56a8ea4dd494630fc9beb7f83fd4a0db31c1723465057ef59db6"
   },
   "maki-fine-arts": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "945d79d5949e03d40345064f0950bb67302e99366e6a5ebbc0b79c0d457b8a25"
   },
   "maki-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a6285ae2d4c51457fb77fe4a1c4bd1758e5d43bf4175df34564cf1f7da1d3a40"
   },
   "mem": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "4b784e83f65925006b6580c1f772aa46332bec5abd914cec0cb229b3002c2235"
   },
   "misa-shin": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "8bd208d33692c5f1d1e81b7fd0d15a2616622157644133ecf0a05cec5ca134f2"
   },
   "misako-rosen": {
@@ -625,27 +625,27 @@
   },
   "mizuma-art-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "0c2f8bfe22c07da038f24cc8c2922a31c96a2e643b9aa2ad396c8b10474ccd7a"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "b20775c0afcb28f1db014ed6790fc2183ac819b7a3a9b8fafdc6cffdc1441fbf"
   },
   "mori-yu": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7d07a95b9b05455c23faab1448179bee672603d7fac04ba38045bdd8e4442355"
   },
   "mtk-contemporary-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "9ff701726e03b78c3ddf0e8da532b797c603c388df0275597ff944b5dc8cbdeb"
   },
   "mu-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "458a29bff86dcbf32a090e7f824280beb28978884d13256f66708c9f319fb24a"
   },
   "mujin-to": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "89f3efba52366267689c15d78b3cb20faf07270daad9be708ced63f627f0f15d"
   },
   "nanzuka": {
@@ -654,198 +654,198 @@
   },
   "nca": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "9e812e609568e016b7119445dd15d45ecd8f63911d9b7aae64bb96a5cbc403ae"
   },
   "nichido-garo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "19a81d27bc7b6f4052800cdb586326dac0c8eecee1606af27b2b1ecd2dc8f9f4"
   },
   "ota-fine-arts": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "193e37a8440152800c3f06fcbb98e07523fa29761006b3ab2c263503bee76126"
   },
   "pace-tokyo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "cbc55acac40991a793878538a9fa4ae8cf097d32a02b5a95504641abca515408"
   },
   "parcel": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "392b60a690025f416ce3b722586461e50a0e177be9f3969ab1ef9a110fd36839"
   },
   "perrotin-tokyo": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "883bde31ca5b416f425ae9a00a3399393e0377989b8d40f9c33819d57f477154"
   },
   "rin-art-association": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "bae5a324109c2bcf09cc98bd0908f18db8d437a2f9755dd2560e7621d235b77c"
   },
   "root-k-contemporary": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "d8634fdfd00ac1de547f537c9d009b7294c50fa4db5eabf0fccb4ce2dc89ae3e"
   },
   "satoko-oe": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fe0d1f1ffe14864f8a52a675dcde242939948bbded9ced7bb7135b3600a3630c"
   },
   "scai": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "4f6784199615955fa21a99a9df0d019b0960dd4af9d1d80cdb5073f4de966986"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "5cb211edc9c5909df4607bdbac0db72e66e8647601cbe6cd4ab0900b26afe20c"
   },
   "shiseido-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "55e2d915055ef5b174f19bebe738568848ee02ce83a47d4a4b294f14a46e3319"
   },
   "shugoarts": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "bee435fea89326da826017b02aa6fb7609dd7488071eac9b639f094b69acac08"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "b5f9f768b428e6e6376dcbea46fff190509243faff6c6971fc0274b77f5442be"
   },
   "spiral": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "1b0cedf6d0c03073142369a4953883bed88d8cdf233087f4b543fd8503acc478"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "3c179e29cadab5bcf10a9886dfea97d8276a250255aac8759031286fc6d3055e"
   },
   "sprout-curation": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "41653ed71dd34471122183abd7a8fad84a10502caf9b5995eddd27a474c8997f"
   },
   "standing-pine": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "bcab7326977afc0dd713001ffd6fd94c1c9d74d0802cadc84124988828a31150"
   },
   "tagboat": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2db63fc7d99919ff2c3351c2400facf9aaa9ebec32c612539da12df3b7a96ca3"
   },
   "taka-ishii": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "8bc4dcab320653e1650e1b32e73038d2f464bd731226dfe7f7eb6b0cf86ba920"
   },
   "take-ninagawa": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "75cc861e56e60019076bf595e4898293fa448f74490098ae2ddb9da84bfd8c8e"
   },
   "talion": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "284851bdc89792d1596921df1e8e52a313a347b21d4c32b625ac3752e2e1148c"
   },
   "taro-nasu": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "656b212d8ff6ded4a20a6450107992ee079f00660f67b1be6949959a3ab878d2"
   },
   "tezukayama": {
-    "failures": 2,
+    "failures": 3,
     "lastCheckedAt": "2026-12-17T01:31:18.695Z",
     "hash": "e8e9e2871d69e207fa8c2c077c1170bdb2afa5e2ce28fb69e97dd9b253a82bdb",
-    "lastError": "2026-12-18: page text too short (126 chars)"
+    "lastError": "2026-12-19: page text too short (126 chars)"
   },
   "third-gallery-aya": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "08cab5a8142dced55650c7c948f9a53391d52f5cfba0a063d272afa1462d4fff"
   },
   "tokyo-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2a1cab06d1b09827ad5956acf60a2b1b97267938519c3b49c9d4e8217141f6aa"
   },
   "tokyo-international-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "eaa9fe74ca36b7c8330eb8b5814221fda0be203bc435cc225500dc586d876b78"
   },
   "tomio-koyama": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "98d8dd0f30417ce0e9121fc03b5ebdcf99118c451670bf7a42175bb97f8a40c0"
   },
   "tsca": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "37aa63928c84356d3871360cd5dedfa9390e9de3cbf9b7d7f1af6bd3b4172f32"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "99901aa164c265983cafdf9e850897770738df05eec333dd1cdcbc4cd8a16372"
   },
   "waitingroom": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "4723c43e2333b18b21eabde432c4ce9e70ad39846431dacba70e555758fb8eb3"
   },
   "what-museum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "2e1f8b96dcfa6ee7427d721e33712cf1f0c2a28552b15b1a20cf24e3e70bee38"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "76bcaa1533391b4359d6a310d2b985282e75a1c5a8bf2fb4bf1fbf018d472117"
   },
   "xyz-collective": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a30ae800aa19079d3ac0bfc3097571425463840fe951e89adb1a6b4457ae03e9"
   },
   "yod-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "93cf427c7c147d516622d2c6363f64299155b4b273d78bb9f196aa21f262c687"
   },
   "yoshiaki-inoue": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "668fa713dc245ce594e67b1c9bbd75454d9c7840f1f429351c72f21d5eb3b7d2"
   },
   "yugen-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fcdb7adafdcdbc48e5c8394b4209a767d058ba9f707e576b092116c4faa6457d"
   },
   "yukikomizutani": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "1f9ee96664f2016598285fb33f601380910b6ecea18a30d55656a28fe115fd78"
   },
   "yumiko-chiba": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "59cabc1d3ad2ea675aea62312d1477e5381315608576f95bdf0b820173a50442"
   },
   "yutaka-kikutake": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "ed1a6eea74555a1c7afdf567b612a627e687701f588d4d6286f867fd001fface"
   },
   "acac": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "f0fa76e2837c5a63e18ec65306a1f0a6b5d35fe71da941742af487ef4317a955"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "5d48d3ddb2ea732ec4dcb0bf5f9a76b1da4f452c6b8dcd0c7758e06daeeb111e"
   },
   "akita-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "ccfbd94ec56e9d609749284a821f5b7f61f56ca39c4f382d8ef1f8d357b93c0f"
   },
   "art-tower-mito": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "58e967ef7963ad5e786d107fa2841bf18dbaf736812bb1c5eae7ce7333ab69b1"
   },
   "ashiya-museum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "7f36d6f831ca2f3bccf6f9b5de550ee886cd65cf672ae7c02a3157ca7a2b94e9"
   },
   "espace-lv-tokyo": {
@@ -856,42 +856,42 @@
   },
   "faam": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "7ee364965333e43f26eec7ba943033d1ce30bb1ef548a9ecb6d6e97549a8b07f"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "749e9c21cfe5f291ea7392fad634eabd6086071dd2f4f1748bc9b540f0746c51"
   },
   "hachinohe-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "b5cd16bb4fe1ffb34e636c4934570f993cff0bc9b8681cff25fb56bafecc6242"
   },
   "hara-arc": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "02d07d33a3cc84b28b3d69a61d5bbc593292fcb8f4973b347d006603ea4bd3aa"
   },
   "hongoshin": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "31af45c99372ca20048f2c77c0fdc0b19d811986d0713ba82b47c8ead61fc91f"
   },
   "icc": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "c73b9c1264c04b19368746cb6769a467ff3e174395057a49e92461c8a59059b6"
   },
   "ichihara-lakeside": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a7370ac7b3a58c4133900005a98f36acf2f5cefc0ed2e18ce88bb39b55ebec8f"
   },
   "kanazu-sosaku": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "c11ebce3dfd3e47d6448adb85efc963132e77e877a26b128fb281a8624dcbfca"
   },
   "kirishima-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "90ceb75c666600857c831b9403790dc436d1e76d6e702a41d02f8df971c296af"
   },
   "kmma": {
@@ -900,73 +900,72 @@
   },
   "koen-dori-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fc31e58f5f8adcf810d9f493a87e60eeee943e8247de4898d5ae3cecc5cccecf"
   },
   "kusama-museum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "064e34201a968aab39ff60436710fbf375726c345aef10dc2a3251ba4bc24025"
   },
   "kyoto-art-center": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "dd202e1d59611bed2308bc10813b4b35eed68e7a6ff0285929f3125e38db273a"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "80ce24a742e755bdc5eba6c60aa6d503f87f9778e6fc39bf001998134c192bb2"
   },
   "maison-hermes": {
-    "failures": 1,
-    "lastCheckedAt": "2026-12-17T23:45:53.181Z",
-    "hash": "bc468d505bc491c15beef65023f9b6615961e5918ea954a743ee93c8365a89c7",
-    "lastError": "2026-12-18: page text too short (10 chars)"
+    "failures": 0,
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "bc468d505bc491c15beef65023f9b6615961e5918ea954a743ee93c8365a89c7"
   },
   "meguro-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "319d802c7d79cc4ecab079628763c22957889df4009860467ca38cf5ed5662bc"
   },
   "mimoca": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "c6ad977a9ce30f7e880459dac3a4c55c47db2ad1b469c442ed3f830d66ec9f24"
   },
   "miyagi-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "5dff56af19796d4a9984dc0b19b0266b0002dabd7d2a3062ae3e572afb46af5f"
   },
   "miyazaki-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "5f565bd2502c01799c3c01c4d87ec90b723512ea0fa82ab82f5510f03e0ab195"
   },
   "momaw": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "bdd45d67b0349bd85f246d00877c88d1d8a57081c3d35e7132b51f35925bb288"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "a3833d13d3b5698f89e65c86f8ca502e5a995a46215c7fd415bec13bf4b76384"
   },
   "monet-tsumari": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "dd2045aa3964ba49627cd8d3e4f5d4029d4a34bd3efad97772edbed283ba2a67"
   },
   "nagi-moca": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "55a4931874164d6a3a5f5e9ac03a649917010679143e84dc99b03117c4a3cd33"
   },
   "nara-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "a0caa1c8ff35628e6ecc7be2d36ce6ca6c666d9a599d867e95044e9a4efc4792"
   },
   "ota-artmuseum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "0445b25d44f0483800afbcea498fb6243f60e26b43ba2897cbd60c937512959c"
   },
   "otani-museum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "b6e853d591c4136a09927d1d508c79bb53d5fd3c931ab9b5dbb6e8da5bf840b4"
   },
   "pola-annex": {
@@ -976,18 +975,18 @@
   },
   "saga-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "1e984ba44653f6f92da34c0c407eaf24cd88ff969c21d36641e496e190c7e3dd"
   },
   "senju-museum": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "2c1a272a9a68047e877ba7a200128c383db356bd7ee387b17580dceb954ad493"
   },
   "shiga-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "e8f970b877cf596f8b9017c486dcc79a3fd5b8595f22c5984b8b8697849211bf"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "5e8a3b5b67542b014e650dd1bb5cfeb47f327c29d314ec36e47e9bfbdc40c807"
   },
   "smt": {
     "failures": 0,
@@ -996,12 +995,12 @@
   },
   "takamatsu-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "f3b0bff904f61d6d712131d7d93e403ca20411e01817a747ea72ffd04158dae3"
   },
   "taro-okamoto-memorial": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "523e486db589abeb816117f8be5f244bda0a7a9464c5a509fca0ac5c371fb8fe"
   },
   "tokushima-moma": {
@@ -1011,27 +1010,27 @@
   },
   "watarium": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "87c13dc285c2389d6309aa18d7a02a6aef104dedfe607ddc054b8a51577caadb"
   },
   "yamaguchi-art": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "f5dad172cd3039ed6e097870fe7bff6b69193d31bf4d719635267fe3a46f9156"
   },
   "ycam": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "fad3d5dea8937e1ec142157eba060037fece3ac32e75583af474bbefdcfa5136"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "5dbb5eded0f3603f260da5ecfae1e4561669212128162150ee8c70c71d7800cd"
   },
   "ytmoca": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
     "hash": "fd1c19f4e68579ea90cfac10bd41217338759765891fca0de01d8aa4e78e22c6"
   },
   "tsite-garden-gallery": {
     "failures": 0,
-    "lastCheckedAt": "2026-12-18T23:48:46.854Z",
-    "hash": "31918636838646584333c696b986e751a65b5467f535a5b1621b62f78b92d4c6"
+    "lastCheckedAt": "2026-12-19T23:16:46.050Z",
+    "hash": "4a88319503e4236723b602623acbaa1e3651117d509a955bf613f5c086939da1"
   }
 }

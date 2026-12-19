@@ -562,6 +562,12 @@
     "nameKana": "すなざわびっき",
     "snsCheckedAt": "2026-10-27"
   },
+  "bosco-sodi": {
+    "name": "ボスコ・ソディ",
+    "nameRomaji": "Bosco Sodi",
+    "nameKana": "ぼすこそでぃ",
+    "aliases": []
+  },
   "brie-ruais": {
     "name": "ブリー・ルエイ",
     "nameRomaji": "Brie Ruais",
@@ -6433,6 +6439,12 @@
     "profileSource": "KANA KAWANISHI GALLERY",
     "profile": "伊佐治雄悟は1985年に岐阜県で生まれ、2008年に多摩美術大学美術学部彫刻学科を卒業した作家です。2019年にはポーラ美術振興財団の在外研修員としてスウェーデンで研修を行い、ヨーテボリでの滞在制作も経験しています。個展は東京や台北、フィリピンなど国内外で重ねられ、2010年にはトーキョーワンダーウォールで入選しています。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "yuhi-sato": {
+    "name": "佐藤雄飛",
+    "nameRomaji": "Yuhi Sato",
+    "nameKana": "さとうゆうひ",
+    "aliases": []
   },
   "yui-komatsumoto": {
     "name": "小松本結/Yui Komatsumoto",

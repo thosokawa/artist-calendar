@@ -2163,5 +2163,29 @@
     "exhibitionId": "yugen-gallery-20270115-c1ef78",
     "museumId": "yugen-gallery",
     "artists": []
+  },
+  {
+    "date": "2026-12-19",
+    "exhibitionId": "loko-gallery-20270115-10a67b",
+    "museumId": "loko-gallery",
+    "artists": [
+      "yuhi-sato"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "exhibitionId": "scai-20270128-af2f72",
+    "museumId": "scai",
+    "artists": [
+      "bosco-sodi"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "exhibitionId": "tsca-20270116-ea003c",
+    "museumId": "tsca",
+    "artists": [
+      "chinoko-sakamoto"
+    ]
   }
 ]
