@@ -2111,5 +2111,57 @@
     "artists": [
       "ryuji-okura"
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "exhibitionId": "artcourt-gallery-20261222-826d9d",
+    "museumId": "artcourt-gallery",
+    "artists": [
+      "hitoshi-nomura",
+      "jun-nishida",
+      "katsunori-mizuno"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "exhibitionId": "ehime-art-20270213-8823d8",
+    "museumId": "ehime-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-18",
+    "exhibitionId": "hachinohe-art-20270121-31ed73",
+    "museumId": "hachinohe-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-18",
+    "exhibitionId": "tokyo-gallery-20270116-a0b8a6",
+    "museumId": "tokyo-gallery",
+    "artists": [
+      "kentaro-sugi"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "exhibitionId": "tsite-garden-gallery-20261215-1b7e9f",
+    "museumId": "tsite-garden-gallery",
+    "artists": [
+      "hiroki-miura"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "exhibitionId": "tsite-garden-gallery-20270111-6919e7",
+    "museumId": "tsite-garden-gallery",
+    "artists": [
+      "rin-fukumoto"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "exhibitionId": "yugen-gallery-20270115-c1ef78",
+    "museumId": "yugen-gallery",
+    "artists": []
   }
 ]

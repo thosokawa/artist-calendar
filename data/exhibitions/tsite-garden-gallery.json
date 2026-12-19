@@ -56,6 +56,26 @@
     "describedAt": "2026-12-13"
   },
   {
+    "id": "tsite-garden-gallery-20261215-1b7e9f",
+    "museumId": "tsite-garden-gallery",
+    "title": "Hiroki Miura Exhibition",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-27",
+    "kind": "special",
+    "artists": [
+      "hiroki-miura"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58585-1146281210.html",
+    "summary": "三浦宏樹さんの作品を一堂に集め、その制作の広がりを紹介する個展です。",
+    "firstSeenAt": "2026-12-18",
+    "lastSeenAt": "2026-12-18",
+    "description": "陶芸家・三浦宏基さんの2016年から2024年にかけての野焼き作品を中心に紹介する展示販売です。山で採取した土を用いた、縄文時代の土偶を思わせる作品を初めて野焼きしたことが焼き物制作の出発点になったと語られています。制作の場を納屋から山中のアトリエへと移すなかで、作品が少しずつ変化してきた歩みが見どころです。作品集の刊行にあわせた企画で、土と火に向き合うなかから生まれた、ひとつひとつ表情の異なる器や作品を間近で見ることができます。",
+    "describedAt": "2026-12-19"
+  },
+  {
     "id": "tsite-garden-gallery-20261218-ed2280",
     "museumId": "tsite-garden-gallery",
     "title": "WONDER VENDERS 〜たのしみになりそう！〜",
@@ -69,7 +89,7 @@
     "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58546-1744011207.html",
     "summary": "ワクワクする気持ちを軽やかに表現した作品を集めた、年末のギャラリー展示です。",
     "firstSeenAt": "2026-12-13",
-    "lastSeenAt": "2026-12-17",
+    "lastSeenAt": "2026-12-18",
     "description": "NINE STORIES、創作集団SPONGE BOOKSTOREから独立したゲーム制作スタジオSPONGE GAMES、インディペンデント・カルチャーZINE『KAZAK』の編集者aggiiiiiiiの三者が集まり、「読むこと」と「本」をキーワードにした期間限定のストアです。読書にまつわるグッズや選書コーナーに加え、SPONGE GAMESによるゲーム体験、aggiiiiiiiのジン、初披露となるオリジナル什器などが並びます。また、NINE STORIESの出版レーベルLOST GIRLS BOOKSから、アメリカの作家カーソン・マッカラーズの国内初翻訳エッセイが新作として登場します。ネットプリントで活動するあゆみんのジンも紙媒体として無料で配布され、本とゲーム、ZINEが交わる多彩な催しです。",
     "describedAt": "2026-12-13"
   },
@@ -97,7 +117,7 @@
   {
     "id": "tsite-garden-gallery-20261219-5659d0",
     "museumId": "tsite-garden-gallery",
-    "title": "On the Table",
+    "title": "On the Table - ryuji okura",
     "startDate": "2026-12-19",
     "endDate": "2027-01-11",
     "kind": "special",
@@ -110,14 +130,14 @@
     "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58754-2208221217.html",
     "summary": "大倉龍二の作品を紹介する展示で、年末年始をまたいで代官山蔦屋書店で見ることができます。",
     "firstSeenAt": "2026-12-17",
-    "lastSeenAt": "2026-12-17",
+    "lastSeenAt": "2026-12-18",
     "description": "グラフィックデザイナーの大倉龍司さんが、机の上に散らばった日用品や文房具をグラフィックの中に押し込んだ作品を並べる展覧会です。整理されていない机の風景を、平面に圧縮することで生まれる面白さに目を向けさせる構成になっています。音楽関連のアートワークや書籍の装丁、展示のビジュアルなど幅広く手がけてきた作家が、日常の雑然とした景色を新たな視点で捉え直す点が特徴です。展示に合わせてZINEやグッズも制作されており、作品と併せて手に取ることができます。机の整理が得意な人にも、そうでない人にも楽しめる内容といえます。",
     "describedAt": "2026-12-18"
   },
   {
     "id": "tsite-garden-gallery-20261226-602056",
     "museumId": "tsite-garden-gallery",
-    "title": "tools",
+    "title": "YACHIYO KATSUYAMA『tools』",
     "startDate": "2026-12-26",
     "endDate": "2027-01-11",
     "kind": "special",
@@ -130,8 +150,28 @@
     "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58681-1553251214.html",
     "summary": "代官山 蔦屋書店で、勝山八千代の作品を集めた展示が年末年始にかけて行われ、道具をテーマにした作品を紹介する。",
     "firstSeenAt": "2026-12-14",
-    "lastSeenAt": "2026-12-17",
+    "lastSeenAt": "2026-12-18",
     "description": "イラストレーター勝山八千代さんの個展です。白、黒、茶といった控えめな色づかいで、道具や身の回りの物、そして人を描いてきた作家の作品を紹介します。展示では、絵が仕事であると同時に人と言葉を交わすための手段にもなっているという作家自身の考えを軸に、物に込められた役割と、それを使う人の輪郭に目を向けた構成がうかがえます。雑誌や書籍、広告、アパレル、プロダクトなど多方面で手がけてきた仕事の幅も感じられる内容です。",
     "describedAt": "2026-12-14"
+  },
+  {
+    "id": "tsite-garden-gallery-20270111-6919e7",
+    "museumId": "tsite-garden-gallery",
+    "title": "福本倫・Rin FUKUMOTO・アート作品展",
+    "startDate": "2027-01-11",
+    "endDate": "2027-01-28",
+    "kind": "special",
+    "artists": [
+      "rin-fukumoto"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://store.tsite.jp/daikanyama/event/art/58757-2224261217.html",
+    "summary": "福本倫さんのアート作品を、暮らしに寄り添う空間で楽しむ展示です。",
+    "firstSeenAt": "2026-12-18",
+    "lastSeenAt": "2026-12-18",
+    "description": "本展では、作家の福本倫さんがモノタイプ版画、銅版画、アクリル画に加え、陶と木材を組み合わせた立体作品を並べて見せます。長年取り組んできた抽象絵画の世界を立体にも広げたいという思いから陶の制作が始まり、陶のパーツと足場材などの木材を組み合わせることで、異なる素材同士が響き合う作品になっています。平面から立体へと広がった新しい表現を一度に見られる点が特徴です。小さな銅版画やモノタイプ版画、陶芸オブジェ、Tシャツなども展示と併せて扱われます。",
+    "describedAt": "2026-12-19"
   }
 ]

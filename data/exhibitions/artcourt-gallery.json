@@ -18,5 +18,26 @@
     "lastSeenAt": "2026-11-11",
     "description": "本展は、砂を描画材にした尹煕倉の絵画と、白い陶の立体作品を組み合わせて見せる展覧会です。作家は水辺を歩いて砂を採取し、篩にかけて焼成し、乳鉢で擦りつぶして陶粉にするという一連の過程を経て、独自の顔料を作ります。絵画は一気に描き上げられ、塗り直しはききません。会場では絵画約10点と陶立体約10点に加え、テムズ川や淀川の砂を焼成したものも並びます。展示室は中庭を囲んで回廊のように連なり、作品は床や壁際に配されて、移動するにつれて見え隠れします。館外を流れる大川の水面も、室内から垣間見えるように組み込まれています。",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "artcourt-gallery-20261222-826d9d",
+    "museumId": "artcourt-gallery",
+    "title": "Winter Show",
+    "startDate": "2026-12-22",
+    "endDate": "2027-02-27",
+    "kind": "special",
+    "artists": [
+      "hitoshi-nomura",
+      "jun-nishida",
+      "katsunori-mizuno"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.artcourtgallery.com/exhibitions/17593/",
+    "summary": "野村仁、西田潤、水野勝規の3名が作品を並べる冬のグループ展で、現代美術の作品が楽しめます。",
+    "firstSeenAt": "2026-12-18",
+    "lastSeenAt": "2026-12-18",
+    "describedAt": "2026-12-19"
   }
 ]

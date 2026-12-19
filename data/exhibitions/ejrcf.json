@@ -41,13 +41,13 @@
     "detailUrl": null,
     "summary": "ニコライ・アストルップの創作を「庭」という切り口から見つめ、その表現世界を紹介する企画展として開催されます。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-18",
     "describedAt": "2026-11-08"
   },
   {
     "id": "ejrcf-20270220-88043f",
     "museumId": "ejrcf",
-    "title": "生誕140年 染織家 山鹿清華",
+    "title": "生誕140年記念 染織家 山鹿清華 宙翔ぶイマジネーション",
     "startDate": "2027-02-20",
     "endDate": "2027-04-11",
     "kind": "special",
@@ -60,13 +60,13 @@
     "detailUrl": null,
     "summary": "生誕140年を記念して、染織家として活躍した山鹿清華の仕事を振り返り、その魅力に迫る企画展が開かれます。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-18",
     "describedAt": "2026-11-08"
   },
   {
     "id": "ejrcf-20270429-e7d378",
     "museumId": "ejrcf",
-    "title": "秦テルヲ 聖と俗（仮称）",
+    "title": "秦テルヲ 聖と俗",
     "startDate": "2027-04-29",
     "endDate": "2027-06-20",
     "kind": "special",
@@ -79,13 +79,13 @@
     "detailUrl": null,
     "summary": "秦テルヲの作品世界を「聖と俗」という二つの視点から読み解き、その表現の幅をたどる企画展が予定されています。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-18",
     "describedAt": "2026-11-08"
   },
   {
     "id": "ejrcf-20270703-2e98fa",
     "museumId": "ejrcf",
-    "title": "シカゴ 写真と越境（仮称）",
+    "title": "シカゴ 写真と越境",
     "startDate": "2027-07-03",
     "endDate": "2027-08-29",
     "kind": "special",
@@ -102,13 +102,13 @@
     "detailUrl": null,
     "summary": "米国の都市シカゴをめぐる写真表現に注目し、「越境」をキーワードにその展開を見つめる企画展が予定されています。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-18",
     "describedAt": "2026-11-08"
   },
   {
     "id": "ejrcf-20270918-55d9a0",
     "museumId": "ejrcf",
-    "title": "梶田半古（仮称）",
+    "title": "梶田半古",
     "startDate": "2027-09-18",
     "endDate": "2027-11-07",
     "kind": "special",
@@ -121,13 +121,13 @@
     "detailUrl": null,
     "summary": "梶田半古を取り上げ、その画業と作品の魅力をまとめて紹介する企画展が東京ステーションギャラリーで予定されています。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-18",
     "describedAt": "2026-11-08"
   },
   {
     "id": "ejrcf-20271127-7f64c7",
     "museumId": "ejrcf",
-    "title": "エレン・テスレフ（仮称）",
+    "title": "エレン・テスレフ",
     "startDate": "2027-11-27",
     "endDate": "2028-02-13",
     "kind": "special",
@@ -140,13 +140,13 @@
     "detailUrl": null,
     "summary": "エレン・テスレフの作品に焦点を当て、その創作の歩みと魅力を紹介する企画展として冬の時期に開催が予定されています。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-18",
     "describedAt": "2026-11-08"
   },
   {
     "id": "ejrcf-20280304-3128f0",
     "museumId": "ejrcf",
-    "title": "藤井達吉 自然への憧憬（仮称）",
+    "title": "藤井達吉 自然への憧憬",
     "startDate": "2028-03-04",
     "endDate": "2028-05-21",
     "kind": "special",
@@ -159,7 +159,7 @@
     "detailUrl": null,
     "summary": "藤井達吉が抱いた自然へのあこがれをテーマに、その創作活動を紹介する企画展が2028年春に予定されています。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-12-08",
+    "lastSeenAt": "2026-12-18",
     "describedAt": "2026-11-08"
   }
 ]

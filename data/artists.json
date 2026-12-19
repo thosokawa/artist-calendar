@@ -1704,6 +1704,12 @@
     "nameKana": "つちやひろお",
     "aliases": []
   },
+  "hiroki-miura": {
+    "name": "Hiroki Miura",
+    "nameRomaji": "Hiroki Miura",
+    "nameKana": "みうらひろき",
+    "aliases": []
+  },
   "hiroko-kubo": {
     "name": "久保寛子",
     "nameRomaji": "Hiroko Kubo",
@@ -2131,6 +2137,12 @@
     "profileSource": "ミヅマアートギャラリー",
     "profile": "ジュン・グエン＝ハツシバは、1968年に東京で生まれ、現在はホーチミンとヒューストンを拠点とする作家です。シカゴ・スクール・オブ・アート・インスティチュートで学び、メリーランド・インスティチュートで修士課程を修了しました。ベトナム戦争の記憶や移動、水や自然と人間の関係などを、映像やインスタレーションを通して探求しています。ヨコハマトリエンナーレ2011での発表や、ポンピドゥーセンター、グッゲンハイム美術館などへの作品収蔵が知られています。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "jun-nishida": {
+    "name": "西田潤",
+    "nameRomaji": "Jun Nishida",
+    "nameKana": "にしだじゅん",
+    "aliases": []
   },
   "junko-asano": {
     "name": "アサノジュンコ",
@@ -2668,6 +2680,12 @@
     "aliases": [],
     "nameKana": "いしげけんた",
     "snsCheckedAt": "2026-10-21"
+  },
+  "kentaro-sugi": {
+    "name": "杉謙太郎",
+    "nameRomaji": "Kentaro Sugi",
+    "nameKana": "すぎけんたろう",
+    "aliases": []
   },
   "kentaro-yokouchi": {
     "name": "横内 賢太郎",
@@ -4429,6 +4447,12 @@
     "name": "木下理子",
     "nameRomaji": "Riko Kinoshita",
     "nameKana": "きのしたりこ",
+    "aliases": []
+  },
+  "rin-fukumoto": {
+    "name": "福本倫",
+    "nameRomaji": "Rin Fukumoto",
+    "nameKana": "ふくもとりん",
     "aliases": []
   },
   "rinko-kawauchi": {
