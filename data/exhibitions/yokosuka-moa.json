@@ -20,7 +20,7 @@
   {
     "id": "yokosuka-moa-20260905-7c3b7f",
     "museumId": "yokosuka-moa",
-    "title": "再オープン記念 令和８年度第１期 谷内六郎展 月のひかり、星のきらめき",
+    "title": "令和８年度第１期 谷内六郎展 月のひかり、星のきらめき",
     "startDate": "2026-09-05",
     "endDate": "2027-01-17",
     "kind": "collection",
@@ -35,8 +35,26 @@
     "detailUrl": "https://www.yokosuka-moa.jp/archive/exhibition/2026/20260905-997.html",
     "summary": "月や星をテーマに、谷内六郎による『週刊新潮』の表紙絵と絵本『びんのそら』の作品を選んで見せる展示です。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-11-19",
+    "lastSeenAt": "2026-12-20",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "yokosuka-moa-20260905-7fa49c",
+    "museumId": "yokosuka-moa",
+    "title": "令和８年度第１期所蔵品展",
+    "startDate": "2026-09-05",
+    "endDate": "2027-01-17",
+    "kind": "collection",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.yokosuka-moa.jp/archive/exhibition/2026/20260905-997.html",
+    "summary": "横須賀美術館の収蔵作品を紹介する所蔵品展で、丸山純子の『呼吸する庭』を特集として取り上げる。",
+    "firstSeenAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20",
+    "description": "本展は、横須賀在住の丸山純子が「再生」と「循環」をテーマに制作を続けてきた仕事を紹介する特集です。身の回りの廃材や石鹸を用い、生命感のある非日常的な風景へと組み直すインスタレーションが北側展示ギャラリーと展示室８に展開されます。見どころとして、スーパーのビニール袋やレジ袋を素材に用いた花畑があります。これはワークショップの参加者とともに制作され、会期中も咲き広がりながら姿を変えていく点が特徴です。作品が時間とともに変化していく過程を追える展示です。",
+    "describedAt": "2026-12-21"
   },
   {
     "id": "yokosuka-moa-20261114-5cbc6b",
@@ -89,14 +107,14 @@
     "detailUrl": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270123-1020.html",
     "summary": "雨の日をテーマに、谷内六郎の『週刊新潮』表紙絵と絵本『ぎんのわっか』の作品を紹介する谷内六郎館の展示です。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-11-19",
+    "lastSeenAt": "2026-12-20",
     "description": "谷内六郎が『週刊新潮』の表紙絵として描いた約1,300点の中から、雨を描いた作品に目を向ける展覧会です。今回は雨の日の情景を切り口に、代表作の表紙絵を見つめ直します。あわせて近年ご遺族から寄贈された新収蔵作品も展示され、絵本『ぎんのわっか』の装丁や挿絵の原画を見ることができます。表紙絵とは異なる表現にふれられる点が、この展示の魅力といえるでしょう。",
     "describedAt": "2026-11-08"
   },
   {
     "id": "yokosuka-moa-20270211-85ea80",
     "museumId": "yokosuka-moa",
-    "title": "ジブリパーク展",
+    "title": "開館20周年記念 ジブリパーク展",
     "startDate": "2027-02-11",
     "endDate": "2027-05-14",
     "kind": "special",
@@ -107,28 +125,13 @@
     "detailUrl": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270211-1011.html",
     "summary": "ジブリパークをテーマにした企画展で、2027年2月から5月まで約3か月にわたり横須賀美術館で開かれます。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-11-19",
+    "lastSeenAt": "2026-12-20",
     "describedAt": "2026-11-08"
-  },
-  {
-    "id": "yokosuka-moa-20270211-c16d6e",
-    "museumId": "yokosuka-moa",
-    "title": "開館20周年記念 ジブリパーク展 来てみなけりゃ、わからない。",
-    "startDate": "2027-02-11",
-    "endDate": "2027-05-14",
-    "kind": "special",
-    "artists": [],
-    "genres": [],
-    "detailUrl": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270211-1011.html",
-    "summary": "ジブリパークの世界観を、アニメーション作品にまつわる展示で体験できる企画展である。",
-    "firstSeenAt": "2026-11-11",
-    "lastSeenAt": "2026-11-14",
-    "describedAt": "2026-11-11"
   },
   {
     "id": "yokosuka-moa-20270313-d516ca",
     "museumId": "yokosuka-moa",
-    "title": "トーベとムーミン展 ～とっておきのものを探しに～",
+    "title": "開館 20 周年記念 トーベとムーミン展 ～とっておきのものを探しに～",
     "startDate": "2027-03-13",
     "endDate": "2027-05-09",
     "kind": "special",
@@ -141,7 +144,7 @@
     "detailUrl": "https://www.yokosuka-moa.jp/archive/exhibition/2027/20270313-931.html",
     "summary": "開館二十周年を記念し、ムーミンを生んだトーベ・ヤンソンの創作の源を紹介する展覧会である。",
     "firstSeenAt": "2026-11-01",
-    "lastSeenAt": "2026-11-19",
+    "lastSeenAt": "2026-12-20",
     "description": "この展覧会では、ムーミンの生みの親であるトーベ・ヤンソンを取り上げ、絵画、絵本、小説など幅広い分野で活動した創作の歩みをたどります。初期の油彩画や風刺画に加え、ムーミン小説やコミックスの原画が紹介され、画家としてのトーベの世界と、ムーミンシリーズが生まれた背景を重ねて見ることができます。作品を通じてトーベの表現の幅とムーミンの魅力に近づける構成になっています。",
     "describedAt": "2026-11-08"
   }

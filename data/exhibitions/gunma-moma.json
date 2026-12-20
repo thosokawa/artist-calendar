@@ -122,7 +122,7 @@
     "detailUrl": "https://www.mmag.pref.gunma.jp/exhibition/index.html",
     "summary": "海辺の光と空気を捉えた印象派の先駆者、ブーダンの画業を作品とともにたどる企画展です。",
     "firstSeenAt": "2026-11-08",
-    "lastSeenAt": "2026-12-19",
+    "lastSeenAt": "2026-12-20",
     "describedAt": "2026-11-09"
   },
   {
@@ -140,7 +140,39 @@
     "detailUrl": "https://mmag.pref.gunma.jp/exhibition/exhibition-7206",
     "summary": "日本と西洋の近代美術の収蔵作品を取り上げる第三弾として、2027年4月まで公開される展示です。",
     "firstSeenAt": "2026-12-15",
-    "lastSeenAt": "2026-12-19",
+    "lastSeenAt": "2026-12-20",
     "describedAt": "2026-12-16"
+  },
+  {
+    "id": "gunma-moma-20261222-03546e",
+    "museumId": "gunma-moma",
+    "title": "情景・冬から春へ",
+    "startDate": "2026-12-22",
+    "endDate": "2027-02-28",
+    "kind": "collection",
+    "artists": [],
+    "genres": [],
+    "detailUrl": "https://mmag.pref.gunma.jp/exhibition",
+    "summary": "冬から春へ移ろう季節の情景を捉えた所蔵作品を集め、その移り変わりを味わう展示です。",
+    "firstSeenAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20",
+    "describedAt": "2026-12-21"
+  },
+  {
+    "id": "gunma-moma-20270302-96abe4",
+    "museumId": "gunma-moma",
+    "title": "ファイバーワークの世界",
+    "startDate": "2027-03-02",
+    "endDate": "2027-04-04",
+    "kind": "collection",
+    "artists": [],
+    "genres": [
+      "工芸"
+    ],
+    "detailUrl": "https://mmag.pref.gunma.jp/exhibition",
+    "summary": "糸や繊維を素材にした立体作品を通じて、ファイバーアートの多彩な表現を紹介する展示です。",
+    "firstSeenAt": "2026-12-20",
+    "lastSeenAt": "2026-12-20",
+    "describedAt": "2026-12-21"
   }
 ]

@@ -2187,5 +2187,45 @@
     "artists": [
       "chinoko-sakamoto"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "exhibitionId": "gunma-moma-20261222-03546e",
+    "museumId": "gunma-moma",
+    "artists": []
+  },
+  {
+    "date": "2026-12-20",
+    "exhibitionId": "gunma-moma-20270302-96abe4",
+    "museumId": "gunma-moma",
+    "artists": []
+  },
+  {
+    "date": "2026-12-20",
+    "exhibitionId": "kayokoyuki-20270115-c2d8c6",
+    "museumId": "kayokoyuki",
+    "artists": [
+      "nobuya-hitsuda"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "exhibitionId": "tnm-20270420-e7c041",
+    "museumId": "tnm",
+    "artists": [
+      "tadanori-yokoo"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "exhibitionId": "yokosuka-moa-20260905-7fa49c",
+    "museumId": "yokosuka-moa",
+    "artists": []
+  },
+  {
+    "date": "2026-12-20",
+    "exhibitionId": "yugen-gallery-20270123-d4b33c",
+    "museumId": "yugen-gallery",
+    "artists": []
   }
 ]
