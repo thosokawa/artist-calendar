@@ -26,11 +26,13 @@
     "endDate": "2027-02-07",
     "kind": "special",
     "artists": [],
-    "genres": [],
+    "genres": [
+      "現代美術"
+    ],
     "detailUrl": null,
     "summary": "第一線で活躍する作家が審査にあたり、子どもたちの絵画作品を紹介する毎年恒例の展覧会です。",
     "firstSeenAt": "2026-12-01",
-    "lastSeenAt": "2026-12-14",
+    "lastSeenAt": "2026-12-22",
     "describedAt": "2026-12-01"
   }
 ]

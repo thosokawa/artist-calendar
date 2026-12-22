@@ -28,5 +28,20 @@
     "firstSeenAt": "2026-10-16",
     "lastSeenAt": "2026-10-16",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "operacity-20270116-425b25",
+    "museumId": "operacity",
+    "title": "次回の展覧会",
+    "startDate": "2027-01-16",
+    "endDate": "2027-03-22",
+    "kind": "special",
+    "artists": [],
+    "genres": [],
+    "detailUrl": "https://www.operacity.jp/ag/",
+    "summary": "東京オペラシティ アートギャラリーで2027年初頭から開かれる次の展覧会の会期が案内されています。",
+    "firstSeenAt": "2026-12-22",
+    "lastSeenAt": "2026-12-22",
+    "describedAt": "2026-12-22"
   }
 ]

@@ -2227,5 +2227,19 @@
     "exhibitionId": "yugen-gallery-20270123-d4b33c",
     "museumId": "yugen-gallery",
     "artists": []
+  },
+  {
+    "date": "2026-12-22",
+    "exhibitionId": "mem-20270205-ac4a7b",
+    "museumId": "mem",
+    "artists": [
+      "iwata-nakayama"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "exhibitionId": "operacity-20270116-425b25",
+    "museumId": "operacity",
+    "artists": []
   }
 ]
