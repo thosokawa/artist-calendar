@@ -2241,5 +2241,37 @@
     "exhibitionId": "operacity-20270116-425b25",
     "museumId": "operacity",
     "artists": []
+  },
+  {
+    "date": "2026-12-23",
+    "exhibitionId": "akita-art-20270123-3fb08d",
+    "museumId": "akita-art",
+    "artists": [
+      "tsuguharu-foujita"
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "exhibitionId": "kotaro-nukaga-20270123-543e1a",
+    "museumId": "kotaro-nukaga",
+    "artists": []
+  },
+  {
+    "date": "2026-12-23",
+    "exhibitionId": "kotaro-nukaga-20270116-2ce92b",
+    "museumId": "kotaro-nukaga",
+    "artists": []
+  },
+  {
+    "date": "2026-12-23",
+    "exhibitionId": "momak-20270417-6d9637",
+    "museumId": "momak",
+    "artists": []
+  },
+  {
+    "date": "2026-12-23",
+    "exhibitionId": "toyama-tad-20270123-c13052",
+    "museumId": "toyama-tad",
+    "artists": []
   }
 ]

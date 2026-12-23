@@ -50,7 +50,37 @@
     "detailUrl": "https://kotaronukaga.com/exhibition/man-ray-solo-exhibition/",
     "summary": "マン・レイの作品を取り上げる個展で、11月下旬から12月下旬までギャラリーで開催される予定です。",
     "firstSeenAt": "2026-10-22",
-    "lastSeenAt": "2026-12-19",
+    "lastSeenAt": "2026-12-23",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "kotaro-nukaga-20270116-2ce92b",
+    "museumId": "kotaro-nukaga",
+    "title": "Silver Lining",
+    "startDate": "2027-01-16",
+    "endDate": "2027-02-20",
+    "kind": "special",
+    "artists": [],
+    "genres": [],
+    "detailUrl": "https://kotaronukaga.com/exhibition/hank-willis-thomas-solo-exhibition/",
+    "summary": "逆境の中に見出される光や希望の兆しに目を向けた、現代の作品を紹介する展覧会です。",
+    "firstSeenAt": "2026-12-23",
+    "lastSeenAt": "2026-12-23",
+    "describedAt": "2026-12-23"
+  },
+  {
+    "id": "kotaro-nukaga-20270123-543e1a",
+    "museumId": "kotaro-nukaga",
+    "title": "1月のラブレター",
+    "startDate": "2027-01-23",
+    "endDate": "2027-03-06",
+    "kind": "special",
+    "artists": [],
+    "genres": [],
+    "detailUrl": "https://kotaronukaga.com/exhibition/love-letters-in-january/",
+    "summary": "新しい年の始まりに寄り添う、想いを綴ったような作品を紹介する展覧会です。",
+    "firstSeenAt": "2026-12-23",
+    "lastSeenAt": "2026-12-23",
+    "describedAt": "2026-12-23"
   }
 ]
