@@ -2273,5 +2273,17 @@
     "exhibitionId": "toyama-tad-20270123-c13052",
     "museumId": "toyama-tad",
     "artists": []
+  },
+  {
+    "date": "2026-12-24",
+    "exhibitionId": "tomio-koyama-20270108-f98fbb",
+    "museumId": "tomio-koyama",
+    "artists": [
+      "elie-omiya",
+      "yuko-okazaki",
+      "mika-ninagawa",
+      "tomio-hirose",
+      "sam-falls"
+    ]
   }
 ]

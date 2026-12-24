@@ -1008,6 +1008,12 @@
     "nameKana": "とぅたっちこわえれな",
     "snsCheckedAt": "2026-10-27"
   },
+  "elie-omiya": {
+    "name": "大宮エリー",
+    "nameRomaji": "Elie Omiya",
+    "nameKana": "おおみやえりー",
+    "aliases": []
+  },
   "ellen-thesleff": {
     "name": "エレン・テスレフ",
     "nameRomaji": "Ellen Thesleff",
@@ -4735,6 +4741,12 @@
     "profile": "スペイン出身の画家で、1904年に生まれ1989年に没しました。シュルレアリスムの中心人物であるアンドレ・ブルトンと親交を持ち、一時はそのグループに加わっていました。版画作品にも多く取り組み、ドライポイントやエッチング、リトグラフなど多様な技法を用い、夢や奇妙なイメージを緻密な線で表現しています。",
     "profileCheckedAt": "2026-11-18"
   },
+  "sam-falls": {
+    "name": "サム・フォールズ",
+    "nameRomaji": "Sam Falls",
+    "nameKana": "さむふぉーるず",
+    "aliases": []
+  },
   "sam-francis": {
     "name": "サム・フランシス",
     "nameRomaji": "Sam Francis",
@@ -5791,6 +5803,12 @@
     "nameKana": "はせがわとうはく",
     "aliases": []
   },
+  "tomio-hirose": {
+    "name": "廣瀬智央",
+    "nameRomaji": "Tomio Hirose",
+    "nameKana": "ひろせともお",
+    "aliases": []
+  },
   "tomohiro-okazaki": {
     "name": "岡崎智弘",
     "nameRomaji": "Tomohiro Okazaki",
@@ -6577,6 +6595,12 @@
     "profileUrl": "https://www.yutakakikutakegallery.com/ja/artists/yuko-mohri/",
     "profileSource": "ユタカキクタケギャラリー",
     "profileCheckedAt": "2026-11-18"
+  },
+  "yuko-okazaki": {
+    "name": "岡崎裕子",
+    "nameRomaji": "Yuko Okazaki",
+    "nameKana": "おかざきゆうこ",
+    "aliases": []
   },
   "yuko-tayama": {
     "name": "夛山祐子",
