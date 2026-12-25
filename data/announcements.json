@@ -2285,5 +2285,49 @@
       "tomio-hirose",
       "sam-falls"
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "exhibitionId": "gallery-ug-20270108-1e6173",
+    "museumId": "gallery-ug",
+    "artists": []
+  },
+  {
+    "date": "2026-12-25",
+    "exhibitionId": "hachinohe-art-20270102-e1ef75",
+    "museumId": "hachinohe-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-25",
+    "exhibitionId": "leesaya-20270129-1ed46c",
+    "museumId": "leesaya",
+    "artists": [
+      "sen-takahashi"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "exhibitionId": "maki-fine-arts-20270109-0cbb68",
+    "museumId": "maki-fine-arts",
+    "artists": [
+      "seia-suzuki"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "exhibitionId": "tobikan-20280119-78eac4",
+    "museumId": "tobikan",
+    "artists": [
+      "paul-klee"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "exhibitionId": "tomio-koyama-20270116-8bd46c",
+    "museumId": "tomio-koyama",
+    "artists": [
+      "tomu-ochiai"
+    ]
   }
 ]

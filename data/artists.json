@@ -2062,6 +2062,12 @@
     "nameRomaji": "Jeanne Lanvin",
     "aliases": []
   },
+  "jian-matsunaga": {
+    "name": "松永耳庵",
+    "nameRomaji": "Jian Matsunaga",
+    "nameKana": "まつながじあん",
+    "aliases": []
+  },
   "jiang-pengyi": {
     "name": "ジャン・ポンイー（蒋鹏奕）",
     "nameRomaji": "Jiang Pengyi",
@@ -4300,6 +4306,12 @@
     "profile": "ポール・ゴーギャンは1848年生まれのフランスの画家です。タヒチへの渡航で得た体験をもとに、現地の女性や神秘的な雰囲気を描きました。木版画やリトグラフも手がけ、「ノア・ノア」の挿絵として制作された連作では、木口木版に丸ノミやビュランを用いて、原始的で官能的な世界を表しています。",
     "profileCheckedAt": "2026-11-18"
   },
+  "paul-klee": {
+    "name": "パウル・クレー",
+    "nameRomaji": "Paul Klee",
+    "nameKana": "ぱうるくれー",
+    "aliases": []
+  },
   "paul-wallach": {
     "name": "Paul Wallach",
     "nameRomaji": "Paul Wallach",
@@ -4818,6 +4830,12 @@
     },
     "snsCheckedAt": "2026-10-27",
     "profileCheckedAt": "2026-11-18"
+  },
+  "seia-suzuki": {
+    "name": "鈴木星亜",
+    "nameRomaji": "Seia Suzuki",
+    "nameKana": "すずきせいあ",
+    "aliases": []
   },
   "seicho-hasegawa": {
     "name": "長谷川青澄",
@@ -5863,6 +5881,12 @@
     "nameRomaji": "Tomoyoshi Murayama",
     "aliases": [],
     "nameKana": "むらやまともよし"
+  },
+  "tomu-ochiai": {
+    "name": "落合多武",
+    "nameRomaji": "Tomu Ochiai",
+    "nameKana": "おちあいたむ",
+    "aliases": []
   },
   "toru-narita": {
     "name": "成田亨",
