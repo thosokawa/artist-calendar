@@ -81,7 +81,7 @@
     "detailUrl": "https://www.camk.jp/exhibition/",
     "summary": "クローン羊ドリーを手がかりに、複製と崩壊をテーマとする諫山元貴が生命とモノ、独自性の所在を探る個展。",
     "firstSeenAt": "2026-10-17",
-    "lastSeenAt": "2026-12-24",
+    "lastSeenAt": "2026-12-26",
     "describedAt": "2026-11-08"
   },
   {
@@ -100,8 +100,65 @@
     "detailUrl": "https://www.camk.jp/exhibition/",
     "summary": "光や音、水を使い館内各所に働きかけるインスタレーションとツアーパフォーマンスを、照明工事を機に展開する展覧会です。",
     "firstSeenAt": "2026-12-11",
-    "lastSeenAt": "2026-12-24",
+    "lastSeenAt": "2026-12-26",
     "description": "熊本市現代美術館で開かれる梅田哲也の展覧会は、美術館の照明設備を更新する工事をきっかけに企画されました。通常は作品を展示するメインギャラリーが休場となるため、普段とは異なる館内の状況に目を向け、建物のさまざまな場所へ関心を広げていく構成です。作家は熊本のまちや土地の成り立ち、建物の歴史、そこに関わる人々の記憶に耳を傾けながら制作を進めており、その過程がそのまま作品に反映されています。フリースペースでのインスタレーションに加え、建物の各所をめぐるツアーパフォーマンスも行われ、観客は館内を歩きながら場所の気配を体験することになります。",
     "describedAt": "2026-12-11"
+  },
+  {
+    "id": "camk-20270130-a01225",
+    "museumId": "camk",
+    "title": "GⅢ-Vol.168 雙城計：台南→熊本 台湾の現代美術 楊茂林",
+    "startDate": "2027-01-30",
+    "endDate": "2027-02-22",
+    "kind": "special",
+    "artists": [
+      "yang-mao-lin"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.camk.jp/exhibition-event/14645/",
+    "summary": "台湾の現代美術を牽引する楊茂林が、ユーモアと批評性で歴史や植民地文化を表現する個展。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-26"
+  },
+  {
+    "id": "camk-20270227-20b76d",
+    "museumId": "camk",
+    "title": "GⅢ-Vol.168 雙城計：台南→熊本 台湾の現代美術 林鴻文",
+    "startDate": "2027-02-27",
+    "endDate": "2027-03-22",
+    "kind": "special",
+    "artists": [
+      "lin-hong-wen"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.camk.jp/exhibition-event/14645/",
+    "summary": "自然と人間の関係を探求してきた林鴻文が、流木や鉄など素材の痕跡から生命のリズムを問いかける個展。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-26"
+  },
+  {
+    "id": "camk-20270327-7ba878",
+    "museumId": "camk",
+    "title": "GⅢ-Vol.168 雙城計：台南→熊本 台湾の現代美術 常陵",
+    "startDate": "2027-03-27",
+    "endDate": "2027-04-19",
+    "kind": "special",
+    "artists": [
+      "chang-ling"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.camk.jp/exhibition-event/14645/",
+    "summary": "個人の記憶と社会の関係を絵画で探る常陵が、故郷をテーマに現実と虚構を交錯させる個展。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-26"
   }
 ]

@@ -2329,5 +2329,99 @@
     "artists": [
       "tomu-ochiai"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "camk-20270130-a01225",
+    "museumId": "camk",
+    "artists": [
+      "yang-mao-lin"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "camk-20270227-20b76d",
+    "museumId": "camk",
+    "artists": [
+      "lin-hong-wen"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "camk-20270327-7ba878",
+    "museumId": "camk",
+    "artists": [
+      "chang-ling"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "gallery-ug-20270108-f23ff1",
+    "museumId": "gallery-ug",
+    "artists": [
+      "rei-itaya",
+      "junko-asano",
+      "hitomi-oshima",
+      "takashi-onishi",
+      "ryosuke-kawahira",
+      "takaoki-tajima",
+      "mitsuaki-tachibana",
+      "mika-chiba",
+      "yoshinori-toizumi",
+      "kunihiko-nohara"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "nca-20270115-d6ae2c",
+    "museumId": "nca",
+    "artists": [
+      "busui-ajou",
+      "tinton-chan",
+      "jose-davila",
+      "pinling-huang",
+      "shinya-imanishi",
+      "ami-inoue",
+      "zihong-liu",
+      "crystal-lupa",
+      "jean-luc-moerman",
+      "akane-morishita"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "spiral-20270107-45a51f",
+    "museumId": "spiral",
+    "artists": []
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "tagboat-20270108-81d482",
+    "museumId": "tagboat",
+    "artists": [
+      "erie-iguchi"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "tagboat-20270108-ac295f",
+    "museumId": "tagboat",
+    "artists": [
+      "tetsuro-tomonari"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "tagboat-20270108-fa4413",
+    "museumId": "tagboat",
+    "artists": [
+      "izumi-aikawa",
+      "toyo",
+      "uta-itaya",
+      "ustins-dvinskis",
+      "mami-kocjancic",
+      "ayako-koyama",
+      "yoko-bridge"
+    ]
   }
 ]

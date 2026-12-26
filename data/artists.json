@@ -37,6 +37,12 @@
     "profile": "1974年京都市生まれの作家で、2008年に東京藝術大学大学院を修了しています。日用品をナフタリンでかたどった作品や、塩・ガラス・空気などを用いたインスタレーションを手がけ、時間の流れや気配の痕跡を視覚化しようとする点が特徴です。2013年には日産アートアワードのグランプリを受け、2020年には芸術選奨文部科学大臣新人賞を受賞しています。",
     "profileCheckedAt": "2026-11-18"
   },
+  "akane-morishita": {
+    "name": "森下明音",
+    "nameRomaji": "Akane Morishita",
+    "nameKana": "もりしたあかね",
+    "aliases": []
+  },
   "akane-saijo": {
     "name": "西條茜",
     "nameRomaji": "Akane Saijo",
@@ -227,6 +233,12 @@
     "profileSource": "Pace Gallery Tokyo",
     "profile": "アメデオ・モディリアーニは、20世紀初頭の具象絵画を代表する先駆者の一人とされるイタリア出身の画家です。1884年にリヴォルノに生まれ、1906年にパリへ移ってモンマルトルの芸術家たちと交流しました。細く引き伸ばされた身体や強い輪郭線をもつ裸婦と、友人や身近な人々の肖像画が特徴で、イタリア・ルネサンス絵画やバウレ族の仮面から影響を受けています。1909年にブランクーシと出会ってからは数年間彫刻に打ち込み、1914年に再び絵画へ戻りました。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "ami-inoue": {
+    "name": "井上亜美",
+    "nameRomaji": "Ami Inoue",
+    "nameKana": "いのうえあみ",
+    "aliases": []
   },
   "ami-suh": {
     "name": "ソ・アミ",
@@ -439,6 +451,12 @@
     "aliases": [],
     "snsCheckedAt": "2026-10-23"
   },
+  "ayako-koyama": {
+    "name": "小山絢子",
+    "nameRomaji": "Ayako Koyama",
+    "nameKana": "こやまあやこ",
+    "aliases": []
+  },
   "ayako-miyawaki": {
     "name": "宮脇綾子",
     "nameRomaji": "Ayako Miyawaki",
@@ -579,6 +597,12 @@
     "profileSource": "公式サイト",
     "profileCheckedAt": "2026-11-18"
   },
+  "busui-ajou": {
+    "name": "ブスイ・アジョウ",
+    "nameRomaji": "Busui Ajou",
+    "nameKana": "ぶすいあじょう",
+    "aliases": []
+  },
   "camille-pissarro": {
     "name": "ピサロ",
     "nameRomaji": "Camille Pissarro",
@@ -600,6 +624,12 @@
     "nameRomaji": "Carl Otto Czeschka",
     "aliases": [],
     "snsCheckedAt": "2026-10-20"
+  },
+  "chang-ling": {
+    "name": "常陵",
+    "nameRomaji": "Chang Ling",
+    "nameKana": "じょうりょう",
+    "aliases": []
   },
   "charles-and-ray-eames": {
     "name": "チャールズ＆レイ・イームズ",
@@ -802,6 +832,12 @@
     ],
     "nameKana": "もね",
     "snsCheckedAt": "2026-10-20"
+  },
+  "crystal-lupa": {
+    "name": "クリスタル・ルパ",
+    "nameRomaji": "Crystal Lupa",
+    "nameKana": "くりすたるるぱ",
+    "aliases": []
   },
   "daido-moriyama": {
     "name": "森山大道",
@@ -1086,6 +1122,12 @@
     "profileUrl": "https://eric-carle.com/",
     "profileSource": "公式サイト",
     "profileCheckedAt": "2026-11-18"
+  },
+  "erie-iguchi": {
+    "name": "井口エリー",
+    "nameRomaji": "Erie Iguchi",
+    "nameKana": "いぐちえりー",
+    "aliases": []
   },
   "erika-kusumi": {
     "name": "クスミエリカ",
@@ -1994,6 +2036,12 @@
     "nameKana": "なかやまいわた",
     "aliases": []
   },
+  "izumi-aikawa": {
+    "name": "相川出后",
+    "nameRomaji": "Izumi Aikawa",
+    "aliases": [],
+    "nameKana": "あいかわいずみ"
+  },
   "j-m-w-turner": {
     "name": "J.M.W. ターナー",
     "nameRomaji": "J. M. W. Turner",
@@ -2057,6 +2105,12 @@
     "aliases": [],
     "snsCheckedAt": "2026-10-22"
   },
+  "jean-luc-moerman": {
+    "name": "ジャン・リュック・モーマン",
+    "nameRomaji": "Jean-Luc Moerman",
+    "nameKana": "じゃんりゅっくもーまん",
+    "aliases": []
+  },
   "jeanne-lanvin": {
     "name": "ジャンヌ・ランバン",
     "nameRomaji": "Jeanne Lanvin",
@@ -2118,6 +2172,12 @@
     "aliases": [],
     "nameKana": "まえだじょうさく",
     "snsCheckedAt": "2026-10-24"
+  },
+  "jose-davila": {
+    "name": "ホセ・ダビラ",
+    "nameRomaji": "José Dávila",
+    "nameKana": "ほせだびら",
+    "aliases": []
   },
   "josef-hoffmann": {
     "name": "ヨーゼフ・ホフマン",
@@ -3165,6 +3225,12 @@
     "nameKana": "りーさ",
     "aliases": []
   },
+  "lin-hong-wen": {
+    "name": "林鴻文",
+    "nameRomaji": "Lin Hong-Wen",
+    "nameKana": "りんこうぶん",
+    "aliases": []
+  },
   "lisa-larson": {
     "name": "リサ・ラーソン",
     "nameRomaji": "Lisa Larson",
@@ -3298,6 +3364,11 @@
     "profileSource": "マキファインアーツ",
     "profile": "1955年愛知県生まれの彫刻家で、1983年に武蔵野美術大学大学院造形研究科彫刻コースを修了しています。鉄、FRP、紙、木など様々な素材を用いた立体作品を手がけ、油彩や画鋲などを組み合わせた作品も見られます。作品は、フォーマルでありながら軽やかでユーモアがあると評されています。1980年代の初個展以来、東京、大阪、愛知などで個展を重ね、東京都現代美術館や愛知県美術館などに作品が収蔵されています。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "mami-kocjancic": {
+    "name": "Mami Kocjancic",
+    "nameRomaji": "Mami Kocjancic",
+    "aliases": []
   },
   "mami-mori": {
     "name": "毛利眞美",
@@ -4364,6 +4435,12 @@
     "nameRomaji": "Pierre Courteys",
     "aliases": []
   },
+  "pinling-huang": {
+    "name": "ピンリン・ホワン",
+    "nameRomaji": "Pinling Huang",
+    "nameKana": "ぴんりんほわん",
+    "aliases": []
+  },
   "pipilotti-rist": {
     "name": "ピピロッティ・リスト",
     "nameRomaji": "Pipilotti Rist",
@@ -5047,6 +5124,12 @@
     "nameKana": "よしたけしんすけ",
     "snsCheckedAt": "2026-10-22"
   },
+  "shinya-imanishi": {
+    "name": "今西真也",
+    "nameRomaji": "Shinya Imanishi",
+    "nameKana": "いまにししんや",
+    "aliases": []
+  },
   "shiori-higashiyama": {
     "name": "東山詩織",
     "nameRomaji": "Shiori Higashiyama",
@@ -5498,6 +5581,12 @@
     "profile": "村上隆は1962年に東京で生まれ、1993年に東京芸術大学大学院美術研究科博士後期課程を修了した作家です。「スーパーフラット」という理論を提唱し、その代表的な作家として知られています。アーティストにとどまらず、キュレーターや映画監督としても活動し、カイカイキキの創業者でもあります。2016年には第66回芸術選奨文部科学大臣賞を受賞しました。",
     "profileCheckedAt": "2026-11-18"
   },
+  "takashi-onishi": {
+    "name": "大西高志",
+    "nameRomaji": "Takashi Onishi",
+    "nameKana": "おおにしたかし",
+    "aliases": []
+  },
   "takashi-suzuki": {
     "name": "鈴木崇",
     "nameRomaji": "Takashi Suzuki",
@@ -5757,6 +5846,12 @@
     "nameKana": "こまいてつろう",
     "snsCheckedAt": "2026-10-25"
   },
+  "tetsuro-tomonari": {
+    "name": "友成哲郎",
+    "nameRomaji": "Tetsuro Tomonari",
+    "nameKana": "ともなりてつろう",
+    "aliases": []
+  },
   "tetsuya-ishida": {
     "name": "石田徹也",
     "nameRomaji": "Tetsuya Ishida",
@@ -5793,6 +5888,12 @@
     "nameRomaji": "Théophile-Alexandre Steinlen",
     "aliases": [],
     "nameKana": "すたんらんてあふぃるあれくさんどる"
+  },
+  "tinton-chan": {
+    "name": "ティントン・チャン",
+    "nameRomaji": "Tinton Chan",
+    "nameKana": "てぃんとんちゃん",
+    "aliases": []
   },
   "titian": {
     "name": "ティツィアーノ・ヴェチェッリオ",
@@ -5990,6 +6091,11 @@
     "profileSource": "公式サイト",
     "profileCheckedAt": "2026-11-18"
   },
+  "toyo": {
+    "name": "TOYO",
+    "nameRomaji": "TOYO",
+    "aliases": []
+  },
   "tsubasa-kato": {
     "name": "加藤翼",
     "nameRomaji": "Tsubasa Kato",
@@ -6071,6 +6177,17 @@
     "nameRomaji": "Usen Ogawa",
     "aliases": [],
     "nameKana": "おがわうせん"
+  },
+  "ustins-dvinskis": {
+    "name": "Ustins Dvinskis",
+    "nameRomaji": "Ustins Dvinskis",
+    "aliases": []
+  },
+  "uta-itaya": {
+    "name": "板谷うた",
+    "nameRomaji": "uta itaya",
+    "aliases": [],
+    "nameKana": "いたやうた"
   },
   "utagawa-hiroshige": {
     "name": "歌川広重",
@@ -6226,6 +6343,12 @@
     "aliases": [],
     "nameKana": "えんぶんき"
   },
+  "yang-mao-lin": {
+    "name": "楊茂林",
+    "nameRomaji": "Yang Mao-Lin",
+    "nameKana": "ようぼうりん",
+    "aliases": []
+  },
   "yasuaki-uchima": {
     "name": "内間安瑆・俊子",
     "nameRomaji": "Yasuaki Uchima",
@@ -6328,6 +6451,11 @@
     "aliases": [],
     "nameKana": "いまさかようじろう",
     "snsCheckedAt": "2026-10-22"
+  },
+  "yoko-bridge": {
+    "name": "Yoko Bridge",
+    "nameRomaji": "Yoko Bridge",
+    "aliases": []
   },
   "yoko-daihara": {
     "name": "䑓原蓉子",
@@ -6755,5 +6883,11 @@
     "nameRomaji": "Zhao Zhe",
     "aliases": [],
     "nameKana": "ちょうせつ"
+  },
+  "zihong-liu": {
+    "name": "ジーホン・リュウ",
+    "nameRomaji": "Zihong Liu",
+    "nameKana": "じーほんりゅう",
+    "aliases": []
   }
 }

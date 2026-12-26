@@ -18,5 +18,33 @@
     "firstSeenAt": "2026-10-18",
     "lastSeenAt": "2026-10-18",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "nca-20270115-d6ae2c",
+    "museumId": "nca",
+    "title": "ミクロコスモス",
+    "startDate": "2027-01-15",
+    "endDate": "2027-02-20",
+    "kind": "special",
+    "artists": [
+      "busui-ajou",
+      "tinton-chan",
+      "jose-davila",
+      "pinling-huang",
+      "shinya-imanishi",
+      "ami-inoue",
+      "zihong-liu",
+      "crystal-lupa",
+      "jean-luc-moerman",
+      "akane-morishita"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.nca-g.com/exhibition/",
+    "summary": "十四名の作家が参加し、小さな世界の広がりを見せるグループ展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-26"
   }
 ]
