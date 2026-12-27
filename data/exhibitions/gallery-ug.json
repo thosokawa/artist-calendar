@@ -200,7 +200,7 @@
   {
     "id": "gallery-ug-20270108-f23ff1",
     "museumId": "gallery-ug",
-    "title": "ARTISTRY IN MOTION",
+    "title": "ARTISTRY IN MOTION at gallery UG",
     "startDate": "2027-01-08",
     "endDate": "2027-01-28",
     "kind": "special",
@@ -214,7 +214,8 @@
       "mitsuaki-tachibana",
       "mika-chiba",
       "yoshinori-toizumi",
-      "kunihiko-nohara"
+      "kunihiko-nohara",
+      "naoki-nomura"
     ],
     "genres": [
       "現代美術"
@@ -224,6 +225,26 @@
     "firstSeenAt": "2026-12-26",
     "lastSeenAt": "2026-12-26",
     "describedAt": "2026-12-26"
+  },
+  {
+    "id": "gallery-ug-20270113-b23f4c",
+    "museumId": "gallery-ug",
+    "title": "ジャジャーン",
+    "startDate": "2027-01-13",
+    "endDate": "2027-02-02",
+    "kind": "special",
+    "artists": [
+      "naoki-nomura"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://gallery-ug.com/exhibitions/%e3%82%b8%e3%83%a3%e3%82%b8%e3%83%a3%e3%83%bc%e3%83%b3/",
+    "summary": "福岡のギャラリーで開かれる、野村直城の作品を集めた明るい雰囲気の展覧会です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "description": "野村直城による個展で、頭の中に生まれたイメージを描きとめ、形にしていく過程を通して作られた作品が並びます。作家自身の言葉によれば、既知のどの生物にも属さない生きものたちが描かれ、奇妙さと愛らしさを併せ持つ存在感が特徴です。来場者は、そこに明確な意味や物語を考えるのもよいですし、作品の前でその不可思議さに身を委ねるのもよいでしょう。既存の価値観から少し離れ、作家が創り出す独特の世界を自由な感覚で味わう展覧会です。",
+    "describedAt": "2026-12-27"
   },
   {
     "id": "gallery-ug-20270205-9aee28",

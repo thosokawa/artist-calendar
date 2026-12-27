@@ -1824,6 +1824,12 @@
     "profile": "杉本博司は1948年東京生まれで、写真を中心に建築、造園、彫刻、古美術の蒐集など幅広い分野で活動してきた作家です。代表作の〈ジオラマ〉や〈海景〉、〈劇場〉などの写真シリーズでは、人間の知覚や時間、光のあり方を問いかけています。1970年代からニューヨークで古美術商を営み、古美術から得た精神性や直観を自らの創作へと結びつけてきました。ニューヨーク在住で、国内外の主要な美術館に作品が収蔵されています。",
     "profileCheckedAt": "2026-11-18"
   },
+  "hiroshi-yamazaki": {
+    "name": "山崎博",
+    "nameRomaji": "Hiroshi Yamazaki",
+    "nameKana": "やまざきひろし",
+    "aliases": []
+  },
   "hiroshi-yoshida": {
     "name": "吉田博",
     "nameRomaji": "Hiroshi Yoshida",
@@ -3387,6 +3393,12 @@
     "profileSource": "タグボート",
     "profile": "マン・レイは1890年にアメリカのフィラデルフィアで、ロシア系ユダヤ人の家庭に生まれた作家です。経歴や作風についての詳しい記述は限られていますが、写真とエッチングという複数の技法で制作した人物であることがうかがえます。",
     "profileCheckedAt": "2026-11-18"
+  },
+  "mao-nakata": {
+    "name": "中田真央",
+    "nameRomaji": "Mao Nakata",
+    "nameKana": "なかたまお",
+    "aliases": []
   },
   "marc-chagall": {
     "name": "マルク・シャガール",
@@ -5261,6 +5273,12 @@
     "aliases": [],
     "nameKana": "はすだしゅうごろう"
   },
+  "shuji-takeshita": {
+    "name": "竹下修司",
+    "nameRomaji": "Shuji Takeshita",
+    "nameKana": "たけしたしゅうじ",
+    "aliases": []
+  },
   "shun-owada": {
     "name": "大和田俊",
     "nameRomaji": "Shun Owada",
@@ -5464,6 +5482,12 @@
     "nameRomaji": "Sven Fristedt",
     "aliases": []
   },
+  "tabaimo": {
+    "name": "束芋",
+    "nameRomaji": "Tabaimo",
+    "nameKana": "たばいも",
+    "aliases": []
+  },
   "tadanori-yokoo": {
     "name": "横尾忠則",
     "nameRomaji": "Tadanori Yokoo",
@@ -5505,6 +5529,12 @@
     "aliases": [],
     "nameKana": "よこやまたいかん",
     "snsCheckedAt": "2026-10-23"
+  },
+  "taisuke-fujiwara": {
+    "name": "藤原泰佑",
+    "nameRomaji": "Taisuke Fujiwara",
+    "nameKana": "ふじわらたいすけ",
+    "aliases": []
   },
   "takahiro-takeuchi": {
     "name": "竹内孝和",
@@ -6159,6 +6189,12 @@
     "aliases": [],
     "nameKana": "しみずういち",
     "snsCheckedAt": "2026-10-24"
+  },
+  "ukyo-furukawa": {
+    "name": "古川右京",
+    "nameRomaji": "Ukyo Furukawa",
+    "nameKana": "ふるかわうきょう",
+    "aliases": []
   },
   "umberto-boccioni": {
     "name": "ボッチョーニ",

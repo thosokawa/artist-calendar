@@ -150,5 +150,159 @@
     "firstSeenAt": "2026-10-30",
     "lastSeenAt": "2026-10-30",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "galerie-chene-20270112-6b5751",
+    "museumId": "galerie-chene",
+    "title": "Annual Show 2027",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-30",
+    "kind": "special",
+    "artists": [
+      "akira-nagasawa",
+      "shuji-takeshita",
+      "taisuke-fujiwara"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.galeriechene.com/jp/exhibitions/2027/2701_annual.html",
+    "summary": "三人の作家が各自の表現を持ち寄り、年明けの作品群を一堂に紹介する企画展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "description": "三人の作家が平面作品を並べるグループ展です。長沢明は前年の個展で扱った「何もないこと」や「余白」への関心を引き継ぎ、銀箔を用いた新しい試みを見せるとされています。竹下修司は花や舟をモチーフに顔料で描き、日記のように描き溜めた小品から大作までを通じて詩情を伝えます。藤原泰佑は自ら街を歩いて取材し、失われるものと新たに加わるものを含む街の移ろいを、俯瞰する視点で画面に記録します。異なる主題と手法が一つの会場に並ぶ点が見どころです。",
+    "describedAt": "2026-12-27"
+  },
+  {
+    "id": "galerie-chene-20270222-c5ce08",
+    "museumId": "galerie-chene",
+    "title": "Small Works 2027",
+    "startDate": "2027-02-22",
+    "endDate": "2027-03-06",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.galeriechene.com/jp/exhibitions/2027/2702_smallworks.html",
+    "summary": "平面と立体の小さなサイズの作品を集めて紹介する、グループ形式の企画展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "description": "この展覧会は、2025年と2026年に展示を行った作家27名が参加する小品展です。テーマは「日常にアートを届けたい」で、作品は平面と立体の両方を含みます。サイズは30センチメートル以内、価格は10万円以内と決められており、暮らしの中に気軽に置ける作品を集めて見せる構成になっています。作家ごとの作風が並ぶ様子を、小さな作品ならではの距離感で楽しめる展示です。",
+    "describedAt": "2026-12-27"
+  },
+  {
+    "id": "galerie-chene-20270315-cd6bd1",
+    "museumId": "galerie-chene",
+    "title": "若き版画家たち展5",
+    "startDate": "2027-03-15",
+    "endDate": "2027-03-27",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "版画"
+    ],
+    "detailUrl": "https://www.galeriechene.com/jp/exhibitions/2027/2703_printer.html",
+    "summary": "次の世代を担う若手版画家たちの平面作品を集め、その多様な表現を紹介します。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "description": "日本版画協会の第93回版画展に出品した若手作家の中から、ギャラリー賞の選考で選ばれた王敬昇、柏木優希、山内奈々穂の三名を紹介するグループ展です。新しい才能を発掘して世に送るという協会の理念に沿って企画されました。王敬昇はリトグラフによる人物や関係性を感じさせる画面、柏木優希は木版とリトグラフによる作品、山内奈々穂は星をモチーフにした大判の木版やリトグラフを出品しています。三人の経歴や受賞歴も並べて示され、これから版画界を担う新進作家の現在の仕事を、それぞれの技法と画面の違いから見比べられる構成になっています。",
+    "describedAt": "2026-12-27"
+  },
+  {
+    "id": "galerie-chene-20270517-65b4b9",
+    "museumId": "galerie-chene",
+    "title": "藤原泰佑展",
+    "startDate": "2027-05-17",
+    "endDate": "2027-05-29",
+    "kind": "special",
+    "artists": [
+      "taisuke-fujiwara"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.galeriechene.com/jp/artists/fujiwara.html",
+    "summary": "藤原泰佑が手がけた平面作品を中心に、近作を並べて紹介する個展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "description": "この展覧会では、藤原泰佑が描いてきた都市や寺社の絵図を中心に作品が並びます。銀座、京都、東京の各地や、高崎、大阪など全国の街を題材にした作品があり、和紙やアクリル、顔料に金箔や銀箔を組み合わせた画面が特徴です。地図のように街を俯瞰で捉えた構成や、寺社・名所を描いた図など、さまざまな街の姿を見比べられる内容になっています。作品は小さなパネルから大きなものまで大きさもさまざまで、それぞれの画面の違いを味わえます。",
+    "describedAt": "2026-12-27"
+  },
+  {
+    "id": "galerie-chene-20270712-6cf082",
+    "museumId": "galerie-chene",
+    "title": "古川右京展",
+    "startDate": "2027-07-12",
+    "endDate": "2027-07-24",
+    "kind": "special",
+    "artists": [
+      "ukyo-furukawa"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": null,
+    "summary": "古川右京による平面作品を一堂に集め、その制作世界を紹介する個展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-27"
+  },
+  {
+    "id": "galerie-chene-20270726-3accad",
+    "museumId": "galerie-chene",
+    "title": "竹下修司展",
+    "startDate": "2027-07-26",
+    "endDate": "2027-08-07",
+    "kind": "special",
+    "artists": [
+      "shuji-takeshita"
+    ],
+    "genres": [
+      "日本画"
+    ],
+    "detailUrl": "https://www.galeriechene.com/jp/artists/takeshita.html",
+    "summary": "竹下修司が日本画の技法で描いた作品を紹介する、夏の個展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-27"
+  },
+  {
+    "id": "galerie-chene-20270906-b40ad4",
+    "museumId": "galerie-chene",
+    "title": "長沢明展",
+    "startDate": "2027-09-06",
+    "endDate": "2027-09-18",
+    "kind": "special",
+    "artists": [
+      "akira-nagasawa"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.galeriechene.com/jp/artists/nagasawa.html",
+    "summary": "長沢明の平面作品を集めて紹介する、秋口の個展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-27"
+  },
+  {
+    "id": "galerie-chene-20271206-5c81d2",
+    "museumId": "galerie-chene",
+    "title": "中田真央展",
+    "startDate": "2027-12-06",
+    "endDate": "2027-12-18",
+    "kind": "special",
+    "artists": [
+      "mao-nakata"
+    ],
+    "genres": [
+      "現代美術"
+    ],
+    "detailUrl": "https://www.galeriechene.com/jp/artists/nakada.html",
+    "summary": "中田真央が手がけた平面作品を並べ、年末に向けて紹介する個展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "describedAt": "2026-12-27"
   }
 ]

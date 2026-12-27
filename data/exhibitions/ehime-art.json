@@ -64,7 +64,7 @@
   {
     "id": "ehime-art-20261121-d98c46",
     "museumId": "ehime-art",
-    "title": "Mozuミニチュア展2 のぞいてみよう、ちいさなせかい。",
+    "title": "Mozuミニチュア展2",
     "startDate": "2026-11-21",
     "endDate": "2027-01-11",
     "kind": "special",
@@ -102,7 +102,7 @@
   {
     "id": "ehime-art-20270206-50be80",
     "museumId": "ehime-art",
-    "title": "大どろぼうの家展",
+    "title": "大どろぼうの家",
     "startDate": "2027-02-06",
     "endDate": "2027-03-28",
     "kind": "special",
@@ -119,7 +119,7 @@
   {
     "id": "ehime-art-20270213-1330e1",
     "museumId": "ehime-art",
-    "title": "2026年度／コレクション展Ⅳ みる冒険 くらべてみる",
+    "title": "コレクション展Ⅳ みる冒険 くらべてみる",
     "startDate": "2027-02-13",
     "endDate": "2027-04-18",
     "kind": "collection",
@@ -133,5 +133,21 @@
     "firstSeenAt": "2026-10-17",
     "lastSeenAt": "2026-12-26",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "ehime-art-20270213-8823d8",
+    "museumId": "ehime-art",
+    "title": "コレクション展Ⅳ コレクション・ハイライト",
+    "startDate": "2027-02-13",
+    "endDate": "2027-04-18",
+    "kind": "collection",
+    "artists": [],
+    "genres": [],
+    "detailUrl": "https://www.ehime-art.jp/exhibition/detail/2f83dcb2-4271-41c2-b196-61a4c76f8f41",
+    "summary": "愛媛県美術館が所蔵する作品の中から、代表的な名品をまとめて紹介するコレクション展です。",
+    "firstSeenAt": "2026-12-26",
+    "lastSeenAt": "2026-12-26",
+    "description": "郷土ゆかりの作品や海外の作品など、美術館が所蔵する名品や逸品を幅広く紹介する展覧会です。今回は新居浜市出身のイラストレーター、真鍋博を特集しており、その仕事を柱に据えて作品を見ることができます。展示の中心には真鍋博の作品《都市の中の農場》（1970年）が挙げられています。コレクションの代表的な作品を通じて、美術館の収蔵品の多様さを一度に味わえる構成になっています。",
+    "describedAt": "2026-12-27"
   }
 ]

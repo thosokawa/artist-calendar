@@ -59,7 +59,9 @@
     "endDate": "2027-01-31",
     "kind": "special",
     "artists": [],
-    "genres": [],
+    "genres": [
+      "現代美術"
+    ],
     "detailUrl": "https://www.spiral.co.jp/topics/cookie-cosmos",
     "summary": "記録の断片とつながりの感触を見つめる展覧会で、青山のスパイラルガーデンで開かれます。",
     "firstSeenAt": "2026-12-26",

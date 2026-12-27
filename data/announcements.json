@@ -2423,5 +2423,115 @@
       "ayako-koyama",
       "yoko-bridge"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "ehime-art-20270213-8823d8",
+    "museumId": "ehime-art",
+    "artists": []
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20270112-6b5751",
+    "museumId": "galerie-chene",
+    "artists": [
+      "akira-nagasawa",
+      "shuji-takeshita",
+      "taisuke-fujiwara"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20270222-c5ce08",
+    "museumId": "galerie-chene",
+    "artists": []
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20270315-cd6bd1",
+    "museumId": "galerie-chene",
+    "artists": []
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20270517-65b4b9",
+    "museumId": "galerie-chene",
+    "artists": [
+      "taisuke-fujiwara"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20270712-6cf082",
+    "museumId": "galerie-chene",
+    "artists": [
+      "ukyo-furukawa"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20270726-3accad",
+    "museumId": "galerie-chene",
+    "artists": [
+      "shuji-takeshita"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20270906-b40ad4",
+    "museumId": "galerie-chene",
+    "artists": [
+      "akira-nagasawa"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "galerie-chene-20271206-5c81d2",
+    "museumId": "galerie-chene",
+    "artists": [
+      "mao-nakata"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "gallery-ug-20270113-b23f4c",
+    "museumId": "gallery-ug",
+    "artists": [
+      "naoki-nomura"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "hokkaido-modern-20270918-5d1845",
+    "museumId": "hokkaido-modern",
+    "artists": []
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "nagano-art-20270703-f21827",
+    "museumId": "nagano-art",
+    "artists": [
+      "taikan-yokoyama",
+      "seiho-takeuchi",
+      "shoen-uemura",
+      "shunso-hishida",
+      "keigetsu-kikuchi"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "nagano-art-20270911-e1903a",
+    "museumId": "nagano-art",
+    "artists": [
+      "tabaimo"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "exhibitionId": "nagano-art-20271225-9d117a",
+    "museumId": "nagano-art",
+    "artists": [
+      "hiroshi-yamazaki"
+    ]
   }
 ]
