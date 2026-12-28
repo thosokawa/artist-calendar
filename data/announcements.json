@@ -2533,5 +2533,19 @@
     "artists": [
       "hiroshi-yamazaki"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "exhibitionId": "aomori-20270102-5463bd",
+    "museumId": "aomori",
+    "artists": []
+  },
+  {
+    "date": "2026-12-28",
+    "exhibitionId": "ytmoca-20270130-d5f033",
+    "museumId": "ytmoca",
+    "artists": [
+      "tadanori-yokoo"
+    ]
   }
 ]
