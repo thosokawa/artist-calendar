@@ -2547,5 +2547,26 @@
     "artists": [
       "tadanori-yokoo"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "exhibitionId": "aomori-20270102-f690ed",
+    "museumId": "aomori",
+    "artists": []
+  },
+  {
+    "date": "2026-12-29",
+    "exhibitionId": "momaw-20260804-8911c0",
+    "museumId": "momaw",
+    "artists": []
+  },
+  {
+    "date": "2026-12-29",
+    "exhibitionId": "nichido-garo-20270108-d20f84",
+    "museumId": "nichido-garo",
+    "artists": [
+      "tsuguharu-foujita",
+      "takeji-fujishima"
+    ]
   }
 ]

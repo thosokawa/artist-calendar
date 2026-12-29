@@ -77,5 +77,25 @@
     "firstSeenAt": "2026-11-24",
     "lastSeenAt": "2026-12-15",
     "describedAt": "2026-11-24"
+  },
+  {
+    "id": "nichido-garo-20270108-d20f84",
+    "museumId": "nichido-garo",
+    "title": "藤田嗣治・藤島武二",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-27",
+    "kind": "special",
+    "artists": [
+      "tsuguharu-foujita",
+      "takeji-fujishima"
+    ],
+    "genres": [
+      "洋画"
+    ],
+    "detailUrl": null,
+    "summary": "日動画廊の創業100周年を記念し、藤田嗣治と藤島武二の作品を紹介する展覧会です。",
+    "firstSeenAt": "2026-12-29",
+    "lastSeenAt": "2026-12-29",
+    "describedAt": "2026-12-29"
   }
 ]
