@@ -2574,5 +2574,11 @@
     "exhibitionId": "aomori-20270116-908a60",
     "museumId": "aomori",
     "artists": []
+  },
+  {
+    "date": "2027-01-01",
+    "exhibitionId": "ueno-mori-20270121-474978",
+    "museumId": "ueno-mori",
+    "artists": []
   }
 ]

@@ -13,7 +13,24 @@
     "detailUrl": "https://www.ueno-mori.org/exhibitions/article.cgi?id=12651051",
     "summary": "アメリカのシンシナティ美術館が所蔵する、海を渡ったヨーロッパの名品の数々を上野で紹介する展覧会。",
     "firstSeenAt": "2026-10-16",
-    "lastSeenAt": "2026-10-30",
+    "lastSeenAt": "2027-01-01",
     "describedAt": "2026-11-08"
+  },
+  {
+    "id": "ueno-mori-20270121-474978",
+    "museumId": "ueno-mori",
+    "title": "PERSONA 30th EX.",
+    "startDate": "2027-01-21",
+    "endDate": "2027-02-07",
+    "kind": "special",
+    "artists": [],
+    "genres": [
+      "マンガ・アニメ"
+    ],
+    "detailUrl": "https://www.ueno-mori.org/exhibitions/article.cgi?id=13135379",
+    "summary": "人気ゲームシリーズPERSONAの誕生30周年を記念し、作品世界に関連した展示を紹介する展覧会です。",
+    "firstSeenAt": "2027-01-01",
+    "lastSeenAt": "2027-01-01",
+    "describedAt": "2027-01-01"
   }
 ]
